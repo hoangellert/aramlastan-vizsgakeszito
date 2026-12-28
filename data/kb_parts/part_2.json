@@ -1,0 +1,508 @@
+[
+  {
+    "id": 5,
+    "title": "Hidrosztatika alapegyenlete és erőterek",
+    "requires_derivation": false,
+    "prompt": "Írja fel a hidrosztatika alapegyenletét és ismertesse a tagok jelentését, fizikai alapelvet és érvényességi feltételeket. Mutassa meg az egyenlet megoldását összenyomhatatlan közegre! Erőterek jellemzése (térerősségvektor, skalár potenciál), térerősségvektor és a folyadékfelszín ill. nyomásgradiens kapcsolata.",
+    "exam_hits": 31,
+    "fakzh_hits": 25,
+    "summary": "A hidrosztatika alapegyenlete (grad p = ρ·g) a nyugalomban lévő – vagy együttmozgó relatív koordinátarendszerhez képest álló – folyadék egyensúlyát írja le, ahol a nyomóerő egyensúlyt tart a térfogati tömegerővel. Konzervatív (potenciálos) erőterekben a térerősségvektor egy U skalár potenciálfüggvény negatív gradienseként adható meg (g = -grad U), összetett erőtérben pedig mind a térerősségek, mind a potenciálok összegezhetők. Összenyomhatatlan közegben (ρ = áll.) az egyenlet zárt alakban integrálható: p + ρ·U = áll., amiből tetszőleges két pont közötti nyomáskülönbség azonnal meghatározható. A nyomásgradiens iránya megegyezik az eredő térerősségvektor irányával, így a szabad folyadékfelszín (mint p = áll. izobár és U = áll. ekvipotenciális szintfelület) minden pontban merőleges az eredő térerősségvektorra.",
+    "key_concepts": [
+      {
+        "term": "Hidrosztatika alapegyenlete",
+        "definition": "A nyugvó közeg mechanikai egyensúlyát kifejező differenciálegyenlet (grad p = ρ·g), amely Newton II. törvényéből (ill. az Euler-egyenletből v = 0 esetben) adódik."
+      },
+      {
+        "term": "Térerősségvektor (g)",
+        "definition": "Egységnyi tömegű folyadékrészre ható térfogati erő; lehet nehézségi (g_g = -g_g·k), tehetetlenségi (g_t = -a·i) vagy centrifugális (g_c = r·ω²·e_r)."
+      },
+      {
+        "term": "Erőtér skalár potenciálja (U)",
+        "definition": "Olyan skalár függvény, amelynek negatív gradiense a térerősségvektort adja (g = -grad U); alkalmazása lényegesen leegyszerűsíti több erőtér szuperpozícióját."
+      },
+      {
+        "term": "Eredő erőtér szuperpozíciója",
+        "definition": "Több erőtér együttes jelenlétekor a térerősségvektorok vektorosan (g_e = g_g + g_t + g_c), míg a skalár potenciálok algebrailag összegezhetők (U_e = U_g + U_t + U_c)."
+      },
+      {
+        "term": "Izobár és ekvipotenciális szintfelület",
+        "definition": "A nyugvó folyadék szabad felszíne olyan felület, amelyen a nyomás (p = p_0 = áll.) és összenyomhatatlan közegben az eredő potenciál (U_e = áll.) is állandó, így merőleges g_e-re és grad p-re."
+      },
+      {
+        "term": "Relatív koordinátarendszer",
+        "definition": "Együttgyorsuló vagy együttforgó vonatkoztatási rendszer, amelyben a folyadék viszonylagos nyugalomban van, így a tehetetlenségi és centrifugális erőtér statikusként kezelhető."
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Hidrosztatika alapegyenlete",
+        "latex": "\\operatorname{grad} p = \\rho \\vec{g}",
+        "description": "A nyomásgradiens (egységnyi térfogatra ható nyomóerő ellentettje) egyensúlyt tart az egységnyi térfogatra ható tömegerővel."
+      },
+      {
+        "name": "Erőtér potenciálja és eredő potenciál",
+        "latex": "\\vec{g} = -\\operatorname{grad} U, \\qquad U_e = U_g + U_t + U_c = g_g z + a x - \\frac{r^2 \\omega^2}{2} + \\text{konst.}",
+        "description": "A nehézségi (z felfelé), x irányban a gyorsulással mozgó (g_t = -a·i) és ω szögsebességgel forgó (g_c = r·ω²·e_r) erőterek potenciálfüggvényei."
+      },
+      {
+        "name": "Hidrosztatika integrált alakja (ρ = áll.)",
+        "latex": "p + \\rho U_e = \\text{áll.} \\quad \\Longrightarrow \\quad p_2 - p_1 = \\rho (U_{e,1} - U_{e,2})",
+        "description": "Összenyomhatatlan közegre és potenciálos erőtérre érvényes integrált egyenlet két tetszőleges pont közötti nyomáskülönbséghez."
+      },
+      {
+        "name": "Szabad folyadékfelszín egyenlete",
+        "latex": "U_e(x, y, z) = U_{e,0} = \\text{áll.}",
+        "description": "Gyorsuló tartályban ferde sík (z = -a/g_g · x), forgó hengerben pedig másodfokú forgásparaboloid (z = r²ω² / (2g_g))."
+      }
+    ],
+    "validity_conditions": [
+      "A folyadék nyugalomban van az adott (abszolút vagy együttmozgó relatív) koordinátarendszerben (v = 0, D v / D t = 0).",
+      "Kontinuum-feltételezés teljesül, nyírófeszültségek nyugalomban nincsenek (valós és ideális folyadékra egyaránt érvényes).",
+      "Az integrált p + ρ·U = áll. alakhoz az erőtér konzervatív (potenciálos: g = -grad U) és a sűrűség állandó (ρ = áll., összenyomhatatlan közeg)."
+    ],
+    "derivation_steps": [
+      {
+        "step": "1. Egyensúlyi alapegyenlet felírása",
+        "explanation": "Nyugvó közegben a sebesség zérus (v = 0), így az Euler-egyenletből vagy egy elemi folyadékhasáb erőegyensúlyából eltűnnek a gyorsulási tagok.",
+        "latex": "\\operatorname{grad} p = \\rho \\vec{g}"
+      },
+      {
+        "step": "2. Skalár potenciál bevezetése",
+        "explanation": "Potenciálos erőtér esetén a térerősségvektor kifejezhető az U skalár potenciálfüggvény negatív gradienseként.",
+        "latex": "\\vec{g} = -\\operatorname{grad} U \\quad \\Longrightarrow \\quad \\operatorname{grad} p + \\rho \\operatorname{grad} U = \\vec{0}"
+      },
+      {
+        "step": "3. Integrálás összenyomhatatlan közegre",
+        "explanation": "Állandó sűrűség (ρ = áll.) mellett a ρ bevihető a gradiens operátor alá, így az összeg gradiense zérus, azaz maga az összeg térben állandó.",
+        "latex": "\\operatorname{grad}(p + \\rho U) = \\vec{0} \\quad \\Longrightarrow \\quad p + \\rho U = \\text{áll.}"
+      }
+    ],
+    "pitfalls": [
+      "A tehetetlenségi és centrifugális erőterek előjelének eltévesztése: a x irányban gyorsuló tartályban a tehetetlenségi térerősségvektor a gyorsulással ellentétes irányú (g_t = -a·i), ezért U_t = +a·x, míg a centrifugális mezőben g_c = +r·ω²·e_r, ezért U_c = -r²ω²/2.",
+      "A grad p és a grad U irányának összekeverése: grad p az eredő térerősségvektorral (g_e) AZONOS irányba mutat (a folyadék mélye felé nő a nyomás), míg grad U vele ELLENTÉTES irányú.",
+      "Forgó hengerben a felszín süllyedésének hibás számítása: a másodfokú forgásparaboloid térfogata a befoglaló henger térfogatának fele, ezért a tengelybeli süllyedés pontosan megegyezik a fal menti emelkedéssel (ha nem folyik ki és nem szárad fel az alja).",
+      "Annak téves állítása, hogy a hidrosztatika alapegyenlete csak súrlódásmentes (μ = 0) folyadékra igaz – nyugalomban nincs sebességgradiens, így valódi viszkózus közegben sincs nyírófeszültség."
+    ],
+    "figures": [
+      {
+        "path": "public/figures/02_Elmelet_Eloadasok_BMEGEATARAM_S2026E020_eloadas/page_030_img_01.png",
+        "caption": "Nehézségi, tehetetlenségi és centrifugális erőterek térerősségvektorai."
+      },
+      {
+        "path": "public/figures/03_Gyakorlat_Gyakorlati_peldak_ARAMLASTAN_04gyak_2026o_peldak/page_005_img_01.png",
+        "caption": "Gyorsuló tartálykocsi ferde folyadékfelszíne és az eredő térerősségvektor."
+      },
+      {
+        "path": "public/figures/03_Gyakorlat_Gyakorlati_peldak_ARAMLASTAN_04gyak_2026o_peldak/page_007_img_01.png",
+        "caption": "Forgó hengeres tartály másodfokú forgásparaboloid folyadékfelszíne."
+      }
+    ],
+    "sources": [
+      "S2026E020 p.30",
+      "S2026E020 p.71",
+      "S2026E060 p.61",
+      "04gyak p.5",
+      "04gyak p.7",
+      "LajosT p.4"
+    ],
+    "flashcards": [
+      {
+        "q": "Mi a hidrosztatika alapegyenlete és milyen fizikai elvből származik?",
+        "a": "grad p = ρ·g; Newton II. törvényéből (nyugalomban a nyomásgradiens által keltett erő egyensúlyban van a térfogati tömegerővel)."
+      },
+      {
+        "q": "Hogyan viszonyul egymáshoz az eredő térerősségvektor (g_e), a nyomásgradiens (grad p) és a szabad folyadékfelszín?",
+        "a": "grad p iránya megegyezik g_e irányával, és mindkettő minden pontban merőleges a szabad folyadékfelszínre (amely p = áll. és U_e = áll. szintfelület)."
+      },
+      {
+        "q": "Mi a forgó és a gyorsuló folyadék szabad felszínének alakja nehézségi erőtérben?",
+        "a": "Gyorsuló tartályban ferde sík (z = -(a/g_g)·x), függőleges tengely körül ω-val forgó edényben másodfokú forgásparaboloid (z = r²ω²/(2g_g))."
+      },
+      {
+        "q": "Érvényes-e a hidrosztatika alapegyenlete gázokra vagy viszkózus közegekre?",
+        "a": "A differenciális alak (grad p = ρ·g) bármely nyugvó (viszkózus vagy összenyomható) közegre igaz; az integrált p + ρU = áll. alak viszont csak ρ = áll. (összenyomhatatlan) közegre."
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "title": "Légköri nyomás magasság szerinti változása",
+    "requires_derivation": true,
+    "prompt": "Vezesse le és ismertesse a légköri nyomás magasság szerinti változását kifejező összefüggést a) összenyomhatatlan közeg feltétel és b) izotermikus atmoszféra feltétel esetén! Rajzolja fel jellegre helyesen ezen feltételek esetén a nyomás magasság szerinti változását!",
+    "exam_hits": 4,
+    "fakzh_hits": 13,
+    "summary": "A légköri nyomás magasság szerinti változását a nyugvó levegőre felírt hidrosztatika alapegyenlete (dp/dz = -ρ·g) írja le. Ha a levegőt összenyomhatatlannak tekintjük (ρ = ρ_0 = áll.), a nyomás a magassággal lineárisan csökken, és az ún. H* = p_0/(ρ_0·g) = R·T_0/g ≈ 8426 m magasságban elérné a zérust. Valóságosabb közelítés az izotermikus atmoszféra modell (T = T_0 = áll., ρ ≠ áll.), ahol az ideális gáztörvény behelyettesítésével a nyomás és a sűrűség is exponenciálisan csökken a magassággal. A két görbe z = z_0 pontban közös p_0 értékkel és azonos kezdeti meredekséggel indul, ám az izoterm görbe minden z > z_0 magasságban a lineáris felett halad és aszimptotikusan tart nullához.",
+    "key_concepts": [
+      {
+        "term": "Hidrosztatikai nyomásgradiens függőleges irányban",
+        "definition": "Felfelé mutató z tengely és g = -g·k nehézségi erőtér esetén a hidrosztatika alapegyenletének z komponense: dp/dz = -ρ·g."
+      },
+      {
+        "term": "Összenyomhatatlan atmoszféra modell",
+        "definition": "Állandó sűrűségű (ρ = ρ_0 = áll.) légkört feltételező egyszerűsített modell, amely lineáris nyomáscsökkenést ad a magassággal."
+      },
+      {
+        "term": "H* karakterisztikus magasság",
+        "definition": "Az a magasságkülönbség (H* = p_0/(ρ_0·g) = R·T_0/g ≈ 8426 m tengerszinti ISA adatokkal), ahol az összenyomhatatlan modell szerint a nyomás 0 Pa-ra csökkenne."
+      },
+      {
+        "term": "Izotermikus atmoszféra modell",
+        "definition": "Állandó hőmérsékletet (T = T_0 = áll.) és változó sűrűséget feltételező ideális gáz modell, amely exponenciális (barometrikus) nyomás- és sűrűségcsökkenést ad."
+      },
+      {
+        "term": "Ideális gáztörvény",
+        "definition": "A gáz nyomását, sűrűségét és abszolút hőmérsékletét összekötő állapotegyenlet (p = ρ·R·T), amely T = T_0 esetén arányosságot ad ρ és p között."
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Kiinduló differenciálegyenlet",
+        "latex": "\\frac{dp}{dz} = -\\rho(z) \\cdot g",
+        "description": "A hidrosztatika alapegyenlete függőleges z tengely mentén (z felfelé pozitív)."
+      },
+      {
+        "name": "Nyomás összenyomhatatlan közegre (ρ = ρ_0 = áll.)",
+        "latex": "p(z) = p_0 - \\rho_0 g (z - z_0), \\qquad H^* = \\frac{p_0}{\\rho_0 g} = \\frac{R T_0}{g}",
+        "description": "Lineáris nyomáscsökkenés; H* a zérus nyomáshoz tartozó elméleti magasság (ISA adatokkal kb. 8426 m)."
+      },
+      {
+        "name": "Nyomás izotermikus atmoszférára (T = T_0 = áll.)",
+        "latex": "p(z) = p_0 \\cdot e^{-\\frac{g(z - z_0)}{R T_0}}, \\qquad \\rho(z) = \\rho_0 \\cdot e^{-\\frac{g(z - z_0)}{R T_0}}",
+        "description": "Barometrikus magasságformula: a nyomás és a sűrűség exponenciálisan csökken a magassággal."
+      },
+      {
+        "name": "Izotermikus nyomás a H* magasságban",
+        "latex": "p(z_0 + H^*) = p_0 \\cdot e^{-1} \\approx 0{,}3679\\, p_0",
+        "description": "A H* magasságban az izotermikus modell szerinti nyomás az eredeti p_0 érték 1/e-ed része (kb. 37 275 Pa)."
+      }
+    ],
+    "validity_conditions": [
+      "A légkör nyugalomban van (szél és függőleges légáramlások elhanyagolhatók, v = 0).",
+      "A nehézségi gyorsulás (g) a vizsgált magasságtartományban állandónak tekinthető.",
+      "Az a) esetben a levegő sűrűsége állandó (ρ = ρ_0 = áll., csak kis Δz magasságkülönbségekre pontos közelítés).",
+      "A b) esetben a levegő ideális gáz (p = ρ·R·T) és a hőmérséklet magasság mentén állandó (T = T_0 = áll.)."
+    ],
+    "derivation_steps": [
+      {
+        "step": "1. Kiindulás a hidrosztatika alapegyenletéből",
+        "explanation": "Függőlegesen felfelé mutató z tengely és g = -g·k nehézségi erőtér esetén a hidrosztatika alapegyenletéből (grad p = ρ·g) csak a z-komponens marad meg.",
+        "latex": "\\frac{dp}{dz} = -\\rho g"
+      },
+      {
+        "step": "2. a) eset: Összenyomhatatlan közeg (ρ = ρ_0 = áll.)",
+        "explanation": "Állandó sűrűség esetén a változók szétválasztása után közvetlenül integrálunk (z_0, p_0) és (z, p) határok között.",
+        "latex": "\\int_{p_0}^{p} dp = -\\rho_0 g \\int_{z_0}^{z} dz \\quad \\Longrightarrow \\quad p(z) = p_0 - \\rho_0 g (z - z_0)"
+      },
+      {
+        "step": "3. b) eset: Ideális gáztörvény beírása (izoterm T = T_0 = áll.)",
+        "explanation": "Változó sűrűség és állandó T_0 hőmérséklet esetén kifejezzük a sűrűséget az ideális gáztörvényből, és behelyettesítjük a differenciálegyenletbe.",
+        "latex": "\\rho = \\frac{p}{R T_0} \\quad \\Longrightarrow \\quad \\frac{dp}{dz} = -\\frac{g}{R T_0} p"
+      },
+      {
+        "step": "4. Változók szétválasztása és integrálása",
+        "explanation": "Elosztva p-vel és megszorozva dz-vel, integrálunk a (z_0, p_0) referenciaszinttől a (z, p) magasságig.",
+        "latex": "\\int_{p_0}^{p} \\frac{dp}{p} = -\\frac{g}{R T_0} \\int_{z_0}^{z} dz \\quad \\Longrightarrow \\quad \\ln\\left(\\frac{p}{p_0}\\right) = -\\frac{g(z - z_0)}{R T_0}"
+      },
+      {
+        "step": "5. Exponenciális alak és a két görbe összehasonlítása",
+        "explanation": "Az e alapú hatványra emeléssel megkapjuk az izotermikus atmoszféra formuláját. A z = z_0 helyen mindkét függvény értéke p_0 és deriváltja -ρ_0·g (érintik egymást), de növekvő z-vel a lineáris görbe H* magasságban nullává válik, az exponenciális pedig felette marad.",
+        "latex": "p(z) = p_0 \\cdot e^{-\\frac{g(z - z_0)}{R T_0}}, \\qquad \\left.\\frac{dp}{dz}\\right|_{z_0} = -\\frac{p_0 g}{R T_0} = -\\rho_0 g"
+      }
+    ],
+    "pitfalls": [
+      "A diagramon a két görbe kezdeti meredekségének hibás rajzolása: z = z_0 helyen a lineáris görbe pontosan érintője az exponenciális görbének (mindkettő meredeksége -ρ_0·g), tehát nem metszhetik egymást hegyesszögben z = z_0-nál.",
+      "A hőmérséklet mértékegységének tévesztése: a gáztörvényben és az exponensben kötelezően Kelvinben [K] kell behelyettesíteni a T_0 hőmérsékletet (pl. 15 °C = 288 K).",
+      "A sűrűség állandónak vétele gázok nagy magasságkülönbségű feladatánál (pl. hegyi vagy repülési magasságoknál): nagy Δz esetén a ρ = áll. lineáris közelítés jelentősen alulbecsüli a nyomást."
+    ],
+    "figures": [
+      {
+        "path": "public/figures/02_Elmelet_Eloadasok_BMEGEATARAM_S2026E060_eloadas/page_027_img_01.png",
+        "caption": "A levegő sűrűségének és a légköri nyomásnak a változása a magasság függvényében (összenyomhatatlan és izotermikus görbék)."
+      },
+      {
+        "path": "public/figures/02_Elmelet_Eloadasok_BMEGEATARAM_S2026E060_eloadas/page_019_img_01.png",
+        "caption": "Izotermikus atmoszféra fejezetnyitó ábrája."
+      },
+      {
+        "path": "public/figures/03_Gyakorlat_Gyakorlati_peldak_ARAMLASTAN_08gyak_2026o_peldak/page_001_img_01.png",
+        "caption": "A p = f(z) diagram összehasonlítása az A (H*, 0 Pa) és B (H*, 37275 Pa) pontokkal."
+      }
+    ],
+    "sources": [
+      "S2026E060 p.19",
+      "S2026E060 p.27",
+      "S2026E060 p.61",
+      "08gyak p.1",
+      "08gyak p.6",
+      "LajosT p.4"
+    ],
+    "flashcards": [
+      {
+        "q": "Mi az összenyomhatatlan és az izotermikus atmoszféra p(z) összefüggése?",
+        "a": "Összenyomhatatlan: p(z) = p_0 - ρ_0·g·(z - z_0). Izotermikus: p(z) = p_0 · exp(-g·(z - z_0)/(R·T_0))."
+      },
+      {
+        "q": "Hogyan számítjuk a H* magasságot és mekkora a nyomás ott izotermikus atmoszférában?",
+        "a": "H* = p_0/(ρ_0·g) = R·T_0/g (kb. 8426 m). Izotermikus esetben ebben a magasságban p(H*) = p_0 · e^(-1) ≈ 0,3679 · p_0."
+      },
+      {
+        "q": "Miért pontosan érintője egymásnak a két görbe a z = z_0 kiindulási pontban?",
+        "a": "Mert mindkét függvény értéke p_0, és első deriváltjuk z = z_0-nál megegyezik: dp/dz = -ρ_0·g."
+      },
+      {
+        "q": "Milyen feltételek mellett érvényes az izotermikus atmoszféra egyenlete?",
+        "a": "Nyugvó közeg (v = 0), állandó g, ideális gáz (p = ρ·R·T) és állandó hőmérséklet (T = T_0 = áll.)."
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "title": "Bernoulli-egyenlet (stacioner és instacioner)",
+    "requires_derivation": true,
+    "prompt": "Az Euler-egyenletből kiindulva vezesse le a Bernoulli-egyenlet általános alakját! Fizikai alapelv és érvényességi feltételek ismertetése. Elemezze az egyes tagok jelentését, és mutassa meg elhagyásuk, átalakításuk feltételeit és egyszerűsített alakjait! Stacioner és instacioner áramlásokra felírt alak értelmezése.",
+    "exam_hits": 27,
+    "fakzh_hits": 25,
+    "summary": "A Bernoulli-egyenlet az Euler-egyenlet áramvonal menti vonalintegráljaként adódik, és fizikailag a mechanikai energia megmaradását fejezi ki súrlódásmentes, összenyomhatatlan közegben, potenciálos erőtérben. Általános (instacioner) alakja tartalmazza a statikus nyomást (p), a dinamikus nyomást (ρ/2·v²), a geodetikus/hidrosztatikai nyomást (ρ·g·z) és az áramvonal menti helyi gyorsulásból származó instacioner tehetetlenségi nyomástaget (ρ ∫ ∂v/∂t ds). Stacioner áramlásban (∂v/∂t = 0) az időbeli integráltag eltűnik, így a három nyomástag összege egy adott áramvonal mentén állandó. Prandtl nyomán a statikus és dinamikus nyomás összege az össznyomás, míg a tagok egyszerűsödnek vízszintes áramlásnál (Δz = 0), nagy tartály felszínénél (v_1 ≈ 0) vagy szabad sugár kilépésénél (p = p_0).",
+    "key_concepts": [
+      {
+        "term": "Statikus nyomás (p)",
+        "definition": "Az áramló folyadékrész belső nyomási energiája térfogategységre vonatkoztatva, amely az áramlással együttmozgó mérőeszközzel (vagy az áramvonalra merőleges falfurattal) mérhető."
+      },
+      {
+        "term": "Dinamikus nyomás (p_din = ρ/2 · v²)",
+        "definition": "A folyadék mozgási (kinetikus) energiája térfogategységre vonatkoztatva; az a nyomásnövekmény, amely az áramlás izentropikus, veszteségmentes megállításakor (torlópontban) jön létre."
+      },
+      {
+        "term": "Össznyomás (p_össz = p + ρ/2 · v²)",
+        "definition": "Prandtl definíciója szerint a statikus és dinamikus nyomás összege; vízszintes, stacioner, veszteségmentes áramlásban állandó (torlónyomás)."
+      },
+      {
+        "term": "Geodetikus (helyzeti) nyomástag (ρ·g·z)",
+        "definition": "A nehézségi erőtér skalár potenciáljából (U = g·z) származó helyzeti energia térfogategységre eső része."
+      },
+      {
+        "term": "Instacioner tehetetlenségi tag (ρ ∫ ∂v/∂t ds)",
+        "definition": "Az áramvonal 1→2 szakasza mentén lévő folyadékoszlop időbeli gyorsításához vagy lassításához szükséges nyomáskülönbség."
+      },
+      {
+        "term": "Torlópont",
+        "definition": "Áramlásba helyezett test elülső pontja, ahol az érkező áramvonalon a sebesség v = 0-ra lassul, így a statikus nyomás eléri az össznyomás értékét."
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Euler-egyenlet (kiindulási alak)",
+        "latex": "\\frac{\\partial \\vec{v}}{\\partial t} + (\\vec{v} \\cdot \\nabla)\\vec{v} = \\vec{g} - \\frac{1}{\\rho}\\operatorname{grad} p",
+        "description": "Súrlódásmentes folyadék mozgásegyenlete Newton II. törvényéből."
+      },
+      {
+        "name": "Instacioner Bernoulli-egyenlet (1→2 áramvonalon)",
+        "latex": "p_1 + \\frac{\\rho}{2} v_1^2 + \\rho g z_1 + \\rho \\int_{s_1}^{s_2} \\frac{\\partial v}{\\partial t}\\, ds = p_2 + \\frac{\\rho}{2} v_2^2 + \\rho g z_2",
+        "description": "Általános alak időben változó áramlásokra (pl. csőből vagy tartályból való ürülés gyorsuló/lassuló szakaszában)."
+      },
+      {
+        "name": "Stacioner Bernoulli-egyenlet (nyomás és energiamagasság alak)",
+        "latex": "p + \\frac{\\rho}{2} v^2 + \\rho g z = \\text{áll.} \\qquad \\Longleftrightarrow \\qquad \\frac{p}{\\rho g} + \\frac{v^2}{2g} + z = H = \\text{áll.}",
+        "description": "Stacioner áramlásban (∂v/∂t = 0) érvényes egyenlet nyomás [Pa] és energiamagasság [m] dimenzióban."
+      },
+      {
+        "name": "Egyszerűsített alak (Δz elhanyagolható vagy vízszintes cső)",
+        "latex": "p_1 + \\frac{\\rho}{2} v_1^2 = p_2 + \\frac{\\rho}{2} v_2^2 = p_{\\text{össz}} = \\text{áll.}",
+        "description": "Használható, ha z_1 = z_2, vagy ha gázok esetén a ρ·g·Δz helyzeti nyomásváltozás elhanyagolható a többi taghoz képest."
+      }
+    ],
+    "validity_conditions": [
+      "Súrlódásmentes (ideális) közeg: μ = 0 (nincs energiaveszteség, belső súrlódás elhanyagolható).",
+      "Összenyomhatatlan közeg: ρ = áll. (a sűrűség nem változik nyomás és hőmérséklet hatására; gázoknál kis Mach-számú, Ma < 0,3 áramlásra igaz).",
+      "Potenciálos (konzervatív) tömegerőtér: g = -grad U (jellemzően a nehézségi erőtér: U = g·z).",
+      "Egy adott áramvonal mentén integrálunk (1→2); a Bernoulli-állandó áramvonalról áramvonalra eltérhet, kivéve örvénymentes (rot v = 0) áramlásban."
+    ],
+    "derivation_steps": [
+      {
+        "step": "1. Kiindulás az Euler-egyenletből",
+        "explanation": "Felírjuk az Euler-egyenletet és a konvektív gyorsulást a vektoranalitikai azonossággal átalakítjuk, valamint behelyettesítjük a potenciálos erőteret (g = -grad U).",
+        "latex": "\\frac{\\partial \\vec{v}}{\\partial t} + \\operatorname{grad}\\left(\\frac{v^2}{2}\\right) - \\vec{v} \\times \\operatorname{rot} \\vec{v} = -\\operatorname{grad} U - \\frac{1}{\\rho}\\operatorname{grad} p"
+      },
+      {
+        "step": "2. Skaláris szorzás az áramvonal elemi ds vektorával",
+        "explanation": "Mivel az áramvonal minden pontjában ds párhuzamos v-vel, a v × rot v vektor merőleges ds-re, így annak skaláris szorzata ds-sel zérus. A gradiensek és ds szorzatai teljes differenciálokat adnak.",
+        "latex": "\\frac{\\partial v}{\\partial t}\\, ds + d\\left(\\frac{v^2}{2}\\right) + dU + \\frac{dp}{\\rho} = 0"
+      },
+      {
+        "step": "3. Vonalintegrálás 1→2 áramvonal mentén (ρ = áll.)",
+        "explanation": "Összenyomhatatlan közegben (ρ = áll.) az egyenletet az 1 és 2 pontok között integráljuk az s áramvonalkoordináta mentén, majd átszorozzuk ρ-val.",
+        "latex": "\\int_{s_1}^{s_2} \\frac{\\partial v}{\\partial t}\\, ds + \\frac{v_2^2 - v_1^2}{2} + (U_2 - U_1) + \\frac{p_2 - p_1}{\\rho} = 0"
+      },
+      {
+        "step": "4. Általános (instacioner) és stacioner alak felírása",
+        "explanation": "Nehézségi erőtérben (U = g·z) és ρ-val szorozva kapjuk az instacioner Bernoulli-egyenletet; ha ∂v/∂t = 0 (stacioner), az integráltag eltűnik.",
+        "latex": "p_1 + \\frac{\\rho}{2} v_1^2 + \\rho g z_1 + \\rho \\int_{s_1}^{s_2} \\frac{\\partial v}{\\partial t}\\, ds = p_2 + \\frac{\\rho}{2} v_2^2 + \\rho g z_2"
+      }
+    ],
+    "pitfalls": [
+      "A stacioner Bernoulli-egyenlet alkalmazása valós (erősen súrlódásos) áramlásokra vagy két olyan pont között, amelyek között munkagép (szivattyú/ventilátor) vagy hirtelen keveredési veszteség található.",
+      "A dinamikus nyomásban szereplő sebesség helytelen alkalmazása: ha nem áramvonal két pontja között írjuk fel, vagy csőáramlásban a tényleges sebességprofil helyett korrekció nélküli átlagsebességet használunk egyenlőtlen profilnál.",
+      "Az össznyomás (p + ρ/2·v²) összekeverése a teljes nyomásállandóval (p + ρ/2·v² + ρ·g·z) olyan feladatban, ahol jelentős a magasságkülönbség (Δz ≠ 0).",
+      "Az instacioner tag előjelének eltévesztése: a 1→2 integrál a bal oldalon (az '1' pont oldalán) szerepel pozitív előjellel (+ ρ ∫_1^2 ∂v/∂t ds); ha az áramlás gyorsul (∂v/∂t > 0), akkor a hajtó nyomáskülönbség (p_1 - p_2) egy része a folyadékoszlop gyorsítására fordítódik."
+    ],
+    "figures": [
+      {
+        "path": "public/figures/02_Elmelet_Eloadasok_BMEGEATARAM_S2026E052_eloadas/page_001_img_01.png",
+        "caption": "Az Euler- és Bernoulli-egyenlet fejezet áttekintése (Suda Jenő Miklós előadás)."
+      },
+      {
+        "path": "public/figures/03_Gyakorlat_Gyakorlati_peldak_ARAMLASTAN_05gyak_2026o_peldak/page_001_img_01.png",
+        "caption": "Stacioner Bernoulli-egyenlet alkalmazása vízszintes könyökidomban."
+      },
+      {
+        "path": "public/figures/03_Gyakorlat_Gyakorlati_peldak_ARAMLASTAN_05gyak_2026o_peldak/page_006_img_01.png",
+        "caption": "Tartályból történő kiáramlás és csővezetékbeli nyomás számítása Bernoulli-egyenlettel."
+      }
+    ],
+    "sources": [
+      "S2026E051 p.10",
+      "S2026E052 p.1",
+      "S2026E052 p.63",
+      "05gyak p.1",
+      "05gyak p.6",
+      "LajosT p.3-4"
+    ],
+    "flashcards": [
+      {
+        "q": "Mi az az 4 fő feltétel, amely mellett a klasszikus stacioner Bernoulli-egyenlet érvényes?",
+        "a": "1) Stacioner áramlás (∂v/∂t = 0), 2) súrlódásmentes/ideális közeg (μ = 0), 3) összenyomhatatlan közeg (ρ = áll.), 4) potenciálos erőtér (g = -grad U), egy adott áramvonal mentén."
+      },
+      {
+        "q": "Miért esik ki a (v × rot v) tag a Bernoulli-egyenlet levezetése során?",
+        "a": "Mert az Euler-egyenletet az áramvonal menti elemi ds vektorral szorozzuk skalárisan, és v × rot v merőleges v-re, így merőleges ds-re is."
+      },
+      {
+        "q": "Mit jelent Prandtl nyomán a statikus, dinamikus és össznyomás?",
+        "a": "Statikus nyomás: p; dinamikus nyomás: (ρ/2)·v²; össznyomás: p_össz = p + (ρ/2)·v² (vízszintes, súrlódásmentes, stacioner áramlásban állandó)."
+      },
+      {
+        "q": "Hogyan módosul a Bernoulli-egyenlet instacioner áramlás esetén?",
+        "a": "Kiegészül az 1→2 áramvonal menti lokális gyorsulási integráltaggal: + ρ ∫_(s_1)^(s_2) (∂v/∂t) ds a bal oldalon."
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "title": "Örvénytételek (Thomson/Kelvin, Helmholtz I. és II.)",
+    "requires_derivation": false,
+    "prompt": "Írja fel és ismertesse az örvénytételek (Thomson (Lord Kelvin) tétel, Helmholtz I. és Helmholtz II. tételek) fizikai jelentését és adja meg milyen feltételek esetén érvényesek! Magyarázatát illusztrálja vázlatrajzzal!",
+    "exam_hits": 0,
+    "fakzh_hits": 8,
+    "summary": "Az örvénytételek az ideális, súrlódásmentes közegben fennálló örvényesség megmaradásának térbeli és időbeli törvényszerűségeit fogalmazzák meg. A Thomson- (Lord Kelvin-) tétel kimondja, hogy bármely zárt folyadékgörbe mentén a cirkuláció időbeli megváltozása zérus (DΓ/Dt = 0), tehát súrlódásmentes közegben örvényesség nem keletkezhet és nem tűnhet el (pl. szárny körüli indulási és megállási örvény). Helmholtz I. tétele az örvénycső térbeli folytonosságát írja le: egy örvénycső bármely keresztmetszetében ugyanakkora a cirkuláció, ezért az örvénycső nem végződhet a folyadék belsejében (zárt gyűrűt alkot vagy a tartomány határáig ér). Helmholtz II. tétele szerint a folyékony örvényvonalak és örvénycsövek időben is állandóan ugyanazon folyadékrészekből állnak, és cirkulációjuk változatlan marad.",
+    "key_concepts": [
+      {
+        "term": "Cirkuláció (Γ)",
+        "definition": "A sebességvektor zárt görbe menti vonalintegrálja (Γ = ∮ v·ds), amely Stokes tétele szerint megegyezik a görbe által kifeszített felületen átmenő rot v örvényvektor-fluxussal."
+      },
+      {
+        "term": "Thomson-tétel (Lord Kelvin tétele)",
+        "definition": "Zárt folyadékgörbe (anyagi görbe) mentén a cirkuláció időben állandó: DΓ/Dt = 0; ebből következik, hogy örvénymentes áramlás örvénymentes marad."
+      },
+      {
+        "term": "Örvényvonal és örvénycső",
+        "definition": "Az örvényvonal olyan görbe, amelynek érintője minden pontban a rot v örvényvektor irányába mutat; egy zárt görbe pontjain átmenő örvényvonalak alkotják az örvénycsövet."
+      },
+      {
+        "term": "Helmholtz I. tétele (térbeli tétel)",
+        "definition": "Egy adott időpillanatban az örvénycső hossza mentén bármely metszetben állandó a cirkuláció (örvényerősség); következménye, hogy örvénycső nem érhet véget az áramlási tér belsejében."
+      },
+      {
+        "term": "Helmholtz II. tétele (időbeli tétel)",
+        "definition": "Egy folyékony örvényvonal vagy örvénycső mozgása során mindig ugyanazon folyadékrészecskékből áll (együtt sodródik az áramlással), és cirkulációja állandó."
+      },
+      {
+        "term": "Indulási és megállási örvény",
+        "definition": "Szárnyprofil elindulásakor a szárnyról leváló indulási örvény cirkulációja ellentétes és azonos nagyságú a szárny körüli kötött örvény cirkulációjával (Γ_össz = 0)."
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Cirkuláció és Stokes tétele",
+        "latex": "\\Gamma = \\oint_C \\vec{v} \\cdot d\\vec{s} = \\int_A (\\operatorname{rot} \\vec{v}) \\cdot d\\vec{A}",
+        "description": "A cirkuláció kapcsolata a sebességtér rotációjával (örvényerősség)."
+      },
+      {
+        "name": "Thomson-tétel",
+        "latex": "\\frac{D\\Gamma}{Dt} = 0 \\quad \\Longrightarrow \\quad \\Gamma = \\text{áll.}",
+        "description": "A zárt anyagi (folyadék-) görbe menti cirkuláció anyag szerinti időderiváltja zérus."
+      },
+      {
+        "name": "Helmholtz I. tétele (örvénycső erősségének állandósága)",
+        "latex": "\\operatorname{div}(\\operatorname{rot} \\vec{v}) = 0 \\quad \\Longrightarrow \\quad \\Gamma_1 = \\Gamma_2 = \\int_{A_1} (\\operatorname{rot} \\vec{v}) \\cdot d\\vec{A} = \\int_{A_2} (\\operatorname{rot} \\vec{v}) \\cdot d\\vec{A} = \\text{áll.}",
+        "description": "Az örvénycső tetszőleges A_1 és A_2 keresztmetszetében a cirkuláció megegyezik; szűkülő csőben a rot v nő (örvénycső megnyúlása)."
+      }
+    ],
+    "validity_conditions": [
+      "Súrlódásmentes (ideális) közeg: μ = 0 (viszkózus diffúzió és fal menti örvényképződés nincs).",
+      "Potenciálos (konzervatív) tömegerőtér: g = -grad U.",
+      "Barotróp közeg: ρ = ρ(p) (a sűrűség csak a nyomástól függ, speciálisan összenyomhatatlan közeg ρ = áll.)."
+    ],
+    "derivation_steps": [
+      {
+        "step": "1. Thomson-tétel vázlata (időbeli állandóság)",
+        "explanation": "A zárt anyagi görbére felírt Γ = ∮ v·ds anyag szerinti időderiváltjába behelyettesítjük az Euler-egyenletet; konzervatív erőtér és barotróp közeg mellett a zárt görbe menti integrálok eltűnnek, így DΓ/Dt = 0.",
+        "latex": "\\frac{D\\Gamma}{Dt} = \\oint_C \\left(-\\operatorname{grad} U - \\frac{1}{\\rho}\\operatorname{grad} p\\right) \\cdot d\\vec{s} + \\oint_C \\vec{v} \\cdot d\\vec{v} = 0"
+      },
+      {
+        "step": "2. Helmholtz I. tétel vázlata (térbeli folytonosság)",
+        "explanation": "Mivel bármely vektor rotációjának divergenciája azonosan zérus, az örvénycsőre alkalmazott Gauss–Osztrogradszkij-tétel alapján a paláston nincs fluxus, így a két végkeresztmetszeten átmenő cirkuláció egyenlő.",
+        "latex": "\\operatorname{div}(\\operatorname{rot} \\vec{v}) \\equiv 0 \\quad \\Longrightarrow \\quad \\Gamma_1 = \\Gamma_2"
+      },
+      {
+        "step": "3. Helmholtz II. tétel vázlata (anyagi megmaradás)",
+        "explanation": "Egy örvénycső palástfelületén lévő tetszőleges zárt görbe mentén kezdetben Γ = 0, ami a Thomson-tétel miatt később is Γ = 0 marad, tehát a palást mindig örvényfelület (ugyanazon részekből áll).",
+        "latex": "\\Gamma_{\\text{palást}}(t_0) = 0 \\;\\xrightarrow{\\text{Thomson}}\\ \\Gamma_{\\text{palást}}(t) = 0"
+      }
+    ],
+    "pitfalls": [
+      "Az érvényességi feltételek közül a barotropitás (ρ = ρ(p) vagy ρ = áll.) elfelejtése: nem barotróp közegben (ahol a nyomási és sűrűségi gradiens nem párhuzamos, pl. légköri hőmérsékleti rétegződés) keletkezhet örvényesség súrlódás nélkül is.",
+      "Helmholtz I. és II. tételének felcserélése: az I. tétel térbeli (az örvénycső metszeteiben ugyanakkora a cirkuláció, és nem szakadhat meg a térben), míg a II. tétel időbeli (a folyékony örvényvonal mindig ugyanazon folyadékrészekből áll).",
+      "A valós szárny vagy örvényágyú magyarázatánál figyelmen kívül hagyni, hogy az örvényképződés a fal menti határréteg súrlódásából indul, az örvénytételek pedig a külső, súrlódásmentesnek tekinthető térrészben írják le a megmaradást."
+    ],
+    "figures": [
+      {
+        "path": "public/figures/02_Elmelet_Eloadasok_BMEGEATARAM_S2026E070_eloadas/page_002_img_01.png",
+        "caption": "Örvénycső és az örvénycső megnyúlása."
+      },
+      {
+        "path": "public/figures/02_Elmelet_Eloadasok_BMEGEATARAM_S2026E070_eloadas/page_002_img_02.png",
+        "caption": "Szárnyvégi indukált örvények szemléltetése."
+      },
+      {
+        "path": "public/figures/02_Elmelet_Eloadasok_BMEGEATARAM_S2026E070_eloadas/page_002_img_03.png",
+        "caption": "Zárt örvénygyűrű (vortex ring / örvényágyú)."
+      }
+    ],
+    "sources": [
+      "S2026E070 p.2",
+      "S2026E070 p.8",
+      "S2026E070 p.28",
+      "S2026E070 p.29",
+      "S2026E070 p.35",
+      "LajosT p.5"
+    ],
+    "flashcards": [
+      {
+        "q": "Mit mond ki Thomson (Lord Kelvin) tétele?",
+        "a": "Ideális, barotróp közegben és potenciálos erőtérben bármely zárt folyadékgörbe mentén a cirkuláció időben állandó (DΓ/Dt = 0), tehát örvényesség nem keletkezhet és nem tűnhet el."
+      },
+      {
+        "q": "Mit állít Helmholtz I. tétele az örvénycső geometriájáról és cirkulációjáról?",
+        "a": "Az örvénycső hossza mentén bármely keresztmetszetben a cirkuláció állandó; ebből következik, hogy örvénycső nem fejeződhet be az áramlási térben (zárt gyűrűt alkot vagy a határokig ér)."
+      },
+      {
+        "q": "Mi Helmholtz II. tételének lényege?",
+        "a": "Egy folyékony örvényvonal (és örvénycső) mozgása során mindig ugyanazon folyadékrészekből áll, és cirkulációja időben változatlan."
+      },
+      {
+        "q": "Hogyan magyarázza a Thomson-tétel a repülőgépszárny indulási örvényét?",
+        "a": "Nyugalomban a távoli zárt folyadékgörbén Γ = 0; elinduláskor a cirkuláció megmaradása miatt a szárny körül kialakuló kötött örvénnyel ellentétes irányú, azonos nagyságú indulási örvény válik le a kilépőélnél."
+      }
+    ]
+  }
+]

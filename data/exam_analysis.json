@@ -1,0 +1,4732 @@
+{
+  "summary": {
+    "past_exams_count": 31,
+    "fakzh_count": 25,
+    "boilerplate_lines_removed": 40
+  },
+  "topic_frequency_ranking": [
+    {
+      "id": 5,
+      "title": "Hidrosztatika alapegyenlete és erőterek",
+      "requires_derivation": false,
+      "exam_docs": 31,
+      "fakzh_docs": 25,
+      "total": 56
+    },
+    {
+      "id": 16,
+      "title": "Csősúrlódási tényező, Moody-diagram, egyenértékű átmérő",
+      "requires_derivation": false,
+      "exam_docs": 31,
+      "fakzh_docs": 25,
+      "total": 56
+    },
+    {
+      "id": 3,
+      "title": "Folytonosság (kontinuitás) tétele",
+      "requires_derivation": true,
+      "exam_docs": 31,
+      "fakzh_docs": 24,
+      "total": 55
+    },
+    {
+      "id": 2,
+      "title": "Lagrange- és Euler-leírás, gyorsulás, áramlástani fogalmak",
+      "requires_derivation": false,
+      "exam_docs": 29,
+      "fakzh_docs": 25,
+      "total": 54
+    },
+    {
+      "id": 17,
+      "title": "Aerodinamikai erők, erőtényezők, siklószám",
+      "requires_derivation": false,
+      "exam_docs": 31,
+      "fakzh_docs": 23,
+      "total": 54
+    },
+    {
+      "id": 7,
+      "title": "Bernoulli-egyenlet (stacioner és instacioner)",
+      "requires_derivation": true,
+      "exam_docs": 27,
+      "fakzh_docs": 25,
+      "total": 52
+    },
+    {
+      "id": 11,
+      "title": "Borda-Carnot hirtelen keresztmetszet-növekedés",
+      "requires_derivation": true,
+      "exam_docs": 25,
+      "fakzh_docs": 21,
+      "total": 46
+    },
+    {
+      "id": 9,
+      "title": "Impulzustétel általános integrál alakja",
+      "requires_derivation": false,
+      "exam_docs": 31,
+      "fakzh_docs": 14,
+      "total": 45
+    },
+    {
+      "id": 15,
+      "title": "Veszteséges (kibővített) Bernoulli-egyenlet és veszteségtényező",
+      "requires_derivation": false,
+      "exam_docs": 29,
+      "fakzh_docs": 15,
+      "total": 44
+    },
+    {
+      "id": 1,
+      "title": "Ideális és valós folyadékok, Newton viszkozitási törvénye",
+      "requires_derivation": false,
+      "exam_docs": 9,
+      "fakzh_docs": 17,
+      "total": 26
+    },
+    {
+      "id": 14,
+      "title": "Határréteg-áramlás és határréteg leválás",
+      "requires_derivation": false,
+      "exam_docs": 9,
+      "fakzh_docs": 15,
+      "total": 24
+    },
+    {
+      "id": 4,
+      "title": "Euler-egyenlet és természetes koordináta-rendszer",
+      "requires_derivation": true,
+      "exam_docs": 1,
+      "fakzh_docs": 17,
+      "total": 18
+    },
+    {
+      "id": 6,
+      "title": "Légköri nyomás magasság szerinti változása",
+      "requires_derivation": true,
+      "exam_docs": 4,
+      "fakzh_docs": 13,
+      "total": 17
+    },
+    {
+      "id": 13,
+      "title": "Navier-Stokes dimenziótlanítása és hasonlóság",
+      "requires_derivation": false,
+      "exam_docs": 7,
+      "fakzh_docs": 6,
+      "total": 13
+    },
+    {
+      "id": 12,
+      "title": "Valós közeg mozgásegyenlete és Navier-Stokes egyenlet",
+      "requires_derivation": false,
+      "exam_docs": 1,
+      "fakzh_docs": 10,
+      "total": 11
+    },
+    {
+      "id": 8,
+      "title": "Örvénytételek (Thomson/Kelvin, Helmholtz I. és II.)",
+      "requires_derivation": false,
+      "exam_docs": 0,
+      "fakzh_docs": 8,
+      "total": 8
+    },
+    {
+      "id": 10,
+      "title": "Légcsavar sugárelmélete és szélturbina (Betz)",
+      "requires_derivation": true,
+      "exam_docs": 1,
+      "fakzh_docs": 5,
+      "total": 6
+    }
+  ],
+  "top_keywords": [
+    {
+      "keyword": "stacioner",
+      "doc_hits": 106
+    },
+    {
+      "keyword": "ellenőrző felület",
+      "doc_hits": 84
+    },
+    {
+      "keyword": "áramvonal",
+      "doc_hits": 67
+    },
+    {
+      "keyword": "felhajtóerő",
+      "doc_hits": 66
+    },
+    {
+      "keyword": "érdes",
+      "doc_hits": 56
+    },
+    {
+      "keyword": "gát",
+      "doc_hits": 54
+    },
+    {
+      "keyword": "térfogatáram",
+      "doc_hits": 50
+    },
+    {
+      "keyword": "veszteség",
+      "doc_hits": 46
+    },
+    {
+      "keyword": "idom",
+      "doc_hits": 44
+    },
+    {
+      "keyword": "veszteségteljesítmény",
+      "doc_hits": 44
+    },
+    {
+      "keyword": "tömegáram",
+      "doc_hits": 43
+    },
+    {
+      "keyword": "ellenállás",
+      "doc_hits": 40
+    },
+    {
+      "keyword": "ellenállástényező",
+      "doc_hits": 39
+    },
+    {
+      "keyword": "aerodinamikai",
+      "doc_hits": 38
+    },
+    {
+      "keyword": "nyomásveszteség",
+      "doc_hits": 35
+    },
+    {
+      "keyword": "csősúrlódás",
+      "doc_hits": 35
+    },
+    {
+      "keyword": "instacioner",
+      "doc_hits": 32
+    },
+    {
+      "keyword": "folyadékfelszín",
+      "doc_hits": 29
+    },
+    {
+      "keyword": "csővezeték",
+      "doc_hits": 28
+    },
+    {
+      "keyword": "bernoulli",
+      "doc_hits": 28
+    },
+    {
+      "keyword": "súrlódásmentes",
+      "doc_hits": 26
+    },
+    {
+      "keyword": "sima",
+      "doc_hits": 25
+    },
+    {
+      "keyword": "viszkozitás",
+      "doc_hits": 23
+    },
+    {
+      "keyword": "térerősség",
+      "doc_hits": 22
+    },
+    {
+      "keyword": "ellenállásfelület",
+      "doc_hits": 22
+    },
+    {
+      "keyword": "áramcső",
+      "doc_hits": 22
+    },
+    {
+      "keyword": "könyök",
+      "doc_hits": 21
+    },
+    {
+      "keyword": "csúsztatófeszültség",
+      "doc_hits": 20
+    },
+    {
+      "keyword": "profil",
+      "doc_hits": 20
+    },
+    {
+      "keyword": "statikus nyomás",
+      "doc_hits": 20
+    },
+    {
+      "keyword": "newton",
+      "doc_hits": 18
+    },
+    {
+      "keyword": "sebességprofil",
+      "doc_hits": 18
+    },
+    {
+      "keyword": "szelep",
+      "doc_hits": 18
+    },
+    {
+      "keyword": "folytonosság",
+      "doc_hits": 18
+    },
+    {
+      "keyword": "euler-egyenlet",
+      "doc_hits": 17
+    },
+    {
+      "keyword": "átmeneti",
+      "doc_hits": 16
+    },
+    {
+      "keyword": "magasság",
+      "doc_hits": 16
+    },
+    {
+      "keyword": "vízsugár",
+      "doc_hits": 15
+    },
+    {
+      "keyword": "veszteségtényező",
+      "doc_hits": 14
+    },
+    {
+      "keyword": "modell",
+      "doc_hits": 13
+    }
+  ],
+  "past_exams": [
+    {
+      "file": "05_Vizsga/Korabbi_minta_vizsgasorok/2019/vzh_BMEGEÁTARAM_20190523.md",
+      "year": "2019",
+      "pages": 6,
+      "images": 27,
+      "cleaned_chars": 5976,
+      "topic_ids": [
+        17,
+        15,
+        5,
+        9,
+        3,
+        16,
+        1,
+        2
+      ],
+      "top_topics": [
+        {
+          "id": 17,
+          "score": 7.79,
+          "matched": [
+            "aerodinamikai",
+            "ellenállás",
+            "felhajtóerő",
+            "ellenállástényező",
+            "profil",
+            "cl"
+          ]
+        },
+        {
+          "id": 15,
+          "score": 6.77,
+          "matched": [
+            "veszteségtényező",
+            "nyomásveszteség",
+            "idom",
+            "szelep"
+          ]
+        },
+        {
+          "id": 5,
+          "score": 4.79,
+          "matched": [
+            "folyadékfelszín",
+            "felhajtóerő",
+            "gát"
+          ]
+        },
+        {
+          "id": 9,
+          "score": 4.1,
+          "matched": [
+            "ellenőrző felület",
+            "könyök"
+          ]
+        },
+        {
+          "id": 3,
+          "score": 4.0,
+          "matched": [
+            "térfogatáram",
+            "tömegáram",
+            "ellenőrző felület"
+          ]
+        },
+        {
+          "id": 16,
+          "score": 3.79,
+          "matched": [
+            "csősúrlódás",
+            "érdes"
+          ]
+        }
+      ],
+      "snippet": "BMEGEÁTAKM1 Az áramlástan alapjai (VBK, Környmérnök BSc, n+v)   518p=max.90p BMEGEÁTAT01/BT11 Áramlástan (GPK, Ipari termformat. BSc, n+v)      514p=max.70p A vizsga írásbeli kidolgozására 120 perc áll rendelkezésre. A megoldáshoz kék vagy fekete színnel író toll (piszkozathoz, ábrához ceruza), illetve szöveges adat tárolására nem alkalmas számol"
+    },
+    {
+      "file": "05_Vizsga/Korabbi_minta_vizsgasorok/2019/vzh_BMEGEÁTARAM_20190530.md",
+      "year": "2019",
+      "pages": 6,
+      "images": 26,
+      "cleaned_chars": 6024,
+      "topic_ids": [
+        17,
+        15,
+        5,
+        3,
+        9,
+        16,
+        1,
+        2
+      ],
+      "top_topics": [
+        {
+          "id": 17,
+          "score": 6.79,
+          "matched": [
+            "aerodinamikai",
+            "ellenállás",
+            "felhajtóerő",
+            "ellenállástényező",
+            "profil"
+          ]
+        },
+        {
+          "id": 15,
+          "score": 6.77,
+          "matched": [
+            "veszteségtényező",
+            "nyomásveszteség",
+            "idom",
+            "szelep"
+          ]
+        },
+        {
+          "id": 5,
+          "score": 4.79,
+          "matched": [
+            "folyadékfelszín",
+            "felhajtóerő",
+            "gát"
+          ]
+        },
+        {
+          "id": 3,
+          "score": 4.69,
+          "matched": [
+            "térfogatáram",
+            "tömegáram",
+            "ellenőrző felület"
+          ]
+        },
+        {
+          "id": 9,
+          "score": 4.1,
+          "matched": [
+            "ellenőrző felület",
+            "könyök"
+          ]
+        },
+        {
+          "id": 16,
+          "score": 3.79,
+          "matched": [
+            "csősúrlódás",
+            "érdes"
+          ]
+        }
+      ],
+      "snippet": "BMEGEÁTAKM1 Az áramlástan alapjai (VBK, Környmérnök BSc, n+v)   518p=max.90p BMEGEÁTAT01/BT11 Áramlástan (GPK, Ip.term./formaterv BSc, n+v)     514p=max.70p A vizsga írásbeli kidolgozására 120 perc áll rendelkezésre. A megoldáshoz kék vagy fekete színnel író toll (piszkozathoz, ábrához ceruza), illetve szöveges adat tárolására nem alkalmas számol"
+    },
+    {
+      "file": "05_Vizsga/Korabbi_minta_vizsgasorok/2019/vzh_BMEGEÁTARAM_20190606.md",
+      "year": "2019",
+      "pages": 6,
+      "images": 33,
+      "cleaned_chars": 5524,
+      "topic_ids": [
+        17,
+        16,
+        3,
+        7,
+        15,
+        5,
+        9,
+        2
+      ],
+      "top_topics": [
+        {
+          "id": 17,
+          "score": 6.08,
+          "matched": [
+            "aerodinamikai",
+            "ellenállás",
+            "felhajtóerő",
+            "ellenállástényező"
+          ]
+        },
+        {
+          "id": 16,
+          "score": 5.95,
+          "matched": [
+            "csősúrlódás",
+            "érdes",
+            "sima",
+            "csővezeték"
+          ]
+        },
+        {
+          "id": 3,
+          "score": 5.39,
+          "matched": [
+            "térfogatáram",
+            "tömegáram",
+            "ellenőrző felület"
+          ]
+        },
+        {
+          "id": 7,
+          "score": 5.1,
+          "matched": [
+            "stacioner",
+            "statikus nyomás",
+            "venturi"
+          ]
+        },
+        {
+          "id": 15,
+          "score": 5.08,
+          "matched": [
+            "nyomásveszteség",
+            "idom",
+            "szelep"
+          ]
+        },
+        {
+          "id": 5,
+          "score": 4.3,
+          "matched": [
+            "felhajtóerő",
+            "gát"
+          ]
+        }
+      ],
+      "snippet": "BMEGEÁTAKM1 Az áramlástan alapjai (VBK, Környmérnök BSc, n+v)   518p=max.90p BMEGEÁTAT01/BT11 Áramlástan (GPK, Ip.term./formaterv BSc, n+v)     514p=max.70p A vizsga írásbeli kidolgozására 120 perc áll rendelkezésre. A megoldáshoz kék vagy fekete színnel író toll (piszkozathoz, ábrához ceruza), illetve szöveges adat tárolására nem alkalmas számol"
+    },
+    {
+      "file": "05_Vizsga/Korabbi_minta_vizsgasorok/2019/vzh_BMEGEÁTARAM_20190613.md",
+      "year": "2019",
+      "pages": 6,
+      "images": 25,
+      "cleaned_chars": 5795,
+      "topic_ids": [
+        3,
+        7,
+        9,
+        16,
+        17,
+        5,
+        2,
+        15
+      ],
+      "top_topics": [
+        {
+          "id": 3,
+          "score": 5.1,
+          "matched": [
+            "térfogatáram",
+            "tömegáram",
+            "ellenőrző felület"
+          ]
+        },
+        {
+          "id": 7,
+          "score": 5.1,
+          "matched": [
+            "stacioner",
+            "statikus nyomás",
+            "venturi"
+          ]
+        },
+        {
+          "id": 9,
+          "score": 4.39,
+          "matched": [
+            "ellenőrző felület",
+            "vízsugár"
+          ]
+        },
+        {
+          "id": 16,
+          "score": 3.95,
+          "matched": [
+            "csősúrlódás",
+            "érdes"
+          ]
+        },
+        {
+          "id": 17,
+          "score": 3.1,
+          "matched": [
+            "ellenállás",
+            "ellenállástényező"
+          ]
+        },
+        {
+          "id": 5,
+          "score": 3.08,
+          "matched": [
+            "gát"
+          ]
+        }
+      ],
+      "snippet": "BMEGEÁTAKM1 Az áramlástan alapjai (VBK, Környmérnök BSc, n+v)   518p=max.90p BMEGEÁTAT01/BT11 Áramlástan (GPK, Ip.term./formaterv BSc, n+v)     514p=max.70p A dolgozat aláírásával kijelentem, hogy a kihirdetett vizsgaszabályokat megértettem és tudomásul vettem, a dolgozatra saját kézzel írt név megegyezik a fényképes személyazonosító igazolványom"
+    },
+    {
+      "file": "05_Vizsga/Korabbi_minta_vizsgasorok/2019/vzh_BMEGEÁTARAM_20190620.md",
+      "year": "2019",
+      "pages": 6,
+      "images": 26,
+      "cleaned_chars": 5918,
+      "topic_ids": [
+        17,
+        3,
+        7,
+        5,
+        16,
+        9,
+        2
+      ],
+      "top_topics": [
+        {
+          "id": 17,
+          "score": 6.39,
+          "matched": [
+            "aerodinamikai",
+            "ellenállás",
+            "felhajtóerő",
+            "ellenállástényező",
+            "siklószám"
+          ]
+        },
+        {
+          "id": 3,
+          "score": 5.1,
+          "matched": [
+            "térfogatáram",
+            "tömegáram",
+            "ellenőrző felület"
+          ]
+        },
+        {
+          "id": 7,
+          "score": 5.1,
+          "matched": [
+            "stacioner",
+            "statikus nyomás",
+            "venturi"
+          ]
+        },
+        {
+          "id": 5,
+          "score": 4.89,
+          "matched": [
+            "felhajtóerő",
+            "gát"
+          ]
+        },
+        {
+          "id": 16,
+          "score": 3.95,
+          "matched": [
+            "csősúrlódás",
+            "érdes"
+          ]
+        },
+        {
+          "id": 9,
+          "score": 3.0,
+          "matched": [
+            "ellenőrző felület",
+            "vízsugár"
+          ]
+        }
+      ],
+      "snippet": "BMEGEÁTAKM1 Az áramlástan alapjai (VBK, Környmérnök BSc, n+v)   518p=max.90p BMEGEÁTAT01/BT11 Áramlástan (GPK, Ip.term./formaterv BSc, n+v)     514p=max.70p A dolgozat aláírásával kijelentem, hogy a kihirdetett vizsgaszabályokat megértettem és tudomásul vettem, a dolgozatra saját kézzel írt név megegyezik a fényképes személyazonosító igazolványom"
+    },
+    {
+      "file": "05_Vizsga/Korabbi_minta_vizsgasorok/2019/vzh_BMEGEÁTARAM_20191219.md",
+      "year": "2019",
+      "pages": 5,
+      "images": 20,
+      "cleaned_chars": 5346,
+      "topic_ids": [
+        13,
+        16,
+        17,
+        7,
+        3,
+        5,
+        9,
+        15
+      ],
+      "top_topics": [
+        {
+          "id": 13,
+          "score": 6.61,
+          "matched": [
+            "hasonlóság",
+            "hasonlósági szám",
+            "reynolds",
+            "modell"
+          ]
+        },
+        {
+          "id": 16,
+          "score": 6.61,
+          "matched": [
+            "csősúrlódás",
+            "egyenértékű átmérő",
+            "érdes",
+            "sima"
+          ]
+        },
+        {
+          "id": 17,
+          "score": 6.48,
+          "matched": [
+            "aerodinamikai",
+            "ellenállás",
+            "ellenállástényező",
+            "veszteségteljesítmény"
+          ]
+        },
+        {
+          "id": 7,
+          "score": 4.1,
+          "matched": [
+            "stacioner",
+            "statikus nyomás"
+          ]
+        },
+        {
+          "id": 3,
+          "score": 4.0,
+          "matched": [
+            "térfogatáram",
+            "tömegáram",
+            "ellenőrző felület"
+          ]
+        },
+        {
+          "id": 5,
+          "score": 3.1,
+          "matched": [
+            "térerősség",
+            "gát"
+          ]
+        }
+      ],
+      "snippet": "BMEGEÁT  -AKM1, -AT01, -BT11, -BM11        ÁRAMLÁSTAN (előadó: D.r Suda Jenő Miklós) Az áramlástan alapjai (VBK, Körny.mérnök BSc, nappali+vizsgak.)      518p=max.90p Áramlástan (GPK Iptermformaterv + Mechatr. BSc, nappali+vizsgak)   514p=max.70p A dolgozat aláírásával kijelentem, hogy a kihirdetett vizsgaszabályokat megértettem és tudomásul vett"
+    },
+    {
+      "file": "05_Vizsga/Korabbi_minta_vizsgasorok/2020/vzh_BMEGEÁTARAM_20200109.md",
+      "year": "2020",
+      "pages": 6,
+      "images": 41,
+      "cleaned_chars": 6022,
+      "topic_ids": [
+        17,
+        16,
+        3,
+        5,
+        7,
+        9,
+        15,
+        2
+      ],
+      "top_topics": [
+        {
+          "id": 17,
+          "score": 9.4,
+          "matched": [
+            "aerodinamikai",
+            "ellenállás",
+            "felhajtóerő",
+            "ellenállástényező",
+            "veszteségteljesítmény",
+            "nyomáseloszlás"
+          ]
+        },
+        {
+          "id": 16,
+          "score": 6.79,
+          "matched": [
+            "csősúrlódás",
+            "egyenértékű átmérő",
+            "érdes",
+            "sima"
+          ]
+        },
+        {
+          "id": 3,
+          "score": 5.39,
+          "matched": [
+            "térfogatáram",
+            "tömegáram",
+            "ellenőrző felület"
+          ]
+        },
+        {
+          "id": 5,
+          "score": 5.3,
+          "matched": [
+            "felhajtóerő",
+            "gát"
+          ]
+        },
+        {
+          "id": 7,
+          "score": 5.1,
+          "matched": [
+            "stacioner",
+            "statikus nyomás",
+            "venturi"
+          ]
+        },
+        {
+          "id": 9,
+          "score": 3.69,
+          "matched": [
+            "ellenőrző felület",
+            "vízsugár"
+          ]
+        }
+      ],
+      "snippet": "BMEGEÁT  -AKM1, -AT01, -BT11, -BM11              ÁRAMLÁSTAN            (előadó: Dr. Suda JM) Áramlástan (GPK Ipari termék- és formaterv. + Mechatr. BSc)              514p=max.70p Az áramlástan alapjai (VBK, Környezetmérnök BSc)                              518p=max.90p A dolgozat aláírás nélkül érvénytelen! A dolgozat aláírásával kijelentem, hogy"
+    },
+    {
+      "file": "05_Vizsga/Korabbi_minta_vizsgasorok/2020/vzh_BMEGEÁTARAM_20200116.md",
+      "year": "2020",
+      "pages": 6,
+      "images": 32,
+      "cleaned_chars": 7328,
+      "topic_ids": [
+        17,
+        5,
+        3,
+        16,
+        1,
+        15,
+        11,
+        2
+      ],
+      "top_topics": [
+        {
+          "id": 17,
+          "score": 11.38,
+          "matched": [
+            "aerodinamikai",
+            "ellenállás",
+            "felhajtóerő",
+            "ellenállástényező",
+            "veszteségteljesítmény",
+            "profil"
+          ]
+        },
+        {
+          "id": 5,
+          "score": 4.2,
+          "matched": [
+            "felhajtóerő",
+            "gát"
+          ]
+        },
+        {
+          "id": 3,
+          "score": 4.0,
+          "matched": [
+            "térfogatáram",
+            "tömegáram",
+            "ellenőrző felület"
+          ]
+        },
+        {
+          "id": 16,
+          "score": 3.79,
+          "matched": [
+            "érdes",
+            "sima"
+          ]
+        },
+        {
+          "id": 1,
+          "score": 3.0,
+          "matched": [
+            "viszkozitás",
+            "newton",
+            "csúsztatófeszültség"
+          ]
+        },
+        {
+          "id": 15,
+          "score": 3.0,
+          "matched": [
+            "veszteségtényező",
+            "nyomásveszteség",
+            "idom"
+          ]
+        }
+      ],
+      "snippet": "BMEGEÁT  -AKM1, -AT01, -BT11, -BM11              ÁRAMLÁSTAN            (előadó: Dr. Suda JM) Áramlástan (GPK Ipari termék- és formaterv. + Mechatr. BSc)              514p=max.70p Az áramlástan alapjai (VBK, Környezetmérnök BSc)                              518p=max.90p A dolgozat aláírás nélkül érvénytelen! A dolgozat aláírásával kijelentem, hogy"
+    },
+    {
+      "file": "05_Vizsga/Korabbi_minta_vizsgasorok/2020/vzh_BMEGEÁTARAM_20200123.md",
+      "year": "2020",
+      "pages": 6,
+      "images": 28,
+      "cleaned_chars": 8210,
+      "topic_ids": [
+        17,
+        16,
+        3,
+        5,
+        6,
+        15,
+        2,
+        7
+      ],
+      "top_topics": [
+        {
+          "id": 17,
+          "score": 10.56,
+          "matched": [
+            "aerodinamikai",
+            "ellenállás",
+            "felhajtóerő",
+            "ellenállástényező",
+            "veszteségteljesítmény",
+            "profil"
+          ]
+        },
+        {
+          "id": 16,
+          "score": 5.89,
+          "matched": [
+            "érdes",
+            "sima",
+            "csővezeték"
+          ]
+        },
+        {
+          "id": 3,
+          "score": 4.69,
+          "matched": [
+            "térfogatáram",
+            "tömegáram",
+            "ellenőrző felület"
+          ]
+        },
+        {
+          "id": 5,
+          "score": 3.79,
+          "matched": [
+            "felhajtóerő",
+            "gát"
+          ]
+        },
+        {
+          "id": 6,
+          "score": 3.79,
+          "matched": [
+            "atmoszféra",
+            "magasság"
+          ]
+        },
+        {
+          "id": 15,
+          "score": 3.0,
+          "matched": [
+            "veszteségtényező",
+            "nyomásveszteség",
+            "idom"
+          ]
+        }
+      ],
+      "snippet": "BMEGEÁT  -AKM1, -AT01, -BT11, -BM11              ÁRAMLÁSTAN            (előadó: Dr. Suda JM) Áramlástan (GPK Ipari termék- és formaterv. + Mechatr. BSc)              514p=max.70p Az áramlástan alapjai (VBK, Környezetmérnök BSc)                              518p=max.90p A dolgozat aláírás nélkül érvénytelen! A dolgozat aláírásával kijelentem, hogy"
+    },
+    {
+      "file": "05_Vizsga/Korabbi_minta_vizsgasorok/2022/vzh_BMEGEÁTARAM_20220106.md",
+      "year": "2022",
+      "pages": 6,
+      "images": 26,
+      "cleaned_chars": 8753,
+      "topic_ids": [
+        17,
+        16,
+        11,
+        6,
+        3,
+        5,
+        2,
+        7
+      ],
+      "top_topics": [
+        {
+          "id": 17,
+          "score": 6.39,
+          "matched": [
+            "aerodinamikai",
+            "ellenállás",
+            "felhajtóerő",
+            "ellenállástényező",
+            "veszteségteljesítmény"
+          ]
+        },
+        {
+          "id": 16,
+          "score": 5.4,
+          "matched": [
+            "csősúrlódás",
+            "érdes",
+            "sima"
+          ]
+        },
+        {
+          "id": 11,
+          "score": 4.69,
+          "matched": [
+            "hirtelen keresztmetszet",
+            "keresztmetszet-növekedés",
+            "veszteség"
+          ]
+        },
+        {
+          "id": 6,
+          "score": 4.3,
+          "matched": [
+            "atmoszféra",
+            "magasság"
+          ]
+        },
+        {
+          "id": 3,
+          "score": 4.1,
+          "matched": [
+            "térfogatáram",
+            "ellenőrző felület"
+          ]
+        },
+        {
+          "id": 5,
+          "score": 4.08,
+          "matched": [
+            "felhajtóerő",
+            "gát"
+          ]
+        }
+      ],
+      "snippet": "BMEGEÁT  -AKM1, -BT11, -BM11              ÁRAMLÁSTAN VIZSGA        (előadó: Dr. Suda J.M.) Áramlástan (GPK Ipari termék- és formaterv. + Mechatr. BSc)              514p=max.70p Az áramlástan alapjai (VBK, Környezetmérnök BSc)                              518p=max.90p A dolgozat aláírás nélkül érvénytelen! Alulírott, a dolgozat aláírásával kijelen"
+    },
+    {
+      "file": "05_Vizsga/Korabbi_minta_vizsgasorok/2022/vzh_BMEGEÁTARAM_20220113.md",
+      "year": "2022",
+      "pages": 6,
+      "images": 37,
+      "cleaned_chars": 6730,
+      "topic_ids": [
+        16,
+        13,
+        17,
+        5,
+        15,
+        3,
+        1,
+        9
+      ],
+      "top_topics": [
+        {
+          "id": 16,
+          "score": 7.4,
+          "matched": [
+            "csősúrlódás",
+            "egyenértékű átmérő",
+            "érdes",
+            "sima"
+          ]
+        },
+        {
+          "id": 13,
+          "score": 6.79,
+          "matched": [
+            "hasonlóság",
+            "hasonlósági szám",
+            "reynolds",
+            "modell"
+          ]
+        },
+        {
+          "id": 17,
+          "score": 6.48,
+          "matched": [
+            "aerodinamikai",
+            "ellenállás",
+            "ellenállástényező",
+            "veszteségteljesítmény"
+          ]
+        },
+        {
+          "id": 5,
+          "score": 5.08,
+          "matched": [
+            "térerősség",
+            "folyadékfelszín",
+            "gát"
+          ]
+        },
+        {
+          "id": 15,
+          "score": 4.48,
+          "matched": [
+            "idom",
+            "szelep"
+          ]
+        },
+        {
+          "id": 3,
+          "score": 4.0,
+          "matched": [
+            "térfogatáram",
+            "tömegáram",
+            "ellenőrző felület"
+          ]
+        }
+      ],
+      "snippet": "BMEGEÁT  -AKM1, -BT11, -BM11              ÁRAMLÁSTAN VIZSGA        (előadó: Dr. Suda J.M.) Áramlástan (GPK Ipari termék- és formaterv. + Mechatr. BSc)              514p=max.70p Az áramlástan alapjai (VBK, Környezetmérnök BSc)                              518p=max.90p A dolgozat aláírás nélkül érvénytelen! Alulírott, a dolgozat aláírásával kijelen"
+    },
+    {
+      "file": "05_Vizsga/Korabbi_minta_vizsgasorok/2022/vzh_BMEGEÁTARAM_20220120.md",
+      "year": "2022",
+      "pages": 6,
+      "images": 18,
+      "cleaned_chars": 6698,
+      "topic_ids": [
+        17,
+        16,
+        3,
+        5,
+        7,
+        15,
+        11,
+        1
+      ],
+      "top_topics": [
+        {
+          "id": 17,
+          "score": 9.56,
+          "matched": [
+            "aerodinamikai",
+            "ellenállás",
+            "felhajtóerő",
+            "ellenállástényező",
+            "veszteségteljesítmény"
+          ]
+        },
+        {
+          "id": 16,
+          "score": 7.48,
+          "matched": [
+            "csősúrlódás",
+            "moody",
+            "egyenértékű átmérő",
+            "érdes"
+          ]
+        },
+        {
+          "id": 3,
+          "score": 5.79,
+          "matched": [
+            "térfogatáram",
+            "tömegáram",
+            "ellenőrző felület"
+          ]
+        },
+        {
+          "id": 5,
+          "score": 5.5,
+          "matched": [
+            "felhajtóerő",
+            "gát"
+          ]
+        },
+        {
+          "id": 7,
+          "score": 3.39,
+          "matched": [
+            "stacioner",
+            "prandtl"
+          ]
+        },
+        {
+          "id": 15,
+          "score": 3.39,
+          "matched": [
+            "nyomásveszteség",
+            "idom"
+          ]
+        }
+      ],
+      "snippet": "BMEGEÁT  -AKM1, -BT11, -BM11              ÁRAMLÁSTAN VIZSGA        (előadó: Dr. Suda J.M.) Áramlástan (GPK Ipari termék- és formaterv. + Mechatr. BSc)              514p=max.70p Az áramlástan alapjai (VBK, Környezetmérnök BSc)                              518p=max.90p A dolgozat aláírás nélkül érvénytelen! Alulírott, a dolgozat aláírásával kijelen"
+    },
+    {
+      "file": "05_Vizsga/Korabbi_minta_vizsgasorok/2022/vzh_BMEGEÁTARAM_20220602.md",
+      "year": "2022",
+      "pages": 6,
+      "images": 30,
+      "cleaned_chars": 7153,
+      "topic_ids": [
+        17,
+        5,
+        16,
+        3,
+        9,
+        15
+      ],
+      "top_topics": [
+        {
+          "id": 17,
+          "score": 7.79,
+          "matched": [
+            "aerodinamikai",
+            "ellenállás",
+            "felhajtóerő",
+            "ellenállástényező",
+            "ellenállásfelület",
+            "veszteségteljesítmény"
+          ]
+        },
+        {
+          "id": 5,
+          "score": 6.18,
+          "matched": [
+            "folyadékfelszín",
+            "felhajtóerő",
+            "gát"
+          ]
+        },
+        {
+          "id": 16,
+          "score": 5.48,
+          "matched": [
+            "csősúrlódás",
+            "érdes",
+            "csővezeték"
+          ]
+        },
+        {
+          "id": 3,
+          "score": 4.0,
+          "matched": [
+            "térfogatáram",
+            "tömegáram",
+            "ellenőrző felület"
+          ]
+        },
+        {
+          "id": 9,
+          "score": 4.0,
+          "matched": [
+            "ellenőrző felület",
+            "vízsugár",
+            "könyök"
+          ]
+        },
+        {
+          "id": 15,
+          "score": 3.39,
+          "matched": [
+            "nyomásveszteség",
+            "idom"
+          ]
+        }
+      ],
+      "snippet": "BMEGEÁT  -AKM1, -BT11, -BM11              ÁRAMLÁSTAN VIZSGA        (előadó: Dr. Suda J.M.) Áramlástan (GPK Ipari termék- és formaterv. + Mechatr. BSc)              514p=max.70p Az áramlástan alapjai (VBK, Környezetmérnök BSc)                              518p=max.90p A dolgozat aláírás nélkül érvénytelen! Alulírott, a dolgozat aláírásával kijelen"
+    },
+    {
+      "file": "05_Vizsga/Korabbi_minta_vizsgasorok/2022/vzh_BMEGEÁTARAM_20220609.md",
+      "year": "2022",
+      "pages": 6,
+      "images": 30,
+      "cleaned_chars": 7829,
+      "topic_ids": [
+        16,
+        17,
+        9,
+        15,
+        3,
+        5,
+        2,
+        7
+      ],
+      "top_topics": [
+        {
+          "id": 16,
+          "score": 7.58,
+          "matched": [
+            "csősúrlódás",
+            "érdes",
+            "sima",
+            "csővezeték"
+          ]
+        },
+        {
+          "id": 17,
+          "score": 6.39,
+          "matched": [
+            "aerodinamikai",
+            "ellenállás",
+            "ellenállástényező",
+            "ellenállásfelület",
+            "veszteségteljesítmény"
+          ]
+        },
+        {
+          "id": 9,
+          "score": 5.39,
+          "matched": [
+            "ellenőrző felület",
+            "vízsugár",
+            "könyök"
+          ]
+        },
+        {
+          "id": 15,
+          "score": 4.79,
+          "matched": [
+            "nyomásveszteség",
+            "idom",
+            "szivattyú"
+          ]
+        },
+        {
+          "id": 3,
+          "score": 4.69,
+          "matched": [
+            "térfogatáram",
+            "tömegáram",
+            "ellenőrző felület"
+          ]
+        },
+        {
+          "id": 5,
+          "score": 3.79,
+          "matched": [
+            "folyadékfelszín",
+            "gát"
+          ]
+        }
+      ],
+      "snippet": "BMEGEÁT  -AKM1, -BT11, -BM11              ÁRAMLÁSTAN VIZSGA        (előadó: Dr. Suda J.M.) Áramlástan (GPK Ipari termék- és formaterv. + Mechatr. BSc)              514p=max.70p Az áramlástan alapjai (VBK, Környezetmérnök BSc)                              518p=max.90p A dolgozat aláírás nélkül érvénytelen! Alulírott, a dolgozat aláírásával kijelen"
+    },
+    {
+      "file": "05_Vizsga/Korabbi_minta_vizsgasorok/2022/vzh_BMEGEÁTARAM_20220616.md",
+      "year": "2022",
+      "pages": 6,
+      "images": 25,
+      "cleaned_chars": 8449,
+      "topic_ids": [
+        17,
+        16,
+        15,
+        7,
+        3,
+        9,
+        4,
+        5
+      ],
+      "top_topics": [
+        {
+          "id": 17,
+          "score": 13.19,
+          "matched": [
+            "aerodinamikai",
+            "ellenállás",
+            "felhajtóerő",
+            "ellenállástényező",
+            "ellenállásfelület",
+            "veszteségteljesítmény",
+            "áramvonal"
+          ]
+        },
+        {
+          "id": 16,
+          "score": 7.78,
+          "matched": [
+            "csősúrlódás",
+            "érdes",
+            "sima",
+            "csővezeték"
+          ]
+        },
+        {
+          "id": 15,
+          "score": 7.56,
+          "matched": [
+            "kibővített bernoulli",
+            "nyomásveszteség",
+            "idom",
+            "szivattyú"
+          ]
+        },
+        {
+          "id": 7,
+          "score": 7.33,
+          "matched": [
+            "bernoulli",
+            "stacioner",
+            "statikus nyomás"
+          ]
+        },
+        {
+          "id": 3,
+          "score": 5.61,
+          "matched": [
+            "térfogatáram",
+            "tömegáram",
+            "ellenőrző felület"
+          ]
+        },
+        {
+          "id": 9,
+          "score": 5.2,
+          "matched": [
+            "ellenőrző felület",
+            "könyök"
+          ]
+        }
+      ],
+      "snippet": "BMEGEÁT  -AKM1, -BT11, -BM11              ÁRAMLÁSTAN VIZSGA        (előadó: Dr. Suda J.M.) Áramlástan (GPK Ipari termék- és formaterv. + Mechatr. BSc)              514p=max.70p Az áramlástan alapjai (VBK, Környezetmérnök BSc)                              518p=max.90p A dolgozat aláírás nélkül érvénytelen! Alulírott, a dolgozat aláírásával kijelen"
+    },
+    {
+      "file": "05_Vizsga/Korabbi_minta_vizsgasorok/2022/vzh_BMEGEÁTARAM_20220623.md",
+      "year": "2022",
+      "pages": 6,
+      "images": 40,
+      "cleaned_chars": 7659,
+      "topic_ids": [
+        17,
+        16,
+        3,
+        5,
+        15,
+        9,
+        2,
+        7
+      ],
+      "top_topics": [
+        {
+          "id": 17,
+          "score": 6.39,
+          "matched": [
+            "aerodinamikai",
+            "ellenállás",
+            "ellenállástényező",
+            "ellenállásfelület",
+            "veszteségteljesítmény"
+          ]
+        },
+        {
+          "id": 16,
+          "score": 5.48,
+          "matched": [
+            "csősúrlódás",
+            "érdes",
+            "csővezeték"
+          ]
+        },
+        {
+          "id": 3,
+          "score": 4.69,
+          "matched": [
+            "térfogatáram",
+            "tömegáram",
+            "ellenőrző felület"
+          ]
+        },
+        {
+          "id": 5,
+          "score": 4.64,
+          "matched": [
+            "folyadékfelszín",
+            "gát"
+          ]
+        },
+        {
+          "id": 15,
+          "score": 3.1,
+          "matched": [
+            "nyomásveszteség",
+            "idom"
+          ]
+        },
+        {
+          "id": 9,
+          "score": 3.0,
+          "matched": [
+            "ellenőrző felület",
+            "vízsugár"
+          ]
+        }
+      ],
+      "snippet": "BMEGEÁT  -AKM1, -BT11, -BM11              ÁRAMLÁSTAN VIZSGA        (előadó: Dr. Suda J.M.) Áramlástan (GPK Ipari termék- és formaterv. + Mechatr. BSc)              514p=max.70p Az áramlástan alapjai (VBK, Környezetmérnök BSc)                              518p=max.90p A dolgozat aláírás nélkül érvénytelen! Alulírott, a dolgozat aláírásával kijelen"
+    },
+    {
+      "file": "05_Vizsga/Korabbi_minta_vizsgasorok/2022/vzh_BMEGEÁTARAM_20221215.md",
+      "year": "2022",
+      "pages": 6,
+      "images": 25,
+      "cleaned_chars": 7689,
+      "topic_ids": [
+        17,
+        16,
+        5,
+        15,
+        3,
+        7,
+        9,
+        2
+      ],
+      "top_topics": [
+        {
+          "id": 17,
+          "score": 12.79,
+          "matched": [
+            "aerodinamikai",
+            "ellenállás",
+            "felhajtóerő",
+            "ellenállástényező",
+            "ellenállásfelület",
+            "veszteségteljesítmény",
+            "áramvonal",
+            "nyomáseloszlás"
+          ]
+        },
+        {
+          "id": 16,
+          "score": 7.5,
+          "matched": [
+            "csősúrlódás",
+            "érdes",
+            "sima",
+            "csővezeték"
+          ]
+        },
+        {
+          "id": 5,
+          "score": 5.89,
+          "matched": [
+            "folyadékfelszín",
+            "felhajtóerő",
+            "gát"
+          ]
+        },
+        {
+          "id": 15,
+          "score": 5.2,
+          "matched": [
+            "nyomásveszteség",
+            "idom",
+            "szivattyú"
+          ]
+        },
+        {
+          "id": 3,
+          "score": 4.69,
+          "matched": [
+            "térfogatáram",
+            "tömegáram",
+            "ellenőrző felület"
+          ]
+        },
+        {
+          "id": 7,
+          "score": 4.61,
+          "matched": [
+            "stacioner",
+            "statikus nyomás"
+          ]
+        }
+      ],
+      "snippet": "BMEGEÁT  -AKM1, -BT11, -BM11              ÁRAMLÁSTAN VIZSGA        (előadó: Dr. Suda J.M.) Áramlástan (GPK Ipari termék- és formaterv. + Mechatr. BSc)              514p=max.70p Az áramlástan alapjai (VBK, Környezetmérnök BSc)                              518p=max.90p A dolgozat aláírás nélkül érvénytelen! Alulírott, a dolgozat aláírásával kijelen"
+    },
+    {
+      "file": "05_Vizsga/Korabbi_minta_vizsgasorok/2022/vzh_BMEGEÁTARAM_20221220.md",
+      "year": "2022",
+      "pages": 6,
+      "images": 23,
+      "cleaned_chars": 6740,
+      "topic_ids": [
+        17,
+        16,
+        3,
+        5,
+        15,
+        2,
+        11,
+        7
+      ],
+      "top_topics": [
+        {
+          "id": 17,
+          "score": 11.28,
+          "matched": [
+            "aerodinamikai",
+            "ellenállás",
+            "felhajtóerő",
+            "ellenállástényező",
+            "ellenállásfelület",
+            "veszteségteljesítmény",
+            "áramvonal"
+          ]
+        },
+        {
+          "id": 16,
+          "score": 5.48,
+          "matched": [
+            "csősúrlódás",
+            "érdes",
+            "sima"
+          ]
+        },
+        {
+          "id": 3,
+          "score": 5.1,
+          "matched": [
+            "térfogatáram",
+            "tömegáram",
+            "ellenőrző felület"
+          ]
+        },
+        {
+          "id": 5,
+          "score": 5.09,
+          "matched": [
+            "felhajtóerő",
+            "gát"
+          ]
+        },
+        {
+          "id": 15,
+          "score": 4.08,
+          "matched": [
+            "nyomásveszteség",
+            "idom"
+          ]
+        },
+        {
+          "id": 2,
+          "score": 3.79,
+          "matched": [
+            "áramvonal",
+            "stacioner"
+          ]
+        }
+      ],
+      "snippet": "BMEGEÁT  -AKM1, -BT11, -BM11              ÁRAMLÁSTAN VIZSGA        (előadó: Dr. Suda J.M.) Áramlástan (GPK Ipari termék- és formaterv. + Mechatr. BSc)              514p=max.70p Az áramlástan alapjai (VBK, Környezetmérnök BSc)                              518p=max.90p A dolgozat aláírás nélkül érvénytelen! Alulírott, a dolgozat aláírásával kijelen"
+    },
+    {
+      "file": "05_Vizsga/Korabbi_minta_vizsgasorok/2023/vzh_BMEGEÁTARAM_20230112.md",
+      "year": "2023",
+      "pages": 6,
+      "images": 25,
+      "cleaned_chars": 7702,
+      "topic_ids": [
+        17,
+        16,
+        5,
+        15,
+        3,
+        7,
+        9,
+        2
+      ],
+      "top_topics": [
+        {
+          "id": 17,
+          "score": 12.79,
+          "matched": [
+            "aerodinamikai",
+            "ellenállás",
+            "felhajtóerő",
+            "ellenállástényező",
+            "ellenállásfelület",
+            "veszteségteljesítmény",
+            "áramvonal",
+            "nyomáseloszlás"
+          ]
+        },
+        {
+          "id": 16,
+          "score": 7.5,
+          "matched": [
+            "csősúrlódás",
+            "érdes",
+            "sima",
+            "csővezeték"
+          ]
+        },
+        {
+          "id": 5,
+          "score": 5.89,
+          "matched": [
+            "folyadékfelszín",
+            "felhajtóerő",
+            "gát"
+          ]
+        },
+        {
+          "id": 15,
+          "score": 5.2,
+          "matched": [
+            "nyomásveszteség",
+            "idom",
+            "szivattyú"
+          ]
+        },
+        {
+          "id": 3,
+          "score": 4.69,
+          "matched": [
+            "térfogatáram",
+            "tömegáram",
+            "ellenőrző felület"
+          ]
+        },
+        {
+          "id": 7,
+          "score": 4.61,
+          "matched": [
+            "stacioner",
+            "statikus nyomás"
+          ]
+        }
+      ],
+      "snippet": "BMEGEÁT  -BT11, - BM11, - AKM1 ÁRAMLÁSTAN ÍRÁSBELI VIZSGA (előadó: Dr. Suda J.M.) Áramlástan (Ipari termék- és formaterv. + Mechatronikai mérnök)        514p=max.70p Az áramlástan alapjai (Környezetmérnök BSc -  VBK)                             518p=max.90p A dolgozat aláírás nélkül érvénytelen! Alulírott, a dolgozat aláírásával kijelentem, hogy "
+    },
+    {
+      "file": "05_Vizsga/Korabbi_minta_vizsgasorok/2023/vzh_BMEGEÁTARAM_20230119.md",
+      "year": "2023",
+      "pages": 6,
+      "images": 23,
+      "cleaned_chars": 7090,
+      "topic_ids": [
+        17,
+        16,
+        3,
+        5,
+        15,
+        2,
+        14,
+        11
+      ],
+      "top_topics": [
+        {
+          "id": 17,
+          "score": 11.28,
+          "matched": [
+            "aerodinamikai",
+            "ellenállás",
+            "felhajtóerő",
+            "ellenállástényező",
+            "ellenállásfelület",
+            "veszteségteljesítmény",
+            "áramvonal"
+          ]
+        },
+        {
+          "id": 16,
+          "score": 5.4,
+          "matched": [
+            "csősúrlódás",
+            "érdes",
+            "sima"
+          ]
+        },
+        {
+          "id": 3,
+          "score": 5.39,
+          "matched": [
+            "térfogatáram",
+            "tömegáram",
+            "ellenőrző felület"
+          ]
+        },
+        {
+          "id": 5,
+          "score": 4.89,
+          "matched": [
+            "felhajtóerő",
+            "gát"
+          ]
+        },
+        {
+          "id": 15,
+          "score": 4.08,
+          "matched": [
+            "nyomásveszteség",
+            "idom"
+          ]
+        },
+        {
+          "id": 2,
+          "score": 3.39,
+          "matched": [
+            "áramvonal",
+            "stacioner"
+          ]
+        }
+      ],
+      "snippet": "BMEGEÁT  -AKM1, -BT11, -BM11              ÁRAMLÁSTAN VIZSGA                                  (előadó: Dr. Suda J.M.) Áramlástan (GPK Ipari termék- és formaterv. + Mechatr. BSc)                       514p=max.70p Az áramlástan alapjai (VBK, Környezetmérnök BSc)                                         518p=max.90p KIDOLGOZÁSI IDŐ 120 perc          "
+    },
+    {
+      "file": "05_Vizsga/Korabbi_minta_vizsgasorok/2023/vzh_BMEGEÁTARAM_20230126.md",
+      "year": "2023",
+      "pages": 6,
+      "images": 23,
+      "cleaned_chars": 8690,
+      "topic_ids": [
+        17,
+        15,
+        3,
+        16,
+        6,
+        5,
+        9,
+        14
+      ],
+      "top_topics": [
+        {
+          "id": 17,
+          "score": 11.56,
+          "matched": [
+            "aerodinamikai",
+            "ellenállás",
+            "felhajtóerő",
+            "ellenállástényező",
+            "ellenállásfelület",
+            "veszteségteljesítmény",
+            "áramvonal"
+          ]
+        },
+        {
+          "id": 15,
+          "score": 6.18,
+          "matched": [
+            "nyomásveszteség",
+            "idom",
+            "szelep"
+          ]
+        },
+        {
+          "id": 3,
+          "score": 5.79,
+          "matched": [
+            "térfogatáram",
+            "tömegáram",
+            "ellenőrző felület"
+          ]
+        },
+        {
+          "id": 16,
+          "score": 5.3,
+          "matched": [
+            "csősúrlódás",
+            "érdes",
+            "sima"
+          ]
+        },
+        {
+          "id": 6,
+          "score": 4.61,
+          "matched": [
+            "izotermikus",
+            "atmoszféra",
+            "magasság"
+          ]
+        },
+        {
+          "id": 5,
+          "score": 4.48,
+          "matched": [
+            "felhajtóerő",
+            "gát"
+          ]
+        }
+      ],
+      "snippet": "BMEGEÁT  -AKM1, -BT11, -BM11              ÁRAMLÁSTAN VIZSGA                                  (előadó: Dr. Suda J.M.) Áramlástan (GPK Ipari termék- és formaterv. + Mechatr. BSc)                       514p=max.70p Az áramlástan alapjai (VBK, Környezetmérnök BSc)                                         518p=max.90p KIDOLGOZÁSI IDŐ 120 perc          "
+    },
+    {
+      "file": "05_Vizsga/Korabbi_minta_vizsgasorok/2025/vzh_BMEGEÁTARAM_20251218.md",
+      "year": "2025",
+      "pages": 6,
+      "images": 47,
+      "cleaned_chars": 9221,
+      "topic_ids": [
+        17,
+        11,
+        15,
+        16,
+        7,
+        5,
+        13,
+        3
+      ],
+      "top_topics": [
+        {
+          "id": 17,
+          "score": 12.87,
+          "matched": [
+            "aerodinamikai",
+            "ellenállás",
+            "felhajtóerő",
+            "erőtényező",
+            "ellenállástényező",
+            "ellenállásfelület",
+            "veszteségteljesítmény",
+            "szárny",
+            "áramvonal"
+          ]
+        },
+        {
+          "id": 11,
+          "score": 7.87,
+          "matched": [
+            "borda",
+            "carnot",
+            "borda-carnot",
+            "veszteség"
+          ]
+        },
+        {
+          "id": 15,
+          "score": 7.77,
+          "matched": [
+            "kibővített bernoulli",
+            "nyomásveszteség",
+            "idom",
+            "szelep"
+          ]
+        },
+        {
+          "id": 16,
+          "score": 7.56,
+          "matched": [
+            "csősúrlódás",
+            "egyenértékű átmérő",
+            "érdes",
+            "csővezeték"
+          ]
+        },
+        {
+          "id": 7,
+          "score": 6.69,
+          "matched": [
+            "bernoulli",
+            "stacioner",
+            "statikus nyomás",
+            "dinamikus nyomás"
+          ]
+        },
+        {
+          "id": 5,
+          "score": 6.58,
+          "matched": [
+            "folyadékfelszín",
+            "felhajtóerő",
+            "gát"
+          ]
+        }
+      ],
+      "snippet": "BMEGEÁT -AKM1, -BT11, -BM11, -BM21          ÁRAMLÁSTAN VIZSGA                        (előadó: Dr. Suda J.M.) Áramlástan (GPK Ipari termék- és formatervező, Mechatronikai mérnök BSc)  5max.14p=max.70p Az áramlástan alapjai (VBK, Környezetmérnök BSc)                                                 5max.18p=max.90p KIDOLGOZÁSI IDŐ: 120 perc       "
+    },
+    {
+      "file": "05_Vizsga/Korabbi_minta_vizsgasorok/2026/vzh_BMEGEÁTARAM_20260108.md",
+      "year": "2026",
+      "pages": 6,
+      "images": 58,
+      "cleaned_chars": 9594,
+      "topic_ids": [
+        17,
+        15,
+        16,
+        13,
+        3,
+        7,
+        2,
+        5
+      ],
+      "top_topics": [
+        {
+          "id": 17,
+          "score": 14.56,
+          "matched": [
+            "aerodinamikai",
+            "ellenállás",
+            "felhajtóerő",
+            "erőtényező",
+            "ellenállástényező",
+            "ellenállásfelület",
+            "veszteségteljesítmény",
+            "szárny",
+            "profil",
+            "áramvonal"
+          ]
+        },
+        {
+          "id": 15,
+          "score": 12.3,
+          "matched": [
+            "kibővített bernoulli",
+            "veszteségtényező",
+            "nyomásveszteség",
+            "idom",
+            "szelep",
+            "szivattyú"
+          ]
+        },
+        {
+          "id": 16,
+          "score": 7.58,
+          "matched": [
+            "csősúrlódás",
+            "érdes",
+            "sima",
+            "csővezeték"
+          ]
+        },
+        {
+          "id": 13,
+          "score": 6.39,
+          "matched": [
+            "hasonlóság",
+            "hasonlósági szám",
+            "reynolds",
+            "modell"
+          ]
+        },
+        {
+          "id": 3,
+          "score": 5.39,
+          "matched": [
+            "térfogatáram",
+            "tömegáram",
+            "ellenőrző felület"
+          ]
+        },
+        {
+          "id": 7,
+          "score": 5.39,
+          "matched": [
+            "bernoulli",
+            "stacioner",
+            "dinamikus nyomás"
+          ]
+        }
+      ],
+      "snippet": "BMEGEÁT -AKM1, -BT11, -BM11, -BM21          ÁRAMLÁSTAN VIZSGA                        (előadó: Dr. Suda J.M.) Áramlástan (GPK Ipari termék- és formatervező, Mechatronikai mérnök BSc)  5max.14p=max.70p Az áramlástan alapjai (VBK, Környezetmérnök BSc)                                                 5max.18p=max.90p KIDOLGOZÁSI IDŐ: 120 perc       "
+    },
+    {
+      "file": "05_Vizsga/Korabbi_minta_vizsgasorok/2026/vzh_BMEGEÁTARAM_20260115.md",
+      "year": "2026",
+      "pages": 6,
+      "images": 42,
+      "cleaned_chars": 9102,
+      "topic_ids": [
+        17,
+        15,
+        16,
+        7,
+        9,
+        2,
+        3,
+        5
+      ],
+      "top_topics": [
+        {
+          "id": 17,
+          "score": 14.64,
+          "matched": [
+            "aerodinamikai",
+            "ellenállás",
+            "felhajtóerő",
+            "ellenállástényező",
+            "siklószám",
+            "ellenállásfelület",
+            "veszteségteljesítmény",
+            "áramvonal"
+          ]
+        },
+        {
+          "id": 15,
+          "score": 8.89,
+          "matched": [
+            "kibővített bernoulli",
+            "veszteségtényező",
+            "nyomásveszteség",
+            "idom",
+            "szelep"
+          ]
+        },
+        {
+          "id": 16,
+          "score": 5.64,
+          "matched": [
+            "csősúrlódás",
+            "érdes",
+            "sima"
+          ]
+        },
+        {
+          "id": 7,
+          "score": 5.61,
+          "matched": [
+            "bernoulli",
+            "stacioner",
+            "dinamikus nyomás"
+          ]
+        },
+        {
+          "id": 9,
+          "score": 4.69,
+          "matched": [
+            "ellenőrző felület",
+            "vízsugár",
+            "lapát"
+          ]
+        },
+        {
+          "id": 2,
+          "score": 4.3,
+          "matched": [
+            "áramvonal",
+            "stacioner"
+          ]
+        }
+      ],
+      "snippet": "BMEGEÁT -AKM1, -BT11, -BM11, -BM21          ÁRAMLÁSTAN VIZSGA                        (előadó: Dr. Suda J.M.) Áramlástan (GPK Ipari termék- és formatervező, Mechatronikai mérnök BSc)  5max.14p=max.70p Az áramlástan alapjai (VBK, Környezetmérnök BSc)                                                 5max.18p=max.90p KIDOLGOZÁSI IDŐ: 120 perc       "
+    },
+    {
+      "file": "05_Vizsga/Korabbi_minta_vizsgasorok/2026/vzh_BMEGEÁTARAM_20260122.md",
+      "year": "2026",
+      "pages": 6,
+      "images": 41,
+      "cleaned_chars": 9380,
+      "topic_ids": [
+        17,
+        7,
+        15,
+        16,
+        3,
+        5,
+        2,
+        11
+      ],
+      "top_topics": [
+        {
+          "id": 17,
+          "score": 14.76,
+          "matched": [
+            "aerodinamikai",
+            "ellenállás",
+            "felhajtóerő",
+            "ellenállástényező",
+            "siklószám",
+            "ellenállásfelület",
+            "veszteségteljesítmény",
+            "áramvonal"
+          ]
+        },
+        {
+          "id": 7,
+          "score": 8.77,
+          "matched": [
+            "bernoulli",
+            "stacioner",
+            "statikus nyomás",
+            "dinamikus nyomás"
+          ]
+        },
+        {
+          "id": 15,
+          "score": 7.79,
+          "matched": [
+            "veszteséges bernoulli",
+            "veszteségtényező",
+            "nyomásveszteség",
+            "idom",
+            "szelep"
+          ]
+        },
+        {
+          "id": 16,
+          "score": 6.33,
+          "matched": [
+            "csősúrlódás",
+            "érdes",
+            "csővezeték"
+          ]
+        },
+        {
+          "id": 3,
+          "score": 5.39,
+          "matched": [
+            "térfogatáram",
+            "tömegáram",
+            "ellenőrző felület"
+          ]
+        },
+        {
+          "id": 5,
+          "score": 4.79,
+          "matched": [
+            "folyadékfelszín",
+            "felhajtóerő",
+            "gát"
+          ]
+        }
+      ],
+      "snippet": "BMEGEÁT -AKM1, -BT11, -BM11, -BM21          ÁRAMLÁSTAN VIZSGA                        (előadó: Dr. Suda J.M.) Áramlástan (GPK Ipari termék- és formatervező, Mechatronikai mérnök BSc)  5max.14p=max.70p Az áramlástan alapjai (VBK, Környezetmérnök BSc)                                                 5max.18p=max.90p KIDOLGOZÁSI IDŐ: 120 perc       "
+    },
+    {
+      "file": "05_Vizsga/Korabbi_minta_vizsgasorok/2026/vzh_BMEGEÁTARAM_20260129.md",
+      "year": "2026",
+      "pages": 6,
+      "images": 39,
+      "cleaned_chars": 8923,
+      "topic_ids": [
+        17,
+        15,
+        5,
+        16,
+        7,
+        2,
+        3,
+        11
+      ],
+      "top_topics": [
+        {
+          "id": 17,
+          "score": 14.22,
+          "matched": [
+            "aerodinamikai",
+            "ellenállás",
+            "felhajtóerő",
+            "ellenállástényező",
+            "siklószám",
+            "ellenállásfelület",
+            "veszteségteljesítmény",
+            "áramvonal"
+          ]
+        },
+        {
+          "id": 15,
+          "score": 8.08,
+          "matched": [
+            "veszteséges bernoulli",
+            "veszteségtényező",
+            "nyomásveszteség",
+            "idom",
+            "szelep"
+          ]
+        },
+        {
+          "id": 5,
+          "score": 5.89,
+          "matched": [
+            "folyadékfelszín",
+            "felhajtóerő",
+            "gát"
+          ]
+        },
+        {
+          "id": 16,
+          "score": 5.64,
+          "matched": [
+            "csősúrlódás",
+            "érdes",
+            "csővezeték"
+          ]
+        },
+        {
+          "id": 7,
+          "score": 5.61,
+          "matched": [
+            "bernoulli",
+            "stacioner",
+            "dinamikus nyomás"
+          ]
+        },
+        {
+          "id": 2,
+          "score": 4.71,
+          "matched": [
+            "áramvonal",
+            "stacioner"
+          ]
+        }
+      ],
+      "snippet": "BMEGEÁT -AKM1, -BT11, -BM11, -BM21          ÁRAMLÁSTAN VIZSGA                        (előadó: Dr. Suda J.M.) Áramlástan (GPK Ipari termék- és formatervező, Mechatronikai mérnök BSc)  5max.14p=max.70p Az áramlástan alapjai (VBK, Környezetmérnök BSc)                                                 5max.18p=max.90p KIDOLGOZÁSI IDŐ: 120 perc       "
+    },
+    {
+      "file": "05_Vizsga/Korabbi_minta_vizsgasorok/2026/vzh_BMEGEÁTARAM_20260604.md",
+      "year": "2026",
+      "pages": 6,
+      "images": 44,
+      "cleaned_chars": 8907,
+      "topic_ids": [
+        17,
+        15,
+        7,
+        5,
+        3,
+        16,
+        2,
+        11
+      ],
+      "top_topics": [
+        {
+          "id": 17,
+          "score": 12.26,
+          "matched": [
+            "aerodinamikai",
+            "ellenállás",
+            "felhajtóerő",
+            "ellenállástényező",
+            "ellenállásfelület",
+            "veszteségteljesítmény",
+            "áramvonal"
+          ]
+        },
+        {
+          "id": 15,
+          "score": 7.79,
+          "matched": [
+            "veszteséges bernoulli",
+            "veszteségtényező",
+            "nyomásveszteség",
+            "idom",
+            "szelep"
+          ]
+        },
+        {
+          "id": 7,
+          "score": 6.48,
+          "matched": [
+            "bernoulli",
+            "stacioner",
+            "statikus nyomás"
+          ]
+        },
+        {
+          "id": 5,
+          "score": 5.48,
+          "matched": [
+            "folyadékfelszín",
+            "felhajtóerő",
+            "gát"
+          ]
+        },
+        {
+          "id": 3,
+          "score": 5.39,
+          "matched": [
+            "térfogatáram",
+            "tömegáram",
+            "ellenőrző felület"
+          ]
+        },
+        {
+          "id": 16,
+          "score": 5.18,
+          "matched": [
+            "érdes",
+            "csővezeték"
+          ]
+        }
+      ],
+      "snippet": "BMEGEÁT -AKM1, -BT11,  -BM21          ÁRAMLÁSTAN VIZSGA                        (előadó: Dr. Suda J.M.) Áramlástan (GPK Ipari termék- és formatervező, Mechatronikai mérnök BSc)  5max.14p=max.70p Az áramlástan alapjai (VBK, Környezetmérnök BSc)                                                 5max.18p=max.90p KIDOLGOZÁSI IDŐ: 120 perc             "
+    },
+    {
+      "file": "05_Vizsga/Korabbi_minta_vizsgasorok/2026/vzh_BMEGEÁTARAM_20260611.md",
+      "year": "2026",
+      "pages": 6,
+      "images": 53,
+      "cleaned_chars": 8514,
+      "topic_ids": [
+        17,
+        15,
+        5,
+        16,
+        2,
+        3,
+        7,
+        11
+      ],
+      "top_topics": [
+        {
+          "id": 17,
+          "score": 12.26,
+          "matched": [
+            "aerodinamikai",
+            "ellenállás",
+            "felhajtóerő",
+            "ellenállástényező",
+            "ellenállásfelület",
+            "veszteségteljesítmény",
+            "áramvonal"
+          ]
+        },
+        {
+          "id": 15,
+          "score": 10.09,
+          "matched": [
+            "veszteséges bernoulli",
+            "veszteségtényező",
+            "nyomásveszteség",
+            "idom",
+            "szelep"
+          ]
+        },
+        {
+          "id": 5,
+          "score": 6.47,
+          "matched": [
+            "folyadékfelszín",
+            "felhajtóerő",
+            "gát"
+          ]
+        },
+        {
+          "id": 16,
+          "score": 5.87,
+          "matched": [
+            "érdes",
+            "csővezeték"
+          ]
+        },
+        {
+          "id": 2,
+          "score": 4.48,
+          "matched": [
+            "áramvonal",
+            "stacioner"
+          ]
+        },
+        {
+          "id": 3,
+          "score": 4.0,
+          "matched": [
+            "térfogatáram",
+            "tömegáram",
+            "ellenőrző felület"
+          ]
+        }
+      ],
+      "snippet": "BMEGEÁT -AKM1, -BT11,  -BM21          ÁRAMLÁSTAN VIZSGA                        (előadó: Dr. Suda J.M.) Áramlástan (GPK Ipari termék- és formatervező, Mechatronikai mérnök BSc)  5max.14p=max.70p Az áramlástan alapjai (VBK, Környezetmérnök BSc)                                                 5max.18p=max.90p KIDOLGOZÁSI IDŐ: 120 perc             "
+    },
+    {
+      "file": "05_Vizsga/Korabbi_minta_vizsgasorok/2026/vzh_BMEGEÁTARAM_20260618.md",
+      "year": "2026",
+      "pages": 6,
+      "images": 51,
+      "cleaned_chars": 9531,
+      "topic_ids": [
+        17,
+        16,
+        9,
+        15,
+        2,
+        3,
+        5,
+        11
+      ],
+      "top_topics": [
+        {
+          "id": 17,
+          "score": 18.61,
+          "matched": [
+            "aerodinamikai",
+            "ellenállás",
+            "felhajtóerő",
+            "ellenállástényező",
+            "nyomástényező",
+            "siklószám",
+            "ellenállásfelület",
+            "veszteségteljesítmény",
+            "szárny",
+            "profil",
+            "áramvonal"
+          ]
+        },
+        {
+          "id": 16,
+          "score": 9.81,
+          "matched": [
+            "csősúrlódás",
+            "egyenértékű átmérő",
+            "érdes",
+            "sima",
+            "csővezeték"
+          ]
+        },
+        {
+          "id": 9,
+          "score": 9.79,
+          "matched": [
+            "impulzustétel",
+            "impulzus",
+            "ellenőrző felület",
+            "lapát",
+            "könyök",
+            "szilárd test"
+          ]
+        },
+        {
+          "id": 15,
+          "score": 9.4,
+          "matched": [
+            "kibővített bernoulli",
+            "veszteségtényező",
+            "nyomásveszteség",
+            "idom",
+            "szelep"
+          ]
+        },
+        {
+          "id": 2,
+          "score": 5.2,
+          "matched": [
+            "áramvonal",
+            "áramcső",
+            "stacioner"
+          ]
+        },
+        {
+          "id": 3,
+          "score": 5.0,
+          "matched": [
+            "térfogatáram",
+            "tömegáram",
+            "áramcső",
+            "ellenőrző felület"
+          ]
+        }
+      ],
+      "snippet": "BMEGEÁT AKM1 n/v, BT11 n/v, BM21 n/v      ÁRAMLÁSTAN VIZSGA                        (előadó: Dr. Suda J.M.) Áramlástan (GPK Ipari termék- és formatervező, Mechatronikai mérnök BSc)  5max.14p=max.70p Az áramlástan alapjai (VBK, Környezetmérnök BSc)                                                 5max.18p=max.90p KIDOLGOZÁSI IDŐ: 120 perc         "
+    },
+    {
+      "file": "05_Vizsga/Korabbi_minta_vizsgasorok/2026/vzh_BMEGEÁTARAM_20260625.md",
+      "year": "2026",
+      "pages": 6,
+      "images": 55,
+      "cleaned_chars": 8661,
+      "topic_ids": [
+        17,
+        16,
+        15,
+        7,
+        2,
+        3,
+        5,
+        11
+      ],
+      "top_topics": [
+        {
+          "id": 17,
+          "score": 16.53,
+          "matched": [
+            "aerodinamikai",
+            "ellenállás",
+            "felhajtóerő",
+            "ellenállástényező",
+            "nyomástényező",
+            "siklószám",
+            "ellenállásfelület",
+            "veszteségteljesítmény",
+            "szárny",
+            "profil",
+            "áramvonal"
+          ]
+        },
+        {
+          "id": 16,
+          "score": 8.33,
+          "matched": [
+            "csősúrlódás",
+            "egyenértékű átmérő",
+            "érdes",
+            "csővezeték"
+          ]
+        },
+        {
+          "id": 15,
+          "score": 6.79,
+          "matched": [
+            "kibővített bernoulli",
+            "nyomásveszteség",
+            "idom",
+            "szelep"
+          ]
+        },
+        {
+          "id": 7,
+          "score": 5.1,
+          "matched": [
+            "bernoulli",
+            "stacioner",
+            "dinamikus nyomás"
+          ]
+        },
+        {
+          "id": 2,
+          "score": 4.2,
+          "matched": [
+            "áramvonal",
+            "stacioner"
+          ]
+        },
+        {
+          "id": 3,
+          "score": 4.0,
+          "matched": [
+            "térfogatáram",
+            "tömegáram",
+            "ellenőrző felület"
+          ]
+        }
+      ],
+      "snippet": "BMEGEÁT AKM1 n/v, BT11 n/v, BM21 n/v      ÁRAMLÁSTAN VIZSGA                        (előadó: Dr. Suda J.M.) Áramlástan (GPK Ipari termék- és formatervező, Mechatronikai mérnök BSc)  5max.14p=max.70p Az áramlástan alapjai (VBK, Környezetmérnök BSc)                                                 5max.18p=max.90p KIDOLGOZÁSI IDŐ: 120 perc         "
+    },
+    {
+      "file": "05_Vizsga/Korabbi_minta_vizsgasorok/2026/vzh_BMEGEÁTARAM_20261217.md",
+      "year": "2026",
+      "pages": 8,
+      "images": 13,
+      "cleaned_chars": 8030,
+      "topic_ids": [
+        17,
+        16,
+        5,
+        15,
+        3,
+        2,
+        11,
+        1
+      ],
+      "top_topics": [
+        {
+          "id": 17,
+          "score": 11.89,
+          "matched": [
+            "aerodinamikai",
+            "ellenállás",
+            "felhajtóerő",
+            "ellenállástényező",
+            "nyomástényező",
+            "siklószám",
+            "ellenállásfelület",
+            "veszteségteljesítmény",
+            "áramvonal"
+          ]
+        },
+        {
+          "id": 16,
+          "score": 6.64,
+          "matched": [
+            "csősúrlódás",
+            "érdes",
+            "sima",
+            "csővezeték"
+          ]
+        },
+        {
+          "id": 5,
+          "score": 5.89,
+          "matched": [
+            "folyadékfelszín",
+            "felhajtóerő",
+            "gát"
+          ]
+        },
+        {
+          "id": 15,
+          "score": 4.39,
+          "matched": [
+            "veszteségtényező",
+            "idom",
+            "szelep"
+          ]
+        },
+        {
+          "id": 3,
+          "score": 4.0,
+          "matched": [
+            "térfogatáram",
+            "tömegáram",
+            "ellenőrző felület"
+          ]
+        },
+        {
+          "id": 2,
+          "score": 2.69,
+          "matched": [
+            "áramvonal",
+            "stacioner"
+          ]
+        }
+      ],
+      "snippet": "BMEGEÁT AKM1 n/v, BT11 n/v, BM21 n/v      ÁRAMLÁSTAN VIZSGA                        (előadó: Dr. Suda J.M.) Áramlástan (GPK Ipari termék- és formatervező, Mechatronikai mérnök BSc)                      max.70p Az áramlástan alapjai (VBK, Környezetmérnök BSc)                                                                      max.90p KIDOLGOZÁSI I"
+    }
+  ],
+  "fakzh": [
+    {
+      "file": "06_Fakultativ_ZH/2026-2027-I/BMEGEATARAM_1fakZH-M_20261030.md",
+      "year": "2026",
+      "pages": 6,
+      "images": 47,
+      "cleaned_chars": 16657,
+      "topic_ids": [
+        2,
+        5,
+        3,
+        1,
+        7,
+        17,
+        15,
+        16
+      ],
+      "top_topics": [
+        {
+          "id": 2,
+          "score": 11.4,
+          "matched": [
+            "konvektív",
+            "áramvonal",
+            "áramcső",
+            "stacioner",
+            "instacioner"
+          ]
+        },
+        {
+          "id": 5,
+          "score": 9.68,
+          "matched": [
+            "alapegyenlet",
+            "térerősség",
+            "potenciál",
+            "folyadékfelszín",
+            "gát"
+          ]
+        },
+        {
+          "id": 3,
+          "score": 9.5,
+          "matched": [
+            "folytonosság",
+            "kontinuitás",
+            "térfogatáram",
+            "tömegáram",
+            "áramcső"
+          ]
+        },
+        {
+          "id": 1,
+          "score": 8.2,
+          "matched": [
+            "ideális folyadék",
+            "viszkozitás",
+            "csúsztatófeszültség",
+            "dinamikai viszkozitás"
+          ]
+        },
+        {
+          "id": 7,
+          "score": 7.61,
+          "matched": [
+            "bernoulli",
+            "stacioner",
+            "instacioner"
+          ]
+        },
+        {
+          "id": 17,
+          "score": 5.48,
+          "matched": [
+            "ellenállás",
+            "veszteségteljesítmény",
+            "áramvonal"
+          ]
+        }
+      ],
+      "snippet": "ÁRAMLÁSTAN I. FAKZH (2026-2027-I. FÉLÉV, 2026 ŐSZ) 2026.10.30. PÉNTEK 14:15H-15:45H (90 PERC) TEREM: K150 1 Alapszak:……………………………………………………………………………………………… Aláírás:………………..….……………………ÜLŐHELY sorszám: K150/…………… Toll és számológép kivételével semmilyen más segédeszköz nem használható! 1A.FELADAT (ELMÉLETI TESZTKÉRDÉSEK)                     (5×max.1pont"
+    },
+    {
+      "file": "06_Fakultativ_ZH/2026-2027-I/BMEGEATARAM_2fakZH-M_20261214.md",
+      "year": "2026",
+      "pages": 5,
+      "images": 30,
+      "cleaned_chars": 11262,
+      "topic_ids": [
+        17,
+        9,
+        16,
+        15,
+        4,
+        11,
+        13,
+        2
+      ],
+      "top_topics": [
+        {
+          "id": 17,
+          "score": 18.47,
+          "matched": [
+            "aerodinamikai",
+            "ellenállás",
+            "felhajtóerő",
+            "ellenállástényező",
+            "nyomástényező",
+            "ellenállásfelület",
+            "veszteségteljesítmény",
+            "áramvonal",
+            "nyomáseloszlás"
+          ]
+        },
+        {
+          "id": 9,
+          "score": 13.19,
+          "matched": [
+            "impulzustétel",
+            "impulzus",
+            "ellenőrző felület",
+            "lapát",
+            "könyök",
+            "szilárd test"
+          ]
+        },
+        {
+          "id": 16,
+          "score": 10.4,
+          "matched": [
+            "csősúrlódás",
+            "egyenértékű átmérő",
+            "érdes",
+            "sima",
+            "blasius",
+            "csővezeték"
+          ]
+        },
+        {
+          "id": 15,
+          "score": 7.77,
+          "matched": [
+            "kibővített bernoulli",
+            "veszteségtényező",
+            "nyomásveszteség",
+            "idom"
+          ]
+        },
+        {
+          "id": 4,
+          "score": 7.08,
+          "matched": [
+            "euler-egyenlet",
+            "természetes koordináta",
+            "normális irány"
+          ]
+        },
+        {
+          "id": 11,
+          "score": 6.08,
+          "matched": [
+            "borda",
+            "carnot",
+            "borda-carnot",
+            "veszteség"
+          ]
+        }
+      ],
+      "snippet": "ÁRAMLÁSTAN 2. FAKZH (2026-2027-I. FÉLÉV, 2026 ŐSZ) 2026.12.14. HÉTFŐ 10:15H-11:45H (90 PERC) TEREM: K150 1 Tantárgy:      ☐ BMEGEÁTBM21 BSc Mechatronikai mérnök ☐ BMEGEÁTBT11 BSc Ipari termék- és formatervező mérnök ☐ BMEGEÁTAKM1 BSc Környezetmérnök Aláírás:………………..….……………………ÜLŐHELY sorszám: K150/…………… Kék vagy fekete toll és saját számológép kivét"
+    },
+    {
+      "file": "06_Fakultativ_ZH/Korabbiak/2019/BMEGEATARAM_1fakZH_20190402.md",
+      "year": "2019",
+      "pages": 7,
+      "images": 25,
+      "cleaned_chars": 8086,
+      "topic_ids": [
+        2,
+        7,
+        4,
+        1,
+        5,
+        3,
+        17,
+        6
+      ],
+      "top_topics": [
+        {
+          "id": 2,
+          "score": 12.89,
+          "matched": [
+            "deformáció",
+            "lokális gyorsulás",
+            "konvektív",
+            "pálya",
+            "áramvonal",
+            "nyomvonal",
+            "áramcső",
+            "stacioner",
+            "instacioner"
+          ]
+        },
+        {
+          "id": 7,
+          "score": 7.79,
+          "matched": [
+            "bernoulli",
+            "stacioner",
+            "instacioner",
+            "statikus nyomás",
+            "venturi"
+          ]
+        },
+        {
+          "id": 4,
+          "score": 7.1,
+          "matched": [
+            "természetes koordináta",
+            "normális irány",
+            "nyomásgradiens",
+            "térerősség"
+          ]
+        },
+        {
+          "id": 1,
+          "score": 7.08,
+          "matched": [
+            "viszkozitás",
+            "newton",
+            "csúsztatófeszültség",
+            "cseppfolyós",
+            "légnemű"
+          ]
+        },
+        {
+          "id": 5,
+          "score": 6.08,
+          "matched": [
+            "térerősség",
+            "potenciál",
+            "folyadékfelszín",
+            "gát"
+          ]
+        },
+        {
+          "id": 3,
+          "score": 5.1,
+          "matched": [
+            "folytonosság",
+            "térfogatáram",
+            "tömegáram",
+            "áramcső"
+          ]
+        }
+      ],
+      "snippet": "BMEGEÁTAT01-AKM1 ÁRAMLÁSTAN (DR.SUDA-J.M.) I.FAKZH 2019.04.02. K155 (90MIN) 18:15H 1 Aláírás:……………………………………… ÜLŐHELY sorszám…………… PONTSZÁM:Σ50p /             p Toll, fényképes igazolvány, számológépen kívül más segédeszköz nem használható! 1. FELADAT (elméleti kérdések) (10pont = 101pont, csak a tökéletesen jó válasz ér 1-1 pontot) 1.1) Írja fel a"
+    },
+    {
+      "file": "06_Fakultativ_ZH/Korabbiak/2019/BMEGEATARAM_1fakZH_20191107.md",
+      "year": "2019",
+      "pages": 6,
+      "images": 2,
+      "cleaned_chars": 7116,
+      "topic_ids": [
+        2,
+        1,
+        4,
+        7,
+        6,
+        3,
+        17,
+        8
+      ],
+      "top_topics": [
+        {
+          "id": 2,
+          "score": 12.4,
+          "matched": [
+            "deformáció",
+            "lokális gyorsulás",
+            "konvektív",
+            "pálya",
+            "áramvonal",
+            "nyomvonal",
+            "áramcső",
+            "stacioner"
+          ]
+        },
+        {
+          "id": 1,
+          "score": 8.08,
+          "matched": [
+            "viszkozitás",
+            "newton",
+            "csúsztatófeszültség",
+            "cseppfolyós",
+            "légnemű",
+            "súrlódásmentes"
+          ]
+        },
+        {
+          "id": 4,
+          "score": 7.69,
+          "matched": [
+            "euler-egyenlet",
+            "természetes koordináta",
+            "normális irány",
+            "nyomásgradiens",
+            "súrlódásmentes"
+          ]
+        },
+        {
+          "id": 7,
+          "score": 5.61,
+          "matched": [
+            "bernoulli",
+            "stacioner",
+            "statikus nyomás"
+          ]
+        },
+        {
+          "id": 6,
+          "score": 5.09,
+          "matched": [
+            "atmoszféra",
+            "magasság"
+          ]
+        },
+        {
+          "id": 3,
+          "score": 4.0,
+          "matched": [
+            "folytonosság",
+            "térfogatáram",
+            "tömegáram",
+            "áramcső"
+          ]
+        }
+      ],
+      "snippet": "BMEGEÁT-BM11,BT11,AT01,AKM1,AM21 ÁRAMLÁSTAN (DR.SUDA-J.M.) I.FAKZH 2019.11.07. K155 (90MIN) 18:15H 1 Aláírás:…………………………………… ÜLŐHELY sorszám…………… PONTSZÁM:50p /             p Toll, fényképes igazolvány, számológépen kívül más segédeszköz nem használható! 1. FELADAT (elméleti kérdések) (10pont = 101pont, csak a tökéletesen jó válasz ér 1-1 pontot) "
+    },
+    {
+      "file": "06_Fakultativ_ZH/Korabbiak/2019/BMEGEATARAM_2fakZH_20190520.md",
+      "year": "2019",
+      "pages": 8,
+      "images": 17,
+      "cleaned_chars": 9717,
+      "topic_ids": [
+        17,
+        4,
+        9,
+        13,
+        16,
+        5,
+        11,
+        15
+      ],
+      "top_topics": [
+        {
+          "id": 17,
+          "score": 10.69,
+          "matched": [
+            "aerodinamikai",
+            "ellenállás",
+            "felhajtóerő",
+            "erőtényező",
+            "ellenállástényező",
+            "áramvonal",
+            "cl"
+          ]
+        },
+        {
+          "id": 4,
+          "score": 8.69,
+          "matched": [
+            "euler-egyenlet",
+            "természetes koordináta",
+            "normális irány",
+            "nyomásgradiens",
+            "térerősség",
+            "súrlódásmentes"
+          ]
+        },
+        {
+          "id": 9,
+          "score": 7.39,
+          "matched": [
+            "impulzustétel",
+            "impulzus",
+            "ellenőrző felület",
+            "szilárd test"
+          ]
+        },
+        {
+          "id": 13,
+          "score": 6.79,
+          "matched": [
+            "hasonlóság",
+            "hasonlósági szám",
+            "reynolds",
+            "modell"
+          ]
+        },
+        {
+          "id": 16,
+          "score": 6.47,
+          "matched": [
+            "csősúrlódás",
+            "érdes",
+            "csővezeték"
+          ]
+        },
+        {
+          "id": 5,
+          "score": 5.79,
+          "matched": [
+            "térerősség",
+            "folyadékfelszín",
+            "felhajtóerő",
+            "gát"
+          ]
+        }
+      ],
+      "snippet": "BMEGEÁTAT01-AKM1 ÁRAMLÁSTAN (DR.SUDA-J.M.) 2.FAKZH 2019.05.20. K155 (90MIN) 18:15H 1 Aláírás:……………………………………… ÜLŐHELY sorszám…………… PONTSZÁM:Σ50p /             p Toll, fényképes igazolvány, számológépen kívül más segédeszköz nem használható! 1. FELADAT (elméleti kérdések) (10pont = 101pont, csak a tökéletesen jó válasz ér 1-1 pontot) 1.1) Karikázza "
+    },
+    {
+      "file": "06_Fakultativ_ZH/Korabbiak/2019/BMEGEATARAM_2fakZH_20191212.md",
+      "year": "2019",
+      "pages": 6,
+      "images": 2,
+      "cleaned_chars": 7946,
+      "topic_ids": [
+        17,
+        4,
+        16,
+        9,
+        13,
+        15,
+        12,
+        3
+      ],
+      "top_topics": [
+        {
+          "id": 17,
+          "score": 9.58,
+          "matched": [
+            "aerodinamikai",
+            "ellenállás",
+            "erőtényező",
+            "ellenállástényező",
+            "veszteségteljesítmény",
+            "áramvonal"
+          ]
+        },
+        {
+          "id": 4,
+          "score": 9.39,
+          "matched": [
+            "euler-egyenlet",
+            "természetes koordináta",
+            "normális irány",
+            "nyomásgradiens",
+            "térerősség",
+            "súrlódásmentes"
+          ]
+        },
+        {
+          "id": 16,
+          "score": 9.18,
+          "matched": [
+            "csősúrlódás",
+            "egyenértékű átmérő",
+            "érdes",
+            "sima",
+            "csővezeték"
+          ]
+        },
+        {
+          "id": 9,
+          "score": 8.39,
+          "matched": [
+            "impulzustétel",
+            "impulzus",
+            "ellenőrző felület",
+            "könyök",
+            "szilárd test"
+          ]
+        },
+        {
+          "id": 13,
+          "score": 6.39,
+          "matched": [
+            "hasonlóság",
+            "hasonlósági szám",
+            "reynolds",
+            "modell"
+          ]
+        },
+        {
+          "id": 15,
+          "score": 6.3,
+          "matched": [
+            "nyomásveszteség",
+            "idom",
+            "szelep",
+            "szivattyú"
+          ]
+        }
+      ],
+      "snippet": "BMEGEÁTBM11,BT11,AT01,AKM1,AM21 ÁRAMLÁSTAN 2.FAK-ZH (DR.SUDA-J.M.) 2019.12.12. K155 (90MIN) 18:15H-19:45H 1 Aláírás:…………………………………… ÜLŐHELY sorszám…………… PONTSZÁM:50p /             p Toll, fényképes igazolvány, számológépen kívül más segédeszköz nem használható! 1. FELADAT (elméleti kérdések) Csak a tökéletesen jó válasz ér 1-1 pontot) 1.1) Karikázz"
+    },
+    {
+      "file": "06_Fakultativ_ZH/Korabbiak/2020/BMEGEATARAM_1fakZH_20200421.md",
+      "year": "2020",
+      "pages": 8,
+      "images": 5,
+      "cleaned_chars": 12426,
+      "topic_ids": [
+        2,
+        1,
+        5,
+        3,
+        16,
+        6,
+        17,
+        7
+      ],
+      "top_topics": [
+        {
+          "id": 2,
+          "score": 10.09,
+          "matched": [
+            "konvektív",
+            "pálya",
+            "áramvonal",
+            "nyomvonal",
+            "áramcső",
+            "stacioner"
+          ]
+        },
+        {
+          "id": 1,
+          "score": 5.61,
+          "matched": [
+            "viszkozitás",
+            "newton",
+            "csúsztatófeszültség",
+            "cseppfolyós"
+          ]
+        },
+        {
+          "id": 5,
+          "score": 5.0,
+          "matched": [
+            "potenciál",
+            "gát"
+          ]
+        },
+        {
+          "id": 3,
+          "score": 4.0,
+          "matched": [
+            "folytonosság",
+            "térfogatáram",
+            "tömegáram",
+            "áramcső"
+          ]
+        },
+        {
+          "id": 16,
+          "score": 3.95,
+          "matched": [
+            "érdes",
+            "sima"
+          ]
+        },
+        {
+          "id": 6,
+          "score": 3.79,
+          "matched": [
+            "atmoszféra",
+            "magasság"
+          ]
+        }
+      ],
+      "snippet": "ÁRAMLÁSTAN (DR.SUDA J.M.) I.ZH KIADÁS: 2020.04.06. KEDD 18H,  BEADÁSI HATÁRIDŐ: 2020.04.21. KEDD 18H 1 Aláírás:……………………………………… ÜLŐHELY sorszám…XXX… PONTSZÁM:50p /             p 1. FELADAT (elméleti kérdések) (10pont = 101pont, csak a tökéletesen jó válasz ér 1-1 pontot) Csak a teszt megoldását közölje beküldött válaszában egyértelmű pl. táblázato"
+    },
+    {
+      "file": "06_Fakultativ_ZH/Korabbiak/2020/BMEGEATARAM_2fakZH_20200525.md",
+      "year": "2020",
+      "pages": 5,
+      "images": 5,
+      "cleaned_chars": 9597,
+      "topic_ids": [
+        17,
+        11,
+        9,
+        7,
+        15,
+        16,
+        12,
+        8
+      ],
+      "top_topics": [
+        {
+          "id": 17,
+          "score": 11.38,
+          "matched": [
+            "aerodinamikai",
+            "ellenállás",
+            "felhajtóerő",
+            "ellenállástényező",
+            "veszteségteljesítmény",
+            "cl"
+          ]
+        },
+        {
+          "id": 11,
+          "score": 8.89,
+          "matched": [
+            "borda",
+            "carnot",
+            "borda-carnot",
+            "hirtelen keresztmetszet",
+            "veszteség"
+          ]
+        },
+        {
+          "id": 9,
+          "score": 7.48,
+          "matched": [
+            "impulzustétel",
+            "impulzus",
+            "ellenőrző felület",
+            "könyök"
+          ]
+        },
+        {
+          "id": 7,
+          "score": 7.39,
+          "matched": [
+            "stacioner",
+            "statikus nyomás",
+            "dinamikus nyomás",
+            "össznyomás"
+          ]
+        },
+        {
+          "id": 15,
+          "score": 5.0,
+          "matched": [
+            "nyomásveszteség",
+            "idom"
+          ]
+        },
+        {
+          "id": 16,
+          "score": 4.71,
+          "matched": [
+            "érdes",
+            "sima"
+          ]
+        }
+      ],
+      "snippet": "ÁRAMLÁSTAN (DR.SUDA J.M.) 2.FAKZH KIADÁS: 2020.05.19. KEDD 18H, EMAIL BEKÜLDÉSI HATÁRIDŐ: 2020.05.25. HÉTFŐ 12H 1 1)FELADAT (elméleti tesztkérdések) (10+1 pont = 111pont, csak a tökéletesen jó válasz ér 1 pontot) Töltse le a beküldendő doxc file-t és abba írja be a tesztek megoldását a megadott táblázatba! 1.1) Jelölje a visszaküldendő táblázatban"
+    },
+    {
+      "file": "06_Fakultativ_ZH/Korabbiak/2021/BMEGEATARAM_1fakZH_20210329.md",
+      "year": "2021",
+      "pages": 5,
+      "images": 11,
+      "cleaned_chars": 6306,
+      "topic_ids": [
+        7,
+        6,
+        1,
+        2,
+        16,
+        17,
+        5,
+        11
+      ],
+      "top_topics": [
+        {
+          "id": 7,
+          "score": 5.61,
+          "matched": [
+            "bernoulli",
+            "stacioner",
+            "statikus nyomás"
+          ]
+        },
+        {
+          "id": 6,
+          "score": 4.89,
+          "matched": [
+            "atmoszféra",
+            "magasság"
+          ]
+        },
+        {
+          "id": 1,
+          "score": 4.69,
+          "matched": [
+            "viszkozitás",
+            "newton",
+            "csúsztatófeszültség",
+            "súrlódásmentes"
+          ]
+        },
+        {
+          "id": 2,
+          "score": 4.61,
+          "matched": [
+            "lokális gyorsulás",
+            "stacioner"
+          ]
+        },
+        {
+          "id": 16,
+          "score": 2.79,
+          "matched": [
+            "érdes"
+          ]
+        },
+        {
+          "id": 17,
+          "score": 2.69,
+          "matched": [
+            "veszteségteljesítmény",
+            "profil"
+          ]
+        }
+      ],
+      "snippet": "ÁRAMLÁSTAN 1. FAKZH (2021 TAVASZ) 1 1)FELADAT (max. 5pont) (Elméleti tesztkérdések: 51pont. Csak a tökéletesen jó válasz ér 1 pontot) Az alábbihoz hasonló saját táblázatba írja be a tesztek megoldását! Pl. jelöje X-jellel a jó válasz(oka)t. A B C D E 1.1.TESZT 1.2.TESZT 1.3.TESZT 1.4.TESZT 1.5.TESZT 1.1) Adja meg a jó válasz vagy válaszok betűjelé"
+    },
+    {
+      "file": "06_Fakultativ_ZH/Korabbiak/2021/BMEGEATARAM_2fakZH_20211209.md",
+      "year": "2021",
+      "pages": 6,
+      "images": 24,
+      "cleaned_chars": 7420,
+      "topic_ids": [
+        11,
+        17,
+        16,
+        9,
+        5,
+        6,
+        15,
+        3
+      ],
+      "top_topics": [
+        {
+          "id": 11,
+          "score": 10.18,
+          "matched": [
+            "borda",
+            "carnot",
+            "borda-carnot",
+            "hirtelen keresztmetszet",
+            "keresztmetszet-növekedés",
+            "veszteség"
+          ]
+        },
+        {
+          "id": 17,
+          "score": 7.77,
+          "matched": [
+            "aerodinamikai",
+            "ellenállás",
+            "felhajtóerő",
+            "ellenállástényező",
+            "veszteségteljesítmény"
+          ]
+        },
+        {
+          "id": 16,
+          "score": 4.95,
+          "matched": [
+            "csősúrlódás",
+            "érdes",
+            "sima"
+          ]
+        },
+        {
+          "id": 9,
+          "score": 4.69,
+          "matched": [
+            "ellenőrző felület",
+            "vízsugár",
+            "könyök"
+          ]
+        },
+        {
+          "id": 5,
+          "score": 4.3,
+          "matched": [
+            "felhajtóerő",
+            "gát"
+          ]
+        },
+        {
+          "id": 6,
+          "score": 3.79,
+          "matched": [
+            "atmoszféra",
+            "magasság"
+          ]
+        }
+      ],
+      "snippet": "ÁRAMLÁSTAN II. FAKZH (2021-2022-I, 2021 ŐSZ) 2021.12.09. CSÜT 18:15H „K155” 90 PERC 1 Aláírás:…………………….…………………………… ÜLŐHELY sorszám……..…… PONTSZÁM: ……… p 1. FELADAT (elméleti kérdések) (max. 5pont = 51pont. Csak a tökéletesen jó válasz ér 1-1 pontot) 1.1) Karikázza be a helyes válasz vagy válaszok betűjelét! Mely alábbi kifejezést nevezzük a Thomso"
+    },
+    {
+      "file": "06_Fakultativ_ZH/Korabbiak/2022/BMEGEATARAM_1fakZH_20220412.md",
+      "year": "2022",
+      "pages": 5,
+      "images": 22,
+      "cleaned_chars": 6895,
+      "topic_ids": [
+        1,
+        7,
+        5,
+        2,
+        17,
+        3,
+        4,
+        14
+      ],
+      "top_topics": [
+        {
+          "id": 1,
+          "score": 6.39,
+          "matched": [
+            "viszkozitás",
+            "newton",
+            "csúsztatófeszültség",
+            "légnemű",
+            "súrlódásmentes"
+          ]
+        },
+        {
+          "id": 7,
+          "score": 5.95,
+          "matched": [
+            "bernoulli",
+            "stacioner",
+            "statikus nyomás"
+          ]
+        },
+        {
+          "id": 5,
+          "score": 5.48,
+          "matched": [
+            "potenciál",
+            "folyadékfelszín",
+            "gát"
+          ]
+        },
+        {
+          "id": 2,
+          "score": 4.95,
+          "matched": [
+            "konvektív",
+            "áramvonal",
+            "stacioner"
+          ]
+        },
+        {
+          "id": 17,
+          "score": 4.79,
+          "matched": [
+            "veszteségteljesítmény",
+            "profil",
+            "áramvonal"
+          ]
+        },
+        {
+          "id": 3,
+          "score": 3.69,
+          "matched": [
+            "folytonosság",
+            "térfogatáram",
+            "tömegáram"
+          ]
+        }
+      ],
+      "snippet": "ÁRAMLÁSTAN I. FAKZH (2021-2022-II, 2022 TAVASZ) 2022.04.12. KEDD 18:15H-19:45H (90 PERC) TEREM: K155 1 Aláírás:…………………….…………………………… ÜLŐHELY sorszám……..…… PONTSZÁM: ……… p 1. FELADAT (elméleti kérdések) (max. 5pont = 51pont. Csak a tökéletesen jó válasz ér 1-1 pontot) 1.1) Karikázza be a helyes válasz vagy válaszok betűjelét! Légnemű közeg (pl. leve"
+    },
+    {
+      "file": "06_Fakultativ_ZH/Korabbiak/2022/BMEGEATARAM_1fakZH_20221027.md",
+      "year": "2022",
+      "pages": 5,
+      "images": 21,
+      "cleaned_chars": 5837,
+      "topic_ids": [
+        7,
+        1,
+        5,
+        2,
+        16,
+        17,
+        3,
+        11
+      ],
+      "top_topics": [
+        {
+          "id": 7,
+          "score": 7.48,
+          "matched": [
+            "bernoulli",
+            "stacioner",
+            "instacioner",
+            "statikus nyomás"
+          ]
+        },
+        {
+          "id": 1,
+          "score": 6.79,
+          "matched": [
+            "viszkozitás",
+            "newton",
+            "csúsztatófeszültség",
+            "cseppfolyós",
+            "súrlódásmentes"
+          ]
+        },
+        {
+          "id": 5,
+          "score": 5.48,
+          "matched": [
+            "potenciál",
+            "folyadékfelszín",
+            "gát"
+          ]
+        },
+        {
+          "id": 2,
+          "score": 5.1,
+          "matched": [
+            "konvektív",
+            "áramvonal",
+            "stacioner",
+            "instacioner"
+          ]
+        },
+        {
+          "id": 16,
+          "score": 4.48,
+          "matched": [
+            "érdes",
+            "csővezeték"
+          ]
+        },
+        {
+          "id": 17,
+          "score": 4.1,
+          "matched": [
+            "veszteségteljesítmény",
+            "profil",
+            "áramvonal"
+          ]
+        }
+      ],
+      "snippet": "ÁRAMLÁSTAN I. FAKZH (2022-2023-I, 2022 ŐSZ) 2022.10.27. CSÜT 18:15H-19:45H (90 PERC) TEREM: KM34 1 Aláírás:…………………….……………………ÜLŐHELY sorszám: KM34/……..…… PONTSZÁM: ……..…… p 1. FELADAT (elméleti kérdések) (max. 5pont = 51pont. Csak a tökéletesen jó válasz ér 1-1 pontot) 1.1) Karikázza be az összes helyes válasz betűjelét! Cseppfolyós közeg (pl. víz)"
+    },
+    {
+      "file": "06_Fakultativ_ZH/Korabbiak/2022/BMEGEATARAM_2fakZH_20220519.md",
+      "year": "2022",
+      "pages": 5,
+      "images": 26,
+      "cleaned_chars": 7346,
+      "topic_ids": [
+        9,
+        16,
+        3,
+        15,
+        2,
+        11,
+        7,
+        1
+      ],
+      "top_topics": [
+        {
+          "id": 9,
+          "score": 8.87,
+          "matched": [
+            "impulzustétel",
+            "impulzus",
+            "ellenőrző felület",
+            "vízsugár"
+          ]
+        },
+        {
+          "id": 16,
+          "score": 6.71,
+          "matched": [
+            "csősúrlódás",
+            "érdes",
+            "csővezeték",
+            "lambda"
+          ]
+        },
+        {
+          "id": 3,
+          "score": 4.39,
+          "matched": [
+            "folytonosság",
+            "ellenőrző felület"
+          ]
+        },
+        {
+          "id": 15,
+          "score": 4.39,
+          "matched": [
+            "veszteségtényező",
+            "nyomásveszteség",
+            "idom"
+          ]
+        },
+        {
+          "id": 2,
+          "score": 4.1,
+          "matched": [
+            "áramvonal",
+            "stacioner",
+            "instacioner"
+          ]
+        },
+        {
+          "id": 11,
+          "score": 3.39,
+          "matched": [
+            "borda",
+            "veszteség"
+          ]
+        }
+      ],
+      "snippet": "ÁRAMLÁSTAN II. FAKZH (2021-2022-II, 2022 TAVASZ) 2022.05.19. CSÜT 18:15H-19:45H (90 PERC) TEREM: K155 1 Aláírás:…………………….…………………………… ÜLŐHELY sorszám……..…… PONTSZÁM: ……… p 1. FELADAT (max.Σ5pont = 51pont. Csak a tökéletesen jó válasz ér kérdésenként 1 pontot) 1.1) Környezeti adatok z0=0m tengerszinten: p0=101325Pa, T0=288K, illetve R=287J/(kg∙K), g"
+    },
+    {
+      "file": "06_Fakultativ_ZH/Korabbiak/2022/BMEGEATARAM_2fakZH_20221208.md",
+      "year": "2022",
+      "pages": 4,
+      "images": 7,
+      "cleaned_chars": 5524,
+      "topic_ids": [
+        17,
+        9,
+        16,
+        2,
+        15,
+        11,
+        7,
+        3
+      ],
+      "top_topics": [
+        {
+          "id": 17,
+          "score": 13.66,
+          "matched": [
+            "aerodinamikai",
+            "ellenállás",
+            "felhajtóerő",
+            "ellenállástényező",
+            "siklószám",
+            "ellenállásfelület",
+            "veszteségteljesítmény",
+            "áramvonal"
+          ]
+        },
+        {
+          "id": 9,
+          "score": 7.08,
+          "matched": [
+            "impulzustétel",
+            "impulzus",
+            "ellenőrző felület",
+            "vízsugár"
+          ]
+        },
+        {
+          "id": 16,
+          "score": 6.64,
+          "matched": [
+            "csősúrlódás",
+            "érdes",
+            "sima",
+            "csővezeték"
+          ]
+        },
+        {
+          "id": 2,
+          "score": 4.79,
+          "matched": [
+            "áramvonal",
+            "stacioner",
+            "instacioner"
+          ]
+        },
+        {
+          "id": 15,
+          "score": 4.79,
+          "matched": [
+            "nyomásveszteség",
+            "idom",
+            "szivattyú"
+          ]
+        },
+        {
+          "id": 11,
+          "score": 3.79,
+          "matched": [
+            "borda",
+            "veszteség"
+          ]
+        }
+      ],
+      "snippet": "ÁRAMLÁSTAN 2. FAKZH (2022-2023-I, 2022 ŐSZ) 2022.12.08. CSÜT 18:15H-19:45H (90 PERC) TEREM: KM34 1 Aláírás:…………………….……………………ÜLŐHELY sorszám: KM34/……..…… Toll (rajzhoz ceruza) és számológép kivételével semmilyen segédeszköz nem használható! PONTSZÁM: ……..…… p 1. FELADAT (elméleti kérdések) (max. 5pont = 51pont. Csak a tökéletesen jó válasz ér 1-1 p"
+    },
+    {
+      "file": "06_Fakultativ_ZH/Korabbiak/2023/BMEGEATARAM_1fakZH_20230413_A.md",
+      "year": "2023",
+      "pages": 4,
+      "images": 33,
+      "cleaned_chars": 10508,
+      "topic_ids": [
+        5,
+        1,
+        3,
+        12,
+        4,
+        2,
+        17,
+        7
+      ],
+      "top_topics": [
+        {
+          "id": 5,
+          "score": 13.32,
+          "matched": [
+            "hidrosztatika",
+            "alapegyenlet",
+            "térerősség",
+            "potenciál",
+            "folyadékfelszín",
+            "gát"
+          ]
+        },
+        {
+          "id": 1,
+          "score": 13.17,
+          "matched": [
+            "viszkozitás",
+            "newton",
+            "csúsztatófeszültség",
+            "dinamikai viszkozitás",
+            "cseppfolyós",
+            "súrlódásmentes"
+          ]
+        },
+        {
+          "id": 3,
+          "score": 7.77,
+          "matched": [
+            "folytonosság",
+            "kontinuitás",
+            "térfogatáram",
+            "tömegáram",
+            "áramcső"
+          ]
+        },
+        {
+          "id": 12,
+          "score": 5.22,
+          "matched": [
+            "valós közeg"
+          ]
+        },
+        {
+          "id": 4,
+          "score": 4.69,
+          "matched": [
+            "euler-egyenlet",
+            "nyomásgradiens",
+            "térerősség",
+            "súrlódásmentes"
+          ]
+        },
+        {
+          "id": 2,
+          "score": 4.39,
+          "matched": [
+            "áramcső",
+            "stacioner",
+            "instacioner"
+          ]
+        }
+      ],
+      "snippet": "ÁRAMLÁSTAN I. FAKZH (2022-2023-II, 2023 TAVASZ) 2023.04.13. CSÜT 18:15H-19:45H (90 PERC) TEREM: KM34 1 Alapszak:……..…MEGOLDÁS……………………………………………………………... Aláírás:…………………….……………………ÜLŐHELY sorszám: KM34/……..…… 1.FELADAT (ELMÉLET, max.5pont = 51pont. Csak a tökéletesen jó válasz ér 1 pontot) 1.1) Karikázza be (jelölje egyértelműen) az összes helyes meg"
+    },
+    {
+      "file": "06_Fakultativ_ZH/Korabbiak/2023/BMEGEATARAM_1fakZH_20230413_B.md",
+      "year": "2023",
+      "pages": 4,
+      "images": 32,
+      "cleaned_chars": 10500,
+      "topic_ids": [
+        5,
+        1,
+        3,
+        12,
+        4,
+        2,
+        17,
+        7
+      ],
+      "top_topics": [
+        {
+          "id": 5,
+          "score": 13.32,
+          "matched": [
+            "hidrosztatika",
+            "alapegyenlet",
+            "térerősség",
+            "potenciál",
+            "folyadékfelszín",
+            "gát"
+          ]
+        },
+        {
+          "id": 1,
+          "score": 13.17,
+          "matched": [
+            "viszkozitás",
+            "newton",
+            "csúsztatófeszültség",
+            "dinamikai viszkozitás",
+            "cseppfolyós",
+            "súrlódásmentes"
+          ]
+        },
+        {
+          "id": 3,
+          "score": 7.77,
+          "matched": [
+            "folytonosság",
+            "kontinuitás",
+            "térfogatáram",
+            "tömegáram",
+            "áramcső"
+          ]
+        },
+        {
+          "id": 12,
+          "score": 5.22,
+          "matched": [
+            "valós közeg"
+          ]
+        },
+        {
+          "id": 4,
+          "score": 4.69,
+          "matched": [
+            "euler-egyenlet",
+            "nyomásgradiens",
+            "térerősség",
+            "súrlódásmentes"
+          ]
+        },
+        {
+          "id": 2,
+          "score": 4.39,
+          "matched": [
+            "áramcső",
+            "stacioner",
+            "instacioner"
+          ]
+        }
+      ],
+      "snippet": "ÁRAMLÁSTAN I. FAKZH (2022-2023-II, 2023 TAVASZ) 2023.04.13. CSÜT 18:15H-19:45H (90 PERC) TEREM: KM34 1 Alapszak:……..……MEGOLDÁS………………………………………………………... Aláírás:…………………….……………………ÜLŐHELY sorszám: KM34/……..…… 1.FELADAT (ELMÉLET, max.5pont = 51pont. Csak a tökéletesen jó válasz ér 1 pontot) 1.1) Karikázza be (jelölje egyértelműen) az összes helyes megá"
+    },
+    {
+      "file": "06_Fakultativ_ZH/Korabbiak/2023/BMEGEATARAM_1fakZH_20230414_C.md",
+      "year": "2023",
+      "pages": 4,
+      "images": 32,
+      "cleaned_chars": 10540,
+      "topic_ids": [
+        5,
+        1,
+        3,
+        12,
+        4,
+        2,
+        17,
+        7
+      ],
+      "top_topics": [
+        {
+          "id": 5,
+          "score": 13.32,
+          "matched": [
+            "hidrosztatika",
+            "alapegyenlet",
+            "térerősség",
+            "potenciál",
+            "folyadékfelszín",
+            "gát"
+          ]
+        },
+        {
+          "id": 1,
+          "score": 13.17,
+          "matched": [
+            "viszkozitás",
+            "newton",
+            "csúsztatófeszültség",
+            "dinamikai viszkozitás",
+            "cseppfolyós",
+            "súrlódásmentes"
+          ]
+        },
+        {
+          "id": 3,
+          "score": 7.77,
+          "matched": [
+            "folytonosság",
+            "kontinuitás",
+            "térfogatáram",
+            "tömegáram",
+            "áramcső"
+          ]
+        },
+        {
+          "id": 12,
+          "score": 5.22,
+          "matched": [
+            "valós közeg"
+          ]
+        },
+        {
+          "id": 4,
+          "score": 4.69,
+          "matched": [
+            "euler-egyenlet",
+            "nyomásgradiens",
+            "térerősség",
+            "súrlódásmentes"
+          ]
+        },
+        {
+          "id": 2,
+          "score": 4.39,
+          "matched": [
+            "áramcső",
+            "stacioner",
+            "instacioner"
+          ]
+        }
+      ],
+      "snippet": "ÁRAMLÁSTAN I. FAKZH (2022-2023-II, 2023 TAVASZ) 2023.04.14. PÉNTEK 12:15H-13:45H (90 PERC) TEREM: AE_NAGYLABOR 1 Alapszak:……..……MEGOLDÁS………………………………………………………... Aláírás:…………………….……………………ÜLŐHELY sorszám: KM34/……..…… 1.FELADAT (ELMÉLET, max.5pont = 51pont. Csak a tökéletesen jó válasz ér 1 pontot) 1.1) Karikázza be (jelölje egyértelműen) az összes h"
+    },
+    {
+      "file": "06_Fakultativ_ZH/Korabbiak/2023/BMEGEATARAM_2fakZH_20230601.md",
+      "year": "2023",
+      "pages": 5,
+      "images": 2,
+      "cleaned_chars": 6427,
+      "topic_ids": [
+        9,
+        11,
+        2,
+        7,
+        3,
+        6,
+        8,
+        5
+      ],
+      "top_topics": [
+        {
+          "id": 9,
+          "score": 11.38,
+          "matched": [
+            "impulzustétel",
+            "impulzus",
+            "ellenőrző felület",
+            "lapát",
+            "szilárd test"
+          ]
+        },
+        {
+          "id": 11,
+          "score": 7.69,
+          "matched": [
+            "borda",
+            "carnot",
+            "borda-carnot",
+            "hirtelen keresztmetszet",
+            "keresztmetszet-növekedés",
+            "veszteség"
+          ]
+        },
+        {
+          "id": 2,
+          "score": 7.0,
+          "matched": [
+            "áramvonal",
+            "áramcső",
+            "stacioner",
+            "instacioner"
+          ]
+        },
+        {
+          "id": 7,
+          "score": 5.3,
+          "matched": [
+            "bernoulli",
+            "stacioner",
+            "instacioner"
+          ]
+        },
+        {
+          "id": 3,
+          "score": 4.69,
+          "matched": [
+            "térfogatáram",
+            "áramcső",
+            "ellenőrző felület"
+          ]
+        },
+        {
+          "id": 6,
+          "score": 4.08,
+          "matched": [
+            "atmoszféra",
+            "magasság"
+          ]
+        }
+      ],
+      "snippet": "ÁRAMLÁSTAN 2. FAKZH (2022-2023-II, 2023 TAVASZ) 2023.06.01. CSÜT 18:15H-19:45H (90 PERC) TEREM: KM34 1 Alapszak:……………………………………………….…………………………………………... Aláírás:…………………….……………………ÜLŐHELY sorszám: KM34/……..…… 1.FELADAT (ELMÉLET, max.5pont = 51pont. Tesztenként csak a tökéletesen jó válasz ér 1 pontot) 1.1)TESZT: Karikázza be az összes helyes válasz be"
+    },
+    {
+      "file": "06_Fakultativ_ZH/Korabbiak/2023/BMEGEATARAM_2fakZH_20230602.md",
+      "year": "2023",
+      "pages": 5,
+      "images": 27,
+      "cleaned_chars": 6740,
+      "topic_ids": [
+        9,
+        2,
+        11,
+        3,
+        7,
+        6,
+        15,
+        8
+      ],
+      "top_topics": [
+        {
+          "id": 9,
+          "score": 11.69,
+          "matched": [
+            "impulzustétel",
+            "impulzus",
+            "ellenőrző felület",
+            "vízsugár",
+            "lapát",
+            "szilárd test"
+          ]
+        },
+        {
+          "id": 2,
+          "score": 8.08,
+          "matched": [
+            "lokális gyorsulás",
+            "konvektív",
+            "áramcső",
+            "stacioner",
+            "instacioner"
+          ]
+        },
+        {
+          "id": 11,
+          "score": 7.69,
+          "matched": [
+            "borda",
+            "carnot",
+            "borda-carnot",
+            "hirtelen keresztmetszet",
+            "keresztmetszet-növekedés",
+            "veszteség"
+          ]
+        },
+        {
+          "id": 3,
+          "score": 4.69,
+          "matched": [
+            "térfogatáram",
+            "áramcső",
+            "ellenőrző felület"
+          ]
+        },
+        {
+          "id": 7,
+          "score": 4.39,
+          "matched": [
+            "bernoulli",
+            "stacioner",
+            "instacioner"
+          ]
+        },
+        {
+          "id": 6,
+          "score": 4.08,
+          "matched": [
+            "atmoszféra",
+            "magasság"
+          ]
+        }
+      ],
+      "snippet": "ÁRAMLÁSTAN 2. FAKZH (2022-2023-II, 2023 TAVASZ) 2023.06.02. PÉNTEK 12:15H (90 PERC) TEREM: NAGYLABOR (AE ÉP.) 1 Alapszak:……………………………………………….…………………………………………... Aláírás:…………………….…………………………………………………………………………. 1.FELADAT (ELMÉLET, max.5pont = 51pont. Tesztenként csak a tökéletesen jó válasz ér 1 pontot) 1.1)TESZT: Karikázza be az összes helyes válasz "
+    },
+    {
+      "file": "06_Fakultativ_ZH/Korabbiak/2024/BMEGEATARAM_1fakZH_20240411.md",
+      "year": "2024",
+      "pages": 6,
+      "images": 0,
+      "cleaned_chars": 17403,
+      "topic_ids": [
+        5,
+        7,
+        1,
+        3,
+        2,
+        4,
+        6,
+        16
+      ],
+      "top_topics": [
+        {
+          "id": 5,
+          "score": 17.32,
+          "matched": [
+            "hidrosztatika",
+            "hidrosztatikai",
+            "alapegyenlet",
+            "térerősség",
+            "potenciál",
+            "folyadékfelszín",
+            "gát"
+          ]
+        },
+        {
+          "id": 7,
+          "score": 16.93,
+          "matched": [
+            "bernoulli",
+            "stacioner",
+            "statikus nyomás",
+            "dinamikus nyomás",
+            "össznyomás"
+          ]
+        },
+        {
+          "id": 1,
+          "score": 12.95,
+          "matched": [
+            "viszkozitás",
+            "newton",
+            "csúsztatófeszültség",
+            "dinamikai viszkozitás",
+            "kinematikai viszkozitás"
+          ]
+        },
+        {
+          "id": 3,
+          "score": 12.14,
+          "matched": [
+            "folytonosság",
+            "kontinuitás",
+            "térfogatáram",
+            "tömegáram",
+            "áramcső"
+          ]
+        },
+        {
+          "id": 2,
+          "score": 7.69,
+          "matched": [
+            "deformáció",
+            "áramvonal",
+            "áramcső",
+            "stacioner"
+          ]
+        },
+        {
+          "id": 4,
+          "score": 6.39,
+          "matched": [
+            "euler-egyenlet",
+            "normális irány",
+            "nyomásgradiens",
+            "térerősség"
+          ]
+        }
+      ],
+      "snippet": "ÁRAMLÁSTAN I. FAKZH (2023-2024-II. FÉLÉV, 2024 TAVASZ) 2024.04.11. CSÜT 18:15H-19:45H (90 PERC) TEREM: K155 1 Alapszak:……………………………………………………………………………………………... Aláírás:…………………….……………………ÜLŐHELY sorszám: K155/……..…… Toll és számológép kivételével semmilyen segédeszköz nem használható! 1.FELADAT (ELMÉLET, max.5pont = 51pont. Csak a tökéletesen jó válas"
+    },
+    {
+      "file": "06_Fakultativ_ZH/Korabbiak/2024/BMEGEATARAM_2fakZH_20240523.md",
+      "year": "2024",
+      "pages": 5,
+      "images": 24,
+      "cleaned_chars": 11371,
+      "topic_ids": [
+        17,
+        9,
+        13,
+        7,
+        15,
+        2,
+        3,
+        5
+      ],
+      "top_topics": [
+        {
+          "id": 17,
+          "score": 13.17,
+          "matched": [
+            "aerodinamikai",
+            "ellenállás",
+            "felhajtóerő",
+            "ellenállástényező",
+            "veszteségteljesítmény",
+            "áramvonal",
+            "nyomáseloszlás"
+          ]
+        },
+        {
+          "id": 9,
+          "score": 10.74,
+          "matched": [
+            "impulzustétel",
+            "impulzus",
+            "ellenőrző felület",
+            "vízsugár",
+            "szilárd test"
+          ]
+        },
+        {
+          "id": 13,
+          "score": 8.03,
+          "matched": [
+            "dimenziótlan",
+            "hasonlóság",
+            "reynolds",
+            "modell"
+          ]
+        },
+        {
+          "id": 7,
+          "score": 7.5,
+          "matched": [
+            "bernoulli",
+            "stacioner",
+            "instacioner"
+          ]
+        },
+        {
+          "id": 15,
+          "score": 6.89,
+          "matched": [
+            "kibővített bernoulli",
+            "nyomásveszteség",
+            "idom"
+          ]
+        },
+        {
+          "id": 2,
+          "score": 6.58,
+          "matched": [
+            "áramvonal",
+            "stacioner",
+            "instacioner"
+          ]
+        }
+      ],
+      "snippet": "ÁRAMLÁSTAN II. FAKZH (2023-2024-II. FÉLÉV, 2024 TAVASZ) 2024.05.23. CSÜT 18:15H-19:45H (90 PERC) TEREM: K155 1 Alapszak:….………………………………………………………………………………………... Aláírás:…………………………………………ÜLŐHELY sorszám: K155 /………….. Csak toll és számológép használható! Csak erre a kiadott feladatlapra dolgozzon! 1.FELADAT (ELMÉLET, max.5pont = 51pont. Csak a tökélete"
+    },
+    {
+      "file": "06_Fakultativ_ZH/Korabbiak/2025/BMEGEATARAM_1fakZH_20250403_A.md",
+      "year": "2025",
+      "pages": 5,
+      "images": 38,
+      "cleaned_chars": 13308,
+      "topic_ids": [
+        7,
+        1,
+        3,
+        5,
+        4,
+        2,
+        16,
+        17
+      ],
+      "top_topics": [
+        {
+          "id": 7,
+          "score": 13.41,
+          "matched": [
+            "bernoulli",
+            "stacioner",
+            "instacioner",
+            "statikus nyomás",
+            "dinamikus nyomás",
+            "össznyomás"
+          ]
+        },
+        {
+          "id": 1,
+          "score": 10.79,
+          "matched": [
+            "viszkozitás",
+            "newton",
+            "csúsztatófeszültség",
+            "dinamikai viszkozitás",
+            "súrlódásmentes"
+          ]
+        },
+        {
+          "id": 3,
+          "score": 9.09,
+          "matched": [
+            "folytonosság",
+            "kontinuitás",
+            "tömegmegmaradás",
+            "térfogatáram",
+            "tömegáram"
+          ]
+        },
+        {
+          "id": 5,
+          "score": 8.58,
+          "matched": [
+            "hidrosztatika",
+            "térerősség",
+            "potenciál",
+            "folyadékfelszín",
+            "gát"
+          ]
+        },
+        {
+          "id": 4,
+          "score": 6.69,
+          "matched": [
+            "euler-egyenlet",
+            "természetes koordináta",
+            "térerősség",
+            "centrifugális",
+            "súrlódásmentes"
+          ]
+        },
+        {
+          "id": 2,
+          "score": 4.95,
+          "matched": [
+            "áramvonal",
+            "stacioner",
+            "instacioner"
+          ]
+        }
+      ],
+      "snippet": "ÁRAMLÁSTAN I. FAKZH (2024-2025-II. FÉLÉV, 2025 TAVASZ) 2025.04.03. CSÜT 18:15H-19:45H (90 PERC) TEREM: K155 1 Alapszak:……………………………………………………………………………………………… Aláírás:………………………………………ÜLŐHELY sorszám: K155/…………… Toll és számológép kivételével semmilyen segédeszköz nem használható! 1A.FELADAT (ELMÉLET, max.5pont = 51pont. Csak a tökéletesen jó válasz ér"
+    },
+    {
+      "file": "06_Fakultativ_ZH/Korabbiak/2025/BMEGEATARAM_1fakZH_20250403_B.md",
+      "year": "2025",
+      "pages": 5,
+      "images": 39,
+      "cleaned_chars": 13347,
+      "topic_ids": [
+        7,
+        1,
+        3,
+        5,
+        4,
+        2,
+        16,
+        17
+      ],
+      "top_topics": [
+        {
+          "id": 7,
+          "score": 13.41,
+          "matched": [
+            "bernoulli",
+            "stacioner",
+            "instacioner",
+            "statikus nyomás",
+            "dinamikus nyomás",
+            "össznyomás"
+          ]
+        },
+        {
+          "id": 1,
+          "score": 10.79,
+          "matched": [
+            "viszkozitás",
+            "newton",
+            "csúsztatófeszültség",
+            "dinamikai viszkozitás",
+            "súrlódásmentes"
+          ]
+        },
+        {
+          "id": 3,
+          "score": 9.09,
+          "matched": [
+            "folytonosság",
+            "kontinuitás",
+            "tömegmegmaradás",
+            "térfogatáram",
+            "tömegáram"
+          ]
+        },
+        {
+          "id": 5,
+          "score": 8.58,
+          "matched": [
+            "hidrosztatika",
+            "térerősség",
+            "potenciál",
+            "folyadékfelszín",
+            "gát"
+          ]
+        },
+        {
+          "id": 4,
+          "score": 6.69,
+          "matched": [
+            "euler-egyenlet",
+            "természetes koordináta",
+            "térerősség",
+            "centrifugális",
+            "súrlódásmentes"
+          ]
+        },
+        {
+          "id": 2,
+          "score": 4.95,
+          "matched": [
+            "áramvonal",
+            "stacioner",
+            "instacioner"
+          ]
+        }
+      ],
+      "snippet": "ÁRAMLÁSTAN I. FAKZH (2024-2025-II. FÉLÉV, 2025 TAVASZ) 2025.04.03. CSÜT 18:15H-19:45H (90 PERC) TEREM: K155 1 Alapszak:……………………………………………………………………………………………… Aláírás:………………………………………ÜLŐHELY sorszám: K155/…………… Toll és számológép kivételével semmilyen segédeszköz nem használható! 1B.FELADAT (ELMÉLET, max.5pont = 51pont. Csak a tökéletesen jó válasz ér"
+    },
+    {
+      "file": "06_Fakultativ_ZH/Korabbiak/2025/BMEGEATARAM_1fakZH_20251030.md",
+      "year": "2025",
+      "pages": 5,
+      "images": 34,
+      "cleaned_chars": 7996,
+      "topic_ids": [
+        1,
+        2,
+        5,
+        15,
+        7,
+        4,
+        17,
+        16
+      ],
+      "top_topics": [
+        {
+          "id": 1,
+          "score": 8.08,
+          "matched": [
+            "viszkozitás",
+            "newton",
+            "csúsztatófeszültség",
+            "dinamikai viszkozitás",
+            "súrlódásmentes"
+          ]
+        },
+        {
+          "id": 2,
+          "score": 7.3,
+          "matched": [
+            "lokális gyorsulás",
+            "áramvonal",
+            "stacioner",
+            "instacioner"
+          ]
+        },
+        {
+          "id": 5,
+          "score": 7.08,
+          "matched": [
+            "hidrosztatika",
+            "potenciál",
+            "folyadékfelszín",
+            "pascal",
+            "gát"
+          ]
+        },
+        {
+          "id": 15,
+          "score": 7.03,
+          "matched": [
+            "idom",
+            "szelep",
+            "szivattyú"
+          ]
+        },
+        {
+          "id": 7,
+          "score": 5.3,
+          "matched": [
+            "bernoulli",
+            "stacioner",
+            "instacioner"
+          ]
+        },
+        {
+          "id": 4,
+          "score": 4.69,
+          "matched": [
+            "euler-egyenlet",
+            "természetes koordináta",
+            "súrlódásmentes"
+          ]
+        }
+      ],
+      "snippet": "ÁRAMLÁSTAN I. FAKZH (2025-2026-I. FÉLÉV, 2025 ŐSZ) 2025.10.30. CSÜT 18:15H-19:45H (90 PERC) TEREM: K155 1 Alapszak:……………………………………………………………………………………………… Aláírás:………………………………………ÜLŐHELY sorszám: K155/…………… Toll és számológép kivételével semmilyen segédeszköz nem használható! 1A.FELADAT (ELMÉLET, max.5pont = 51pont. Csak a tökéletesen jó válasz ér 1 p"
+    },
+    {
+      "file": "06_Fakultativ_ZH/Korabbiak/2025/BMEGEATARAM_2fakZH_20251211.md",
+      "year": "2025",
+      "pages": 5,
+      "images": 25,
+      "cleaned_chars": 7071,
+      "topic_ids": [
+        17,
+        9,
+        11,
+        7,
+        16,
+        3,
+        10,
+        2
+      ],
+      "top_topics": [
+        {
+          "id": 17,
+          "score": 15.56,
+          "matched": [
+            "aerodinamikai",
+            "ellenállás",
+            "felhajtóerő",
+            "erőtényező",
+            "ellenállástényező",
+            "siklószám",
+            "ellenállásfelület",
+            "veszteségteljesítmény",
+            "szárny",
+            "áramvonal",
+            "nyomáseloszlás"
+          ]
+        },
+        {
+          "id": 9,
+          "score": 9.58,
+          "matched": [
+            "impulzustétel",
+            "impulzus",
+            "ellenőrző felület",
+            "vízsugár",
+            "könyök"
+          ]
+        },
+        {
+          "id": 11,
+          "score": 6.08,
+          "matched": [
+            "borda",
+            "carnot",
+            "borda-carnot",
+            "veszteség"
+          ]
+        },
+        {
+          "id": 7,
+          "score": 4.69,
+          "matched": [
+            "bernoulli",
+            "stacioner",
+            "dinamikus nyomás"
+          ]
+        },
+        {
+          "id": 16,
+          "score": 4.39,
+          "matched": [
+            "csősúrlódás",
+            "érdes",
+            "sima"
+          ]
+        },
+        {
+          "id": 3,
+          "score": 4.2,
+          "matched": [
+            "ellenőrző felület"
+          ]
+        }
+      ],
+      "snippet": "ÁRAMLÁSTAN 2. FAKZH (2025-2026-I. FÉLÉV, 2025 ŐSZ) 2025.12.11. CSÜT 18:15H-19:45H (90 PERC) TEREM: K155 Alapszak:……………………………………………………………………………………………… Aláírás:………………………………………ÜLŐHELY sorszám: K155/…………… Toll és számológép kivételével semmilyen segédeszköz nem használható! 1A.FELADAT (ELMÉLET, max.5pont = 51pont. Csak a tökéletesen jó válasz ér 1 pon"
+    }
+  ]
+}

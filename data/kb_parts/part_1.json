@@ -1,0 +1,484 @@
+[
+  {
+    "id": 1,
+    "title": "Ideális és valós folyadékok, Newton viszkozitási törvénye",
+    "requires_derivation": false,
+    "prompt": "Definiálja az ideális folyadék fogalmát, hasonlítsa össze a valós és ideális folyadékokat! Cseppfolyós és légnemű közegek tulajdonságainak összehasonlítása. Ismertesse vázlatrajzzal és magyarázza Newton viszkozitási törvényét!",
+    "exam_hits": 9,
+    "fakzh_hits": 17,
+    "summary": "A folyadékok a szilárd testekkel ellentétben már tetszőlegesen kis csúsztatófeszültség hatására is tartósan, folyamatosan deformálódnak, nem rendelkeznek saját alakkal. Az ideális folyadék két alapvető elhanyagoláson alapuló modell: súrlódásmentes (μ = 0, τ = 0) és összenyomhatatlan (ρ = állandó), míg a valós folyadékok véges viszkozitással bírnak és bizonyos mértékig összenyomhatók. A cseppfolyós és légnemű közegek sűrűségükben, összenyomhatóságukban és viszkozitásuk fizikai eredetében térnek el, ami eltérő hőmérsékletfüggést eredményez. A newtoni folyadékokban a csúsztatófeszültség egyenesen arányos a szögdeformáció-sebességgel, az arányossági tényező a dinamikai viszkozitás.",
+    "key_concepts": [
+      {
+        "term": "Ideális folyadék",
+        "definition": "Elméleti modellközeg, amely súrlódásmentes (μ = 0, így bármilyen áramlásban τ = 0, nincs nyírófeszültség és nincs mechanikai energiaveszteség) és összenyomhatatlan (ρ = állandó)."
+      },
+      {
+        "term": "Valós folyadék",
+        "definition": "Véges viszkozitású (μ > 0) közeg, amelyben a sebességkülönbségek hatására csúsztatófeszültség (belső súrlódás) és mechanikai energiaveszteség (disszipáció) lép fel, valamint nyomás és hőmérséklet hatására sűrűsége változhat."
+      },
+      {
+        "term": "Dinamikai viszkozitás (μ)",
+        "definition": "A közeg belső súrlódási ellenállását jellemző anyagi tulajdonság, mértékegysége Pa·s = kg/(m·s) (1 P = 0,1 Pa·s). Nyomástól gyakorlatilag független, erősen hőmérsékletfüggő."
+      },
+      {
+        "term": "Kinematikai viszkozitás (ν)",
+        "definition": "A dinamikai viszkozitás és a sűrűség hányadosa (ν = μ / ρ), mértékegysége m²/s (1 St = 10⁻⁴ m²/s), amely a belső súrlódás és a tehetetlenségi hatás viszonyát jellemzi."
+      },
+      {
+        "term": "Newtoni és nem-newtoni folyadék",
+        "definition": "Newtoni folyadékban a τ(γ̇) reológiai görbe az origón átmenő egyenes (állandó μ meredekséggel, pl. víz, levegő, ásványolajok); nem-newtoni közegekben a viszkozitás a nyírási sebességtől függ (hatványtörvény: n ≠ 1)."
+      },
+      {
+        "term": "Cseppfolyós vs. légnemű közeg viszkozitásának oka",
+        "definition": "Cseppfolyós közegekben a viszkozitást a molekulák közti kohéziós vonzóerők okozzák (melegítve csökkennek → μ csökken), míg gázokban a molekulák hőmozgása miatti rétegek közti impulzuscsere (melegítve élénkül → μ nő)."
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Newton viszkozitási törvénye (általános és 1D közelítés)",
+        "latex": "\\tau = \\mu \\dot{\\gamma} = \\mu \\frac{d\\gamma}{dt} \\cong \\mu \\frac{dv_x}{dy}",
+        "description": "A csúsztatófeszültség (τ [Pa]) arányos a szögdeformáció-sebességgel (γ̇ [1/s]), illetve vékony rétegben a falra merőleges sebességgradienssel."
+      },
+      {
+        "name": "Kinematikai viszkozitás definíciója",
+        "latex": "\\nu = \\frac{\\mu}{\\rho} \\quad \\left[\\frac{\\text{m}^2}{\\text{s}}\\right]",
+        "description": "A dinamikai viszkozitás (μ) és a sűrűség (ρ) hányadosa; gyakori értékek 20 °C-on: víz ν ≈ 10⁻⁶ m²/s, levegő ν ≈ 15,5·10⁻⁶ m²/s."
+      },
+      {
+        "name": "Általános hatványtörvényes reológiai görbe",
+        "latex": "\\tau = k \\left(\\frac{d\\gamma}{dt}\\right)^n",
+        "description": "Newtoni folyadék speciális esete: n = 1 és k = μ; ideális folyadék esetén μ = 0, τ = 0; ideális szilárd testnél γ̇ = 0."
+      },
+      {
+        "name": "Viszkozitás hőmérsékletfüggése (víz és levegő)",
+        "latex": "\\mu_{\\text{víz}} = \\mu_0 \\exp\\!\\left(\\frac{T_A}{T+T_B} - \\frac{T_A}{T_0+T_B}\\right), \\qquad \\mu_{\\text{lev}} = \\mu_0 \\frac{T_0+T_S}{T+T_S}\\left(\\frac{T}{T_0}\\right)^{3/2}",
+        "description": "Exponenciális csökkenés cseppfolyós közegre (víz) és Sutherland-formula növekvő görbéje légnemű közegre (levegő)."
+      }
+    ],
+    "validity_conditions": [
+      "Kontinuum-hipotézis érvényessége (a vizsgált térfogatelem mérete sokkal nagyobb a molekuláris szabad úthossznál).",
+      "Newton viszkozitási törvénye kizárólag newtoni közegekre (n = 1, pl. víz, levegő, füstgáz, egyszerű olajok) és lamináris nyírásra érvényes közvetlenül.",
+      "A τ ≈ μ (dvx/dy) 1D közelítés párhuzamos, sík vagy nagyon vékony gyűrű alakú résekben (pl. csúszótalp, csőposta rés) áll fenn lineáris sebességprofil mellett.",
+      "A cseppfolyós közeg összenyomhatatlannak tekinthető mérsékelt nyomásváltozásoknál (Δp = 1000 bar is csak ~5% térfogatváltozást okoz a vízben)."
+    ],
+    "derivation_steps": [],
+    "pitfalls": [
+      "A gázok és folyadékok viszkozitásának hőmérsékletfüggését sokan felcserélik: melegítésre a víz/olaj viszkozitása CSÖKKEN, míg a levegő/gázok viszkozitása NŐ.",
+      "20 °C-on a levegő kinematikai viszkozitása (~15,5·10⁻⁶ m²/s) kb. 15-ször NAGYOBB, mint a vízé (1,0·10⁻⁶ m²/s), jóllehet dinamikai viszkozitása (~18·10⁻⁶ Pa·s) jóval kisebb a vízénél (10⁻³ Pa·s) — a nagy sűrűségkülönbség miatt.",
+      "Az ideális folyadék meghatározásából gyakran kimarad a két feltétel egyike: nem elég a súrlódásmentesség (μ = 0), az összenyomhatatlanság (ρ = állandó) is része a definíciónak.",
+      "A szilárd testnél a feszültség a deformációval (γ), míg a folyadéknál a deformációsebességgel (dγ/dt) arányos; vékony résbeli erőszámításnál a nyírt palást-/talpfelületet és a résvastagságot (h = (D − d)/2) nem szabad összekeverni."
+    ],
+    "figures": [
+      {
+        "path": "public/figures/02_Elmelet_Eloadasok_BMEGEATARAM_S2026E020_eloadas/page_015_img_01.png",
+        "caption": "Newton viszkozitási törvénye, τ(γ̇) összefüggés és a viszkozitás hőmérsékletfüggése légnemű és cseppfolyós közegekre (S2026E020 p.15)"
+      },
+      {
+        "path": "public/figures/02_Elmelet_Eloadasok_BMEGEATARAM_S2026E020_eloadas/page_017_img_01.png",
+        "caption": "Reológiai görbék: newtoni folyadék, ideális folyadék és ideális szilárd test összehasonlítása (S2026E020 p.17)"
+      },
+      {
+        "path": "public/figures/02_Elmelet_Eloadasok_BMEGEATARAM_S2026E020_eloadas/page_025_img_01.png",
+        "caption": "Cseppfolyós és légnemű közegek tulajdonságainak összehasonlító táblázata (S2026E020 p.25)"
+      }
+    ],
+    "sources": [
+      "S2026E020 p.15-17",
+      "S2026E020 p.25",
+      "ARAMLASTAN_02gyak p.2, 6",
+      "Lajos Tamás 1.1-1.2. lecke"
+    ],
+    "flashcards": [
+      {
+        "q": "Mi az ideális folyadék két definiáló tulajdonsága?",
+        "a": "Súrlódásmentes (μ = 0, τ = 0) és összenyomhatatlan (ρ = állandó)."
+      },
+      {
+        "q": "Hogyan változik a dinamikai viszkozitás a hőmérséklet növelésével cseppfolyós és légnemű közegben, és miért?",
+        "a": "Cseppfolyós közegben csökken (gyengülnek a molekulák közti kohéziós vonzóerők); légnemű közegben nő (fokozódik a molekulák hőmozgása miatti impulzuscsere)."
+      },
+      {
+        "q": "Mit jelent a ν = μ / ρ kinematikai viszkozitás, és mi a mértékegysége?",
+        "a": "A dinamikai viszkozitás és a sűrűség hányadosa; SI mértékegysége m²/s (hagyományosan Stokes: 1 St = 10⁻⁴ m²/s)."
+      },
+      {
+        "q": "Mi a különbség egy nyújtott téglalap mozgatási ereje szempontjából, ha az olajat 20 °C-kal lehűtjük vagy felmelegítjük?",
+        "a": "A viszkozitás-hőmérséklet görbe exponenciális jellege miatt 20 °C lehűlés sokkal nagyobb mértékű viszkozitás- és erőnövekedést okoz, mint mekkora csökkenést okoz 20 °C melegítés."
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "title": "Lagrange- és Euler-leírás, gyorsulás, áramlástani fogalmak",
+    "requires_derivation": false,
+    "prompt": "Folyadékmozgás Lagrange- és Euler-féle leírása. Elemi folyadékrészecske mozgása (transzláció, deformáció, rotáció). Magyarázza a teljes, a lokális és a konvektív gyorsulás fogalmát! Definiálja a pálya, áramvonal, nyomvonal, áramfelület, áramcső, valamint a stacioner/instacioner áramlás fogalmát!",
+    "exam_hits": 29,
+    "fakzh_hits": 25,
+    "summary": "A folyadékmozgás leírható az egyes azonosított részecskék követésével (Lagrange-féle leírás), illetve a tér rögzített pontjaiban mérhető sebesség- és nyomásmezők megadásával (Euler-féle leírás). Az áramlástanban az Euler-leírás az elterjedtebb, mert stacioner áramlásban a változók száma négyről háromra csökken (∂/∂t = 0). Egy elemi folyadékrész általános mozgása transzlációra, nyúlási és szögdeformációra, valamint merevtest-szerű forgásra (rotációra) bontható. A részecske teljes gyorsulása az időbeli változást leíró lokális és a térbeli sebességváltozásból származó konvektív gyorsulás összege, míg az áramlási teret pálya, áramvonal, nyomvonal, áramfelület és áramcső segítségével szemléltetjük.",
+    "key_concepts": [
+      {
+        "term": "Lagrange-féle leírás",
+        "definition": "Egy s₀ kezdeti helyről induló, azonosított folyadékrészecske pályáját követi az idő függvényében: r = r(s₀, t), sebessége v = ∂r/∂t, gyorsulása a = ∂²r/∂t²."
+      },
+      {
+        "term": "Euler-féle leírás",
+        "definition": "A tér rögzített r(x, y, z) pontjaiban és t időpillanatokban adja meg az áramlás jellemzőit (pl. v(r, t), p(r, t)); stacioner esetben eltűnik az időfüggés."
+      },
+      {
+        "term": "Elemi folyadékrész mozgása",
+        "definition": "A sebességtér helyi megváltozása (deriválttenzor) alapján három részre bontható: tiszta transzláció (haladás), deformáció (térfogati nyúlás és szögelfordulás) és merevtest-szerű rotáció (szögsebessége ω = ½ rot v)."
+      },
+      {
+        "term": "Lokális és konvektív gyorsulás",
+        "definition": "A teljes (szubsztanciális) gyorsulás két tagja: a lokális gyorsulás (∂v/∂t) adott térbeli pontban az időbeli sebességváltozást, a konvektív gyorsulás ((v·∇)v) a részecske más sebességű helyre való elmozdulását tükrözi."
+      },
+      {
+        "term": "Pálya, áramvonal, nyomvonal",
+        "definition": "Pálya: ugyanazon folyadékrész egymást követő helyeinek görbéje; áramvonal: adott pillanatban a sebességvektorok burkológörbéje; nyomvonal: adott térrész-ponton áthaladt részek pillanatképe (pl. füstfáklya). Stacioner áramlásban mindhárom egybeesik."
+      },
+      {
+        "term": "Áramfelület és áramcső",
+        "definition": "Az áramfelület kijelölt vonalra illeszkedő áramvonalakból álló felület, amelyen nincs átáramlás; ha a görbe zárt, az így kapott csőszerű térrészt határoló felület az áramcső (palástján nincs átáramlás)."
+      },
+      {
+        "term": "Stacioner és instacioner áramlás",
+        "definition": "Stacioner (időálló) áramlásban az áramlási tér semelyik jellemzője nem függ az időtől (∂/∂t = 0); instacioner esetben legalább egy jellemző időfüggő (sokszor mozgó koordinátarendszerrel stacionerré tehető)."
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Lagrange-féle hely-, sebesség- és gyorsulásvektor",
+        "latex": "\\mathbf{r} = \\mathbf{r}(\\mathbf{s}_0, t), \\qquad \\mathbf{v} = \\frac{\\partial \\mathbf{r}}{\\partial t}, \\qquad \\mathbf{a} = \\frac{\\partial^2 \\mathbf{r}}{\\partial t^2}",
+        "description": "Az s₀ kezdőpontból induló azonosított részecske mozgásának leírása."
+      },
+      {
+        "name": "Euler-féle sebességmező és stacionaritási feltétel",
+        "latex": "\\mathbf{v}(\\mathbf{r}, t) = v_x(x,y,z,t)\\mathbf{i} + v_y(x,y,z,t)\\mathbf{j} + v_z(x,y,z,t)\\mathbf{k}, \\qquad \\text{stacioner: } \\frac{\\partial}{\\partial t} = 0",
+        "description": "A tér rögzített pontjaihoz rendelt sebességvektor-mező; stacioner esetben csak (x, y, z) függvénye."
+      },
+      {
+        "name": "Teljes (szubsztanciális) gyorsulás az Euler-leírásban",
+        "latex": "\\mathbf{a} = \\frac{d\\mathbf{v}}{dt} = \\underbrace{\\frac{\\partial \\mathbf{v}}{\\partial t}}_{\\text{lokális}} + \\underbrace{(\\mathbf{v} \\cdot \\nabla)\\mathbf{v}}_{\\text{konvektív}}",
+        "description": "A lokális gyorsulás az áramlás időbeliségéből, a konvektív gyorsulás a sebesség térbeli változásából származik."
+      },
+      {
+        "name": "Instacioner (turbulens) sebesség időbeli felbontása (Reynolds)",
+        "latex": "v_x(t) = \\overline{v}_x + v_x'(t)",
+        "description": "Adott pontban a pillanatnyi sebesség az időátlag (v̄x) és az ingadozási komponens (vx') összegeként írható fel."
+      }
+    ],
+    "validity_conditions": [
+      "Az Euler-leírás és a szubsztanciális derivált alkalmazásához a sebességmezőnek a térrészben differenciálhatónak kell lennie (kontinuum-hipotézis).",
+      "A pálya, áramvonal és nyomvonal pontosan csak stacioner áramlásban esik egybe; instacioner áramlásban ezek általában különböznek.",
+      "Az áramcső palástján azért nincs átáramlás, mert az áramvonalakat minden pontjukban érinti a sebességvektor (v · dApalást = 0)."
+    ],
+    "derivation_steps": [],
+    "pitfalls": [
+      "Sokan keverik az áramvonalat és a pályát: a pálya EGY részecske mozgástörténete több időpillanatban, az áramvonal SOK részecske pillanatnyi sebességiránya egyetlen időpillanatban.",
+      "Gyakori tévhit, hogy stacioner áramlásban nincs gyorsulás: a lokális gyorsulás (∂v/∂t) ugyan nulla, de pl. szűkülő csőben vagy kanyarban a konvektív gyorsulás ((v·∇)v) nem nulla!",
+      "Instacioner az áramlás már akkor is, ha CSAK EGYETLEN jellemző (pl. hőmérséklet vagy sűrűség) függ az időtől, nem feltétlenül a sebesség.",
+      "A vonatkoztatási rendszer megválasztása számít: pl. egyenletesen haladó jármű körüli áramlás az úthoz kötve instacioner, de a járműhöz kötött rendszerben stacioner."
+    ],
+    "figures": [
+      {
+        "path": "public/figures/02_Elmelet_Eloadasok_BMEGEATARAM_S2026E040_eloadas/page_002_img_01.png",
+        "caption": "Pálya, áramvonal, nyomvonal, áramfelület és áramcső definíciója és vázlata (S2026E040 p.2)"
+      },
+      {
+        "path": "public/figures/02_Elmelet_Eloadasok_BMEGEATARAM_S2026E040_eloadas/page_007_img_01.png",
+        "caption": "Stacioner és instacioner áramlás, sebesség idősora és Reynolds-felbontása (S2026E040 p.7)"
+      },
+      {
+        "path": "public/figures/02_Elmelet_Eloadasok_BMEGEATARAM_S2026E020_eloadas/page_029_img_01.png",
+        "caption": "A Lagrange- és az Euler-féle leírás szemléltetése (S2026E020 p.29)"
+      }
+    ],
+    "sources": [
+      "S2026E040 p.2, 7, 11",
+      "S2026E020 p.29",
+      "ARAMLASTAN_06gyak p.3",
+      "Lajos Tamás 2.1, 2.3, 3.1. lecke"
+    ],
+    "flashcards": [
+      {
+        "q": "Mikor esik egybe a pálya, az áramvonal és a nyomvonal?",
+        "a": "Stacioner (időben állandó) áramlás esetén."
+      },
+      {
+        "q": "Miért előnyösebb az Euler-féle leírás a Lagrange-félénél az áramlástanban?",
+        "a": "Mert stacioner áramlásban az Euler-féle függvények négyváltozósról (x, y, z, t) háromváltozósra (x, y, z) egyszerűsödnek, és a műszaki mérések is rögzített helyen történnek."
+      },
+      {
+        "q": "Lehet-e nem zérus egy folyadékrészecske gyorsulása stacioner áramlásban?",
+        "a": "Igen! A lokális gyorsulás (∂v/∂t) zérus, de ha a sebesség térben változik (szűkülés, görbület), a konvektív gyorsulás ((v·∇)v) nem nulla."
+      },
+      {
+        "q": "Mi jellemzi az áramcső palástját?",
+        "a": "Zárt görbére illeszkedő áramvonalak alkotják, vagyis áramfelület, amelyen nincs keresztirányú átáramlás."
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "title": "Folytonosság (kontinuitás) tétele",
+    "requires_derivation": true,
+    "prompt": "Vezesse le a folytonosság (kontinuitás) tételét! Fizikai alapelv, érvényességi feltételek, általános integrál és differenciál alak. Magyarázza a tagok jelentését! Folytonosság tétel egyszerűsített alakjai: stacioner áramlás és összenyomhatatlan közeg feltétel esetén. Alkalmazza a folytonosság tételét áramcsőre!",
+    "exam_hits": 31,
+    "fakzh_hits": 24,
+    "summary": "A folytonosság (kontinuitás) tétele a tömegmegmaradás törvényének áramlástani megfogalmazása, amely tetszőleges ellenőrző térfogatra és folytonos (forrás- és nyelőmentes) közegre érvényes, függetlenül a közeg viszkozitásától vagy összenyomhatóságától. Általános integrálalakja kimondja, hogy az ellenőrző térfogatban időegység alatt bekövetkező tömegcsökkenés megegyezik a határfelületen kiáramló nettó tömegárammal. A Gauss–Osztrogradszkij-tétel alkalmazásával megkapható a differenciálalak: ∂ρ/∂t + div(ρv) = 0. Stacioner áramcsőben a tömegáram állandó (qm = ρ·v·A = áll.), összenyomhatatlan közeg esetén pedig a térfogatáram is megmarad (qV = v·A = áll.).",
+    "key_concepts": [
+      {
+        "term": "Fizikai alapelv (tömegmegmaradás)",
+        "definition": "Egy rögzített ellenőrző térfogatban (V) lévő tömeg időbeli változását kizárólag a határoló zárt felületen (A) keresztül be- és kiáramló tömegáramok különbsége okozhatja."
+      },
+      {
+        "term": "Térfogatáram (qV) és tömegáram (qm)",
+        "definition": "Adott A keresztmetszeten időegység alatt átáramló térfogat qV = ∫A v·dA = v⦝·A [m³/s], illetve tömeg qm = ∫A ρv·dA = ρ·v⦝·A [kg/s]."
+      },
+      {
+        "term": "Összenyomhatatlansági feltétel (Δρ/ρ ≤ 5%)",
+        "definition": "Amennyiben az áramlás során a sűrűségváltozás nem haladja meg az 5%-ot (pl. folyadékok, vagy kis sebességű, kis nyomás- és hőmérséklet-változású gázok), a közeg összenyomhatatlannak tekinthető (ρ = áll.)."
+      },
+      {
+        "term": "Áramcsőre alkalmazott folytonosság",
+        "definition": "Mivel az áramcső palástján nincs átáramlás, a stacioner folytonossági integrál csak a belépő A₁ és kilépő A₂ keresztmetszetre ad nem nulla járulékot: ρ₁·v₁·A₁ = ρ₂·v₂·A₂."
+      },
+      {
+        "term": "Divergenciamentes sebességtér (div v = 0)",
+        "definition": "Összenyomhatatlan közegre (ρ = állandó, akár instacioner áramlásban is!) a folytonosság differenciálalakja a div v = ∇·v = 0 egyenletre egyszerűsödik."
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Folytonosság tételének általános integrálalakja",
+        "latex": "-\\int_V \\frac{\\partial \\rho}{\\partial t}\\,dV = \\oint_A \\rho \\mathbf{v} \\cdot d\\mathbf{A}",
+        "description": "A térfogatban időegység alatt bekövetkező tömegcsökkenés egyenlő a zárt felületen távozó nettó tömegárammal (dA kifelé mutató normálvektor)."
+      },
+      {
+        "name": "Folytonosság tételének általános differenciálalakja",
+        "latex": "\\frac{\\partial \\rho}{\\partial t} + \\nabla \\cdot (\\rho \\mathbf{v}) = 0",
+        "description": "Helyi tömegmegmaradás: a sűrűség időbeli változásának és a tömegáram-sűrűség divergenciájának összege zérus."
+      },
+      {
+        "name": "Egyszerűsített alakok (stacioner ill. összenyomhatatlan)",
+        "latex": "\\text{Stacioner: } \\nabla \\cdot (\\rho \\mathbf{v}) = 0 \\quad \\Big(\\oint_A \\rho \\mathbf{v}\\cdot d\\mathbf{A} = 0\\Big); \\qquad \\rho = \\text{áll.: } \\nabla \\cdot \\mathbf{v} = 0",
+        "description": "Stacioner áramlásban ∂ρ/∂t = 0; összenyomhatatlan közegben ρ kiemelhető és elosztható vele."
+      },
+      {
+        "name": "Áramcsőre felírt folytonosság (stacioner esetben)",
+        "latex": "q_m = \\rho_1 v_1 A_1 = \\rho_2 v_2 A_2 = \\text{áll.}, \\qquad (\\rho = \\text{áll. esetén: } q_V = v_1 A_1 = v_2 A_2 = \\text{áll.})",
+        "description": "Egy-egy keresztmetszetre merőleges átlagsebességgel és állandó keresztmetszeti sűrűséggel felírva."
+      }
+    ],
+    "validity_conditions": [
+      "Folytonos közeg (kontinuum-hipotézis) és a vizsgált térfogaton belül nincs tömegforrás vagy tömegnyelő.",
+      "A tétel valós (viszkózus) és ideális folyadékokra, valamint stacioner és instacioner, összenyomható és összenyomhatatlan áramlásokra egyaránt érvényes!",
+      "Az áramcsőre felírt ρ₁v₁A₁ = ρ₂v₂A₂ alak stacioner állapotot és a keresztmetszeten állandó sűrűséget, valamint átlagsebességet feltételez.",
+      "A qV = v₁A₁ = v₂A₂ térfogatáram-egyenlőség csak akkor áll fenn, ha a sűrűség állandó (Δρ/ρ ≤ 5%)."
+    ],
+    "derivation_steps": [
+      {
+        "step": "1. Ellenőrző térfogat és tömegmegmaradás",
+        "explanation": "Válasszunk ki a térben egy rögzített (időben nem változó) V térfogatú ellenőrző térrészt, amelyet A zárt felület határol, kifelé mutató dA felületvektorral. A benne lévő m = ∫V ρ dV tömeg időegység alatti csökkenése a határfelületen kiáramló nettó tömegárammal egyenlő.",
+        "latex": "-\\frac{dm}{dt} = -\\int_V \\frac{\\partial \\rho}{\\partial t}\\,dV = \\oint_A \\rho \\mathbf{v} \\cdot d\\mathbf{A}"
+      },
+      {
+        "step": "2. Gauss–Osztrogradszkij-tétel alkalmazása",
+        "explanation": "A felületi integrált a Gauss–Osztrogradszkij-tétellel alakítsuk át térfogati integrállá, majd vonjuk össze egyetlen térfogati integrál alá.",
+        "latex": "\\oint_A \\rho \\mathbf{v} \\cdot d\\mathbf{A} = \\int_V \\nabla \\cdot (\\rho \\mathbf{v})\\,dV \\implies \\int_V \\left[ \\frac{\\partial \\rho}{\\partial t} + \\nabla \\cdot (\\rho \\mathbf{v}) \\right] dV = 0"
+      },
+      {
+        "step": "3. Általános differenciálalak felírása",
+        "explanation": "Mivel az ellenőrző V térfogat tetszőlegesen kicsi is lehet, az integrandusnak az áramlási tér minden pontjában azonosan nullának kell lennie.",
+        "latex": "\\frac{\\partial \\rho}{\\partial t} + \\nabla \\cdot (\\rho \\mathbf{v}) = 0"
+      },
+      {
+        "step": "4. Speciális esetek: stacioner és összenyomhatatlan közeg",
+        "explanation": "Stacioner áramlásban ∂ρ/∂t = 0. Összenyomhatatlan közegben ρ = állandó térben és időben is, így kiemelhető a deriválásból (akár instacioner áramlásnál is!).",
+        "latex": "\\text{Stacioner: } \\nabla \\cdot (\\rho \\mathbf{v}) = 0; \\qquad \\rho = \\text{áll.: } \\nabla \\cdot \\mathbf{v} = 0"
+      },
+      {
+        "step": "5. Alkalmazás stacioner áramcsőre",
+        "explanation": "Állandó keresztmetszeti tulajdonságú áramcső A₁ belépő (dA₁ és v ellentétes irányú → negatív előjel), A₂ kilépő (azonos irányú → pozitív) és Apalást felületeire bontva a felületi integrált, a paláston v·dA = 0 miatt nincs átáramlás.",
+        "latex": "\\int_{A_1} \\rho \\mathbf{v}\\cdot d\\mathbf{A} + \\int_{A_2} \\rho \\mathbf{v}\\cdot d\\mathbf{A} + \\underbrace{\\int_{A_{\\text{palást}}} \\rho \\mathbf{v}\\cdot d\\mathbf{A}}_{0} = 0 \\implies \\rho_1 v_1 A_1 = \\rho_2 v_2 A_2 = q_m"
+      }
+    ],
+    "pitfalls": [
+      "Nagyon gyakori vizsgahiba, hogy az összenyomható áramcsőre (pl. kompresszor, fűtött légcsatorna) felírják a v₁A₁ = v₂A₂ térfogatáram-egyenlőséget — ilyenkor CSAK a tömegáram állandó (ρ₁v₁A₁ = ρ₂v₂A₂), a térfogatáram változik!",
+      "Sokan az összenyomhatatlansági feltételt (μ = 0) keverik a folytonosság tételével: a folytonosság tétele VALÓS (viszkózus) közegekre is pontosan igaz, nem igényel μ = 0 feltételt.",
+      "A dA felületi normálvektor kifelé mutat az ellenőrző térfogatból: ezért a belépő felületen v·dA < 0, a kilépőn v·dA > 0; az előjelek felcserélése elrontja az integrálalak magyarázatát.",
+      "Összenyomhatatlan közegben instacioner áramlás esetén is igaz a div v = 0 egyenlet, hiszen ∂ρ/∂t = 0 akkor is, ha v(r, t) függ az időtől."
+    ],
+    "figures": [
+      {
+        "path": "public/figures/02_Elmelet_Eloadasok_BMEGEATARAM_S2026E060_eloadas/page_018_img_01.png",
+        "caption": "Folytonosság tételének és Bernoulli-egyenletnek együttes alkalmazása mérőperemhez / szűkülethez (S2026E060 p.18)"
+      },
+      {
+        "path": "public/figures/03_Gyakorlat_Gyakorlati_peldak_ARAMLASTAN_03gyak_2026o_peldak/page_003_img_01.png",
+        "caption": "Folytonosság tétele változó sűrűségű (melegített) áramcsőben (ARAMLASTAN_03gyak p.3)"
+      },
+      {
+        "path": "public/figures/02_Elmelet_Eloadasok_BMEGEATARAM_S2026E080_eloadas/page_037_img_01.png",
+        "caption": "Ellenőrző felületek kijelölése áramlási térben (S2026E080 p.37)"
+      }
+    ],
+    "sources": [
+      "S2026E040 p.1, 31",
+      "ARAMLASTAN_03gyak p.1, 3",
+      "S2026E060 p.18",
+      "Lajos Tamás 2.4. lecke"
+    ],
+    "flashcards": [
+      {
+        "q": "Mi a folytonosság tételének fizikai alapelve és milyen közegekre érvényes?",
+        "a": "A tömegmegmaradás törvénye; érvényes minden forrás- és nyelőmentes folytonos közegre (viszkózus és ideális, összenyomható és összenyomhatatlan, stacioner és instacioner áramlásra egyaránt)."
+      },
+      {
+        "q": "Milyen feltétel mellett tekinthetünk egy gázáramlást összenyomhatatlannak?",
+        "a": "Ha az áramlás során fellépő relatív sűrűségváltozás nem haladja meg az 5%-ot (Δρ/ρ ≤ 5%)."
+      },
+      {
+        "q": "Mi a különbség a −∫V (∂ρ/∂t)dV = ∮A ρv·dA egyenlet két oldalának fizikai jelentése között?",
+        "a": "A bal oldal az ellenőrző térfogatban időegység alatt bekövetkező tömegcsökkenés, a jobb oldal a határfelületen kiáramló nettó tömegáram."
+      },
+      {
+        "q": "Állandó tömegáramú fűtött légcsatornában nő vagy csökken a térfogatáram?",
+        "a": "A hőmérséklet növekedésével (p ≈ áll. mellett) a levegő sűrűsége csökken, így qV = qm / ρ alapján a térfogatáram NŐ."
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "title": "Euler-egyenlet és természetes koordináta-rendszer",
+    "requires_derivation": true,
+    "prompt": "Vezesse le az Euler-egyenletet! Fizikai alapelv és érvényességi feltételek ismertetése. Magyarázza el az egyenlet tagjainak jelentését! Ismertesse az Euler-egyenlet természetes koordináta-rendszerben felírt normális irányú komponens-egyenletét és annak gyakorlati műszaki alkalmazásait!",
+    "exam_hits": 1,
+    "fakzh_hits": 17,
+    "summary": "Az Euler-egyenlet Newton II. törvényének (az impulzus tételének) súrlódásmentes, ideális folyadék egy elemi részére felírt differenciális mozgásegyenlete. A levezetés során az elemi folyadékrész tömegének és teljes gyorsulásának szorzatát egyenlővé tesszük a rá ható térfogati (erőtér) és felületi (csak nyomásból származó) erők eredőjével, hiszen μ = 0 miatt csúsztatófeszültség nem lép fel. Az egyenletet az áramvonal menti természetes koordináta-rendszerbe (s érintő, n kifelé mutató normális, b binormális) vetítve kapjuk a normális irányú komponens-egyenletet: −v²/R = gn − (1/ρ)(∂p/∂n). Ez a kapcsolat magyarázza a görbült áramvonalakra merőleges nyomásnövekedést (könyökidom-térfogatárammérés, Coandă-effektus, esőcsepp alakja), valamint az egyenes áramvonalakra (R → ∞) a statikus nyomás állandóságát (Prandtl-cső és fali nyomásmegcsapolás).",
+    "key_concepts": [
+      {
+        "term": "Euler-egyenlet fizikai alapelve",
+        "definition": "Newton II. törvénye (dm · a = dF_térfogati + dF_felületi) súrlódásmentes elemi folyadékrészre felírva, egységnyi tömegre osztva (fajlagos erők egyensúlya)."
+      },
+      {
+        "term": "Térfogati és felületi erők",
+        "definition": "Térfogati erő a tömegarányos erőterekből (pl. nehézségi erőtér: ρg dV) adódik; felületi erő ideális közegben (μ = 0) kizárólag a nyomáskülönbségből származik (−∇p dV)."
+      },
+      {
+        "term": "Természetes koordináta-rendszer (s, n, b)",
+        "definition": "Az áramvonal adott pontjához rögzített derékszögű rendszer: s az áramvonal érintője az áramlás irányában, n a görbületi középponttól kifelé mutató főnormális, b a binormális."
+      },
+      {
+        "term": "Normális irányú nyomásgradiens",
+        "definition": "A görbületi sugárral (R) fordítottan arányos, kifelé mutató nyomásnövekedés: ∂p/∂n ≈ ρv²/R > 0, azaz a görbület külső oldalán nagyobb a nyomás, mint a belsőn."
+      },
+      {
+        "term": "Könyökidomos térfogatáram-becslés",
+        "definition": "A 90°-os könyökidom külső (p₂) és belső (p₁) oldalfalán mért Δp = p₂ − p₁ nyomáskülönbségből meghatározható az áramlási sebesség és a térfogatáram (qV ~ √Δp)."
+      },
+      {
+        "term": "Coandă-effektus és egyenes áramvonalak",
+        "definition": "Domború felület mellett görbülő sugárban a fal mentén depresszió alakul ki a külső p₀-hoz képest, ami a sugarat a falhoz szorítja; párhuzamos egyenes áramvonalaknál (R → ∞) viszont ∂p/∂n → 0."
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Euler-egyenlet általános vektoros alakja",
+        "latex": "\\frac{\\partial \\mathbf{v}}{\\partial t} + (\\mathbf{v} \\cdot \\nabla)\\mathbf{v} = \\mathbf{g} - \\frac{1}{\\rho}\\nabla p",
+        "description": "Egységnyi tömegű súrlódásmentes folyadékrész mozgásegyenlete (lokális + konvektív gyorsulás = fajlagos tömegerő + fajlagos nyomáserő)."
+      },
+      {
+        "name": "Természetes koordináta-rendszer érintő (s) irányú egyenlete",
+        "latex": "\\frac{\\partial v}{\\partial t} + v\\frac{\\partial v}{\\partial s} = g_s - \\frac{1}{\\rho}\\frac{\\partial p}{\\partial s}",
+        "description": "Az áramvonal menti sebességváltozást az érintőleges gyorsulás és a nyomásesés kapcsolja össze (stacioner esetben ebből integrálható a Bernoulli-egyenlet)."
+      },
+      {
+        "name": "Normális (n) irányú komponens-egyenlet",
+        "latex": "-\\frac{v^2}{R} = g_n - \\frac{1}{\\rho}\\frac{\\partial p}{\\partial n} \\quad \\Longrightarrow \\quad \\frac{\\partial p}{\\partial n} \\cong \\rho\\frac{v^2}{R}",
+        "description": "Az n tengely a görbületi középponttól kifelé mutat, így a befelé irányuló centripetális gyorsulás −v²/R; a súlyerőt elhanyagolva p kifelé nő."
+      },
+      {
+        "name": "Közelítő nyomáskülönbség könyökidomban",
+        "latex": "\\Delta p = p_2 - p_1 \\cong \\rho \\frac{v^2}{R} D \\implies q_V \\sim \\sqrt{\\Delta p}",
+        "description": "Vízszintes D átmérőjű, R közepes görbületi sugarú könyökben a külső falon mért nyomás nagyobb (p₂ > p₁)."
+      }
+    ],
+    "validity_conditions": [
+      "Súrlódásmentes közeg (μ = 0, τ = 0), így a felületi feszültségtenzorból csak az izotrop nyomás marad.",
+      "Kontinuum-hipotézis érvényes az elemi folyadékrészre.",
+      "A tétel stacioner és instacioner, illetve összenyomható és összenyomhatatlan (barotrop/általános ρ) ideális közegekre is igaz (nem igényel ρ = állandót a differenciális alakban!).",
+      "A természetes koordináta-rendszer normális egyenletének ∂p/∂n ≈ ρv²/R közelítése az erőtér (nehézségi erő) elhanyagolásával (pl. vízszintes síkban vagy nagy sebességnél) érvényes."
+    ],
+    "derivation_steps": [
+      {
+        "step": "1. Newton II. törvénye elemi folyadékhasábra",
+        "explanation": "Tekintsünk egy dx·dy·dz térfogatú, dm = ρ dV tömegű elemi folyadékhasábot. Newton II. törvénye szerint dm·a = dFt + dFf, ahol dFt a térfogati erő, dFf a felületi erő.",
+        "latex": "\\rho\\,dV\\,\\frac{d\\mathbf{v}}{dt} = d\\mathbf{F}_t + d\\mathbf{F}_f"
+      },
+      {
+        "step": "2. Térfogati (erőtér) erő meghatározása",
+        "explanation": "Egységnyi tömegre ható külső erőtér térerőssége g [N/kg], így a dV térfogatú elemre ható térfogati erő: dFt = ρ·g·dV.",
+        "latex": "d\\mathbf{F}_t = \\rho \\mathbf{g}\\,dV"
+      },
+      {
+        "step": "3. Felületi (nyomás) erő meghatározása (μ = 0)",
+        "explanation": "Ideális folyadékban nincsenek csúsztatófeszültségek (τ = 0), csak a felületre merőleges, befelé mutató p nyomás hat. Az x-irányú két szemközti dx távolságú lapra ható erők eredője (Taylor-sorfejtéssel): p·dy·dz − (p + (∂p/∂x)dx)·dy·dz = −(∂p/∂x)·dV. Ugyanígy y és z irányban is, amiből összegezve a nyomásgradiens negatívját kapjuk.",
+        "latex": "d\\mathbf{F}_f = -\\left(\\frac{\\partial p}{\\partial x}\\mathbf{i} + \\frac{\\partial p}{\\partial y}\\mathbf{j} + \\frac{\\partial p}{\\partial z}\\mathbf{k}\\right) dV = -\\nabla p\\,dV"
+      },
+      {
+        "step": "4. Az Euler-egyenlet felírása és szubsztanciális gyorsulás behelyettesítése",
+        "explanation": "Helyettesítsük be az erőket Newton II. törvényébe, osszuk el mindkét oldalt dm = ρ·dV-vel, és írjuk fel a teljes gyorsulást lokális és konvektív tagok összegeként.",
+        "latex": "\\frac{\\partial \\mathbf{v}}{\\partial t} + (\\mathbf{v} \\cdot \\nabla)\\mathbf{v} = \\mathbf{g} - \\frac{1}{\\rho}\\nabla p"
+      },
+      {
+        "step": "5. Vetítés természetes koordináta-rendszerbe (normális irány)",
+        "explanation": "Az áramvonal helyi R görbületi sugarával a görbületi középponttól kifelé mutató n főnormális irányban a centripetális gyorsulás ellentétes irányú: an = −v²/R. Az Euler-egyenletet az n tengelyre vetítve adódik a normális komponens-egyenlet.",
+        "latex": "-\\frac{v^2}{R} = g_n - \\frac{1}{\\rho}\\frac{\\partial p}{\\partial n} \\quad \\xrightarrow{g_n \\approx 0} \\quad \\frac{\\partial p}{\\partial n} \\cong \\rho\\frac{v^2}{R}"
+      }
+    ],
+    "pitfalls": [
+      "Előjelhiba a normális egyenletben: ha az n normális tengely a görbületi középponttól KIFELÉ mutat (BMEGEATARAM konvenció), akkor an = −v²/R, és p kifelé NŐ (p_külső > p_belső)! Sok diák p_belső > p_külső-t mond, összekeverve a tengely irányát.",
+      "Az Euler-egyenlet csak súrlódásmentes (μ = 0), viszont NEM feltétlenül összenyomhatatlan vagy stacioner! A ρ = állandó feltétel majd csak a Bernoulli-egyenlet integrálásakor kell.",
+      "A nyomásgradiens előjele: a folyadékrészre a nyomás a NAGYOBB nyomás felől a KISEBB felé hat gyorsító erőként, ezért szerepel −(1/ρ)∇p az egyenlet jobb oldalán.",
+      "Statikus nyomás mérésekor azért kell a furatot pontosan a fal síkjára merőlegesen, sorjamentesen elkészíteni, hogy a fal melletti áramvonalak egyenesek és párhuzamosak maradjanak (R → ∞ ⇒ ∂p/∂n → 0), különben görbület miatt mérési hibát okoz."
+    ],
+    "figures": [
+      {
+        "path": "public/figures/02_Elmelet_Eloadasok_BMEGEATARAM_S2026E052_eloadas/page_053_img_01.png",
+        "caption": "Könyökidomos térfogatáram-becslés az Euler-egyenlet normális komponensével (S2026E052 p.58)"
+      },
+      {
+        "path": "public/figures/02_Elmelet_Eloadasok_BMEGEATARAM_S2026E052_eloadas/page_060_img_01.png",
+        "caption": "Statikus nyomás helyes mérése Prandtl-csővel és párhuzamos áramvonalak mentén (S2026E052 p.60)"
+      },
+      {
+        "path": "public/figures/03_Gyakorlat_Gyakorlati_peldak_ARAMLASTAN_07gyak_2026o_peldak/page_001_img_01.png",
+        "caption": "90°-os könyökidom belső és külső nyomásmegcsapolásai (ARAMLASTAN_07gyak p.1)"
+      }
+    ],
+    "sources": [
+      "S2026E052 p.58-62",
+      "ARAMLASTAN_07gyak p.1-2",
+      "Lajos Tamás 3.2, 3.4. lecke"
+    ],
+    "flashcards": [
+      {
+        "q": "Milyen feltételek mellett érvényes az Euler-egyenlet differenciális alakja?",
+        "a": "Folytonos, súrlódásmentes (μ = 0) közegre; lehet stacioner vagy instacioner, összenyomható vagy összenyomhatatlan."
+      },
+      {
+        "q": "Egy könyökidom külső vagy belső falán nagyobb a statikus nyomás, és miért?",
+        "a": "A külső falon nagyobb (p₂ > p₁), mert a ∂p/∂n ≈ ρv²/R > 0 alapján a görbületi középponttól kifelé növekszik a nyomás."
+      },
+      {
+        "q": "Mit jelent az, hogy párhuzamos, egyenes áramvonalak esetén R → ∞?",
+        "a": "A normális egyenletből ∂p/∂n → 0 következik (elhanyagolható erőtér mellett), tehát az áramvonalakra merőlegesen a statikus nyomás állandó (pl. szabad sugárban p = p₀, Prandtl-cső)."
+      },
+      {
+        "q": "Soroljon fel legalább három műszaki alkalmazást a normális Euler-egyenlethez!",
+        "a": "Könyökidomos térfogatáram-becslés, statikus nyomás helyes mérése (Prandtl-cső/fali furat), Coandă-effektus (domború falra tapadó sugár), esőcsepp alakja."
+      }
+    ]
+  }
+]

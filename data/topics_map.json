@@ -1,0 +1,5347 @@
+{
+  "total_topics": 17,
+  "total_pages_indexed": 1214,
+  "topics": [
+    {
+      "id": 1,
+      "title": "Ideális és valós folyadékok, Newton viszkozitási törvénye",
+      "requires_derivation": false,
+      "prompt": "Definiálja az ideális folyadék fogalmát, hasonlítsa össze a valós és ideális folyadékokat! Cseppfolyós és légnemű közegek tulajdonságainak összehasonlítása. Ismertesse vázlatrajzzal és magyarázza Newton viszkozitási törvényét!",
+      "keywords": [
+        "ideális folyadék",
+        "valós folyadék",
+        "viszkozitás",
+        "newton",
+        "csúsztatófeszültség",
+        "dinamikai viszkozitás",
+        "kinematikai viszkozitás",
+        "cseppfolyós",
+        "légnemű",
+        "összenyomhatóság",
+        "súrlódásmentes"
+      ],
+      "exam_doc_hits": 9,
+      "fakzh_doc_hits": 17,
+      "total_doc_hits": 26,
+      "sources": {
+        "lectures": [
+          {
+            "file": "02_Elmelet/Eloadasok/BMEGEATARAM (S2026E020) eloadas.md",
+            "page": 15,
+            "score": 11.18,
+            "matched": [
+              "viszkozitás",
+              "newton",
+              "dinamikai viszkozitás",
+              "kinematikai viszkozitás",
+              "cseppfolyós",
+              "légnemű"
+            ],
+            "title": "Dr. Suda Jenő Miklós",
+            "images": 2
+          },
+          {
+            "file": "02_Elmelet/Eloadasok/BMEGEATARAM (S2026E020) eloadas.md",
+            "page": 17,
+            "score": 8.39,
+            "matched": [
+              "ideális folyadék",
+              "viszkozitás",
+              "newton",
+              "csúsztatófeszültség",
+              "dinamikai viszkozitás"
+            ],
+            "title": "Reológiai görbék",
+            "images": 2
+          },
+          {
+            "file": "02_Elmelet/Eloadasok/BMEGEATARAM (S2026E020) eloadas.md",
+            "page": 25,
+            "score": 8.39,
+            "matched": [
+              "ideális folyadék",
+              "viszkozitás",
+              "dinamikai viszkozitás",
+              "cseppfolyós",
+              "légnemű"
+            ],
+            "title": "Dr. Suda Jenő Miklós",
+            "images": 2
+          },
+          {
+            "file": "02_Elmelet/Eloadasok/BMEGEATARAM (S2026E020) eloadas.md",
+            "page": 16,
+            "score": 7.39,
+            "matched": [
+              "viszkozitás",
+              "newton",
+              "dinamikai viszkozitás",
+              "kinematikai viszkozitás"
+            ],
+            "title": "Dr. Suda Jenő Miklós",
+            "images": 6
+          },
+          {
+            "file": "02_Elmelet/Eloadasok/BMEGEATARAM (S2026E020) eloadas.md",
+            "page": 72,
+            "score": 6.0,
+            "matched": [
+              "ideális folyadék",
+              "valós folyadék",
+              "viszkozitás",
+              "newton"
+            ],
+            "title": "Dr. Suda Jenő Miklós",
+            "images": 1
+          },
+          {
+            "file": "02_Elmelet/Eloadasok/BMEGEATARAM (S2026E020) eloadas.md",
+            "page": 23,
+            "score": 5.39,
+            "matched": [
+              "ideális folyadék",
+              "viszkozitás",
+              "cseppfolyós"
+            ],
+            "title": "Dr. Suda Jenő Miklós",
+            "images": 1
+          },
+          {
+            "file": "02_Elmelet/Eloadasok/BMEGEATARAM (S2026E020) eloadas.md",
+            "page": 26,
+            "score": 5.39,
+            "matched": [
+              "ideális folyadék",
+              "összenyomhatóság",
+              "súrlódásmentes"
+            ],
+            "title": "Dr. Suda Jenő Miklós",
+            "images": 2
+          },
+          {
+            "file": "02_Elmelet/Eloadasok/BMEGEATARAM (S2026E020) eloadas.md",
+            "page": 24,
+            "score": 4.0,
+            "matched": [
+              "ideális folyadék",
+              "cseppfolyós",
+              "légnemű"
+            ],
+            "title": "Dr. Suda Jenő Miklós",
+            "images": 2
+          },
+          {
+            "file": "02_Elmelet/Eloadasok/BMEGEATARAM (S2026E020) eloadas.md",
+            "page": 14,
+            "score": 3.0,
+            "matched": [
+              "viszkozitás",
+              "dinamikai viszkozitás"
+            ],
+            "title": "Dr. Suda Jenő Miklós",
+            "images": 2
+          },
+          {
+            "file": "02_Elmelet/Eloadasok/BMEGEATARAM (S2026E120) eloadas.md",
+            "page": 1,
+            "score": 3.0,
+            "matched": [
+              "viszkozitás",
+              "csúsztatófeszültség",
+              "súrlódásmentes"
+            ],
+            "title": "9. Határrétegek",
+            "images": 3
+          }
+        ],
+        "notes": [
+          {
+            "file": "02_Elmelet/Jegyzet_es_segedanyag/LajosT-Az-aramlastan-alapjai-hasznalata2015_2026.md",
+            "page": 2,
+            "score": 7.48,
+            "matched": [
+              "ideális folyadék",
+              "viszkozitás",
+              "newton",
+              "cseppfolyós"
+            ],
+            "title": "Lajos Tamás: Az áramlástan alapjai (2015) tankönyv használata",
+            "images": 0
+          }
+        ],
+        "practice_sheets": [
+          {
+            "file": "03_Gyakorlat/Gyakorlati_peldak/ARAMLASTAN_02gyak_2026o_peldak.md",
+            "page": 2,
+            "score": 11.78,
+            "matched": [
+              "viszkozitás",
+              "newton",
+              "csúsztatófeszültség",
+              "dinamikai viszkozitás",
+              "cseppfolyós"
+            ],
+            "title": "PÉLDA (Newton-féle viszkozitási törvény)",
+            "images": 2
+          },
+          {
+            "file": "03_Gyakorlat/Gyakorlati_peldak/ARAMLASTAN_02gyak_2026o_peldak.md",
+            "page": 6,
+            "score": 11.28,
+            "matched": [
+              "viszkozitás",
+              "newton",
+              "csúsztatófeszültség",
+              "dinamikai viszkozitás",
+              "kinematikai viszkozitás"
+            ],
+            "title": "PÉLDA (Newton-féle viszkozitási törvény)",
+            "images": 13
+          },
+          {
+            "file": "03_Gyakorlat/Gyakorlati_peldak/ARAMLASTAN_02gyak_2026o_peldak.md",
+            "page": 4,
+            "score": 10.0,
+            "matched": [
+              "viszkozitás",
+              "newton",
+              "csúsztatófeszültség",
+              "dinamikai viszkozitás",
+              "kinematikai viszkozitás"
+            ],
+            "title": "PÉLDA (Newton-féle viszkozitási törvény)",
+            "images": 6
+          },
+          {
+            "file": "03_Gyakorlat/Gyakorlati_peldak/ARAMLASTAN_02gyak_2026o_peldak.md",
+            "page": 5,
+            "score": 9.77,
+            "matched": [
+              "viszkozitás",
+              "newton",
+              "csúsztatófeszültség",
+              "dinamikai viszkozitás",
+              "kinematikai viszkozitás"
+            ],
+            "title": "PÉLDA",
+            "images": 4
+          },
+          {
+            "file": "03_Gyakorlat/Gyakorlati_peldak/ARAMLASTAN_02gyak_2026o_peldak.md",
+            "page": 8,
+            "score": 9.56,
+            "matched": [
+              "viszkozitás",
+              "newton",
+              "csúsztatófeszültség",
+              "dinamikai viszkozitás"
+            ],
+            "title": "PÉLDA (Newton-féle viszkozitási törvény)",
+            "images": 12
+          },
+          {
+            "file": "03_Gyakorlat/Gyakorlati_peldak/ARAMLASTAN_01gyak_2026o_peldak.md",
+            "page": 6,
+            "score": 9.39,
+            "matched": [
+              "ideális folyadék",
+              "valós folyadék",
+              "cseppfolyós",
+              "légnemű",
+              "összenyomhatóság",
+              "súrlódásmentes"
+            ],
+            "title": "Cseppfolyós és légnemű közegek összehasonlítása",
+            "images": 1
+          }
+        ],
+        "exercise_books": [
+          {
+            "file": "03_Gyakorlat/Feladatgyujtemenyek/Aramlastan-I-feladatgyujtemenyM_SudaJM_2026.md",
+            "page": 35,
+            "score": 13.36,
+            "matched": [
+              "viszkozitás",
+              "newton",
+              "csúsztatófeszültség",
+              "dinamikai viszkozitás",
+              "kinematikai viszkozitás"
+            ],
+            "title": "GYAKORLÓ PÉLDATÁR (I. RÉSZ) MEGOLDÁSSAL",
+            "images": 5
+          },
+          {
+            "file": "03_Gyakorlat/Feladatgyujtemenyek/Aramlastan-I-feladatgyujtemenyM_SudaJM_2026.md",
+            "page": 4,
+            "score": 13.26,
+            "matched": [
+              "viszkozitás",
+              "newton",
+              "csúsztatófeszültség",
+              "dinamikai viszkozitás",
+              "cseppfolyós",
+              "légnemű",
+              "súrlódásmentes"
+            ],
+            "title": "GYAKORLÓ PÉLDATÁR (I. RÉSZ) MEGOLDÁSSAL",
+            "images": 0
+          },
+          {
+            "file": "03_Gyakorlat/Feladatgyujtemenyek/Aramlastan-I-feladatgyujtemenyM_SudaJM_2026.md",
+            "page": 32,
+            "score": 9.48,
+            "matched": [
+              "viszkozitás",
+              "csúsztatófeszültség",
+              "dinamikai viszkozitás",
+              "kinematikai viszkozitás",
+              "cseppfolyós"
+            ],
+            "title": "GYAKORLÓ PÉLDATÁR (I. RÉSZ) MEGOLDÁSSAL",
+            "images": 1
+          },
+          {
+            "file": "03_Gyakorlat/Feladatgyujtemenyek/Aramlastan-I-feladatgyujtemenyM_SudaJM_2026.md",
+            "page": 30,
+            "score": 9.08,
+            "matched": [
+              "viszkozitás",
+              "newton",
+              "csúsztatófeszültség",
+              "dinamikai viszkozitás",
+              "kinematikai viszkozitás"
+            ],
+            "title": "GYAKORLÓ PÉLDATÁR (I. RÉSZ) MEGOLDÁSSAL",
+            "images": 5
+          },
+          {
+            "file": "03_Gyakorlat/Feladatgyujtemenyek/Aramlastan-I-feladatgyujtemenyM_SudaJM_2026.md",
+            "page": 31,
+            "score": 9.08,
+            "matched": [
+              "viszkozitás",
+              "newton",
+              "csúsztatófeszültség",
+              "dinamikai viszkozitás",
+              "kinematikai viszkozitás"
+            ],
+            "title": "GYAKORLÓ PÉLDATÁR (I. RÉSZ) MEGOLDÁSSAL",
+            "images": 6
+          },
+          {
+            "file": "03_Gyakorlat/Feladatgyujtemenyek/Aramlastan-I-feladatgyujtemenyM_SudaJM_2026.md",
+            "page": 43,
+            "score": 8.87,
+            "matched": [
+              "viszkozitás",
+              "newton",
+              "csúsztatófeszültség",
+              "dinamikai viszkozitás"
+            ],
+            "title": "GYAKORLÓ PÉLDATÁR (I. RÉSZ) MEGOLDÁSSAL",
+            "images": 9
+          },
+          {
+            "file": "03_Gyakorlat/Feladatgyujtemenyek/Aramlastan-I-feladatgyujtemenyM_SudaJM_2026.md",
+            "page": 39,
+            "score": 8.4,
+            "matched": [
+              "viszkozitás",
+              "newton",
+              "csúsztatófeszültség",
+              "kinematikai viszkozitás"
+            ],
+            "title": "GYAKORLÓ PÉLDATÁR (I. RÉSZ) MEGOLDÁSSAL",
+            "images": 6
+          },
+          {
+            "file": "03_Gyakorlat/Feladatgyujtemenyek/Aramlastan-I-feladatgyujtemenyM_SudaJM_2026.md",
+            "page": 33,
+            "score": 8.39,
+            "matched": [
+              "viszkozitás",
+              "newton",
+              "csúsztatófeszültség",
+              "dinamikai viszkozitás",
+              "kinematikai viszkozitás"
+            ],
+            "title": "GYAKORLÓ PÉLDATÁR (I. RÉSZ) MEGOLDÁSSAL",
+            "images": 8
+          }
+        ]
+      }
+    },
+    {
+      "id": 2,
+      "title": "Lagrange- és Euler-leírás, gyorsulás, áramlástani fogalmak",
+      "requires_derivation": false,
+      "prompt": "Folyadékmozgás Lagrange- és Euler-féle leírása. Elemi folyadékrészecske mozgása (transzláció, deformáció, rotáció). Magyarázza a teljes, a lokális és a konvektív gyorsulás fogalmát! Definiálja a pálya, áramvonal, nyomvonal, áramfelület, áramcső, valamint a stacioner/instacioner áramlás fogalmát!",
+      "keywords": [
+        "lagrange",
+        "euler-féle",
+        "transzláció",
+        "deformáció",
+        "rotáció",
+        "lokális gyorsulás",
+        "konvektív",
+        "substanciális",
+        "szubsztanciális",
+        "pálya",
+        "áramvonal",
+        "nyomvonal",
+        "áramfelület",
+        "áramcső",
+        "stacioner",
+        "instacioner"
+      ],
+      "exam_doc_hits": 29,
+      "fakzh_doc_hits": 25,
+      "total_doc_hits": 54,
+      "sources": {
+        "lectures": [
+          {
+            "file": "02_Elmelet/Eloadasok/BMEGEATARAM (S2026E040) eloadas.md",
+            "page": 2,
+            "score": 9.85,
+            "matched": [
+              "pálya",
+              "áramvonal",
+              "nyomvonal",
+              "áramfelület",
+              "áramcső"
+            ],
+            "title": "Dr. Suda Jenő Miklós",
+            "images": 3
+          },
+          {
+            "file": "02_Elmelet/Eloadasok/BMEGEATARAM (S2026E040) eloadas.md",
+            "page": 7,
+            "score": 5.81,
+            "matched": [
+              "stacioner",
+              "instacioner"
+            ],
+            "title": "Dr. Suda Jenő Miklós",
+            "images": 2
+          },
+          {
+            "file": "02_Elmelet/Eloadasok/BMEGEATARAM (S2026E040) eloadas.md",
+            "page": 31,
+            "score": 5.0,
+            "matched": [
+              "transzláció",
+              "deformáció",
+              "rotáció",
+              "konvektív",
+              "áramcső"
+            ],
+            "title": "Dr. Suda Jenő Miklós",
+            "images": 1
+          },
+          {
+            "file": "02_Elmelet/Eloadasok/BMEGEATARAM (S2026E040) eloadas.md",
+            "page": 11,
+            "score": 4.0,
+            "matched": [
+              "pálya",
+              "áramvonal",
+              "nyomvonal",
+              "stacioner"
+            ],
+            "title": "AUDI 100 (1978): the first shape optimized car: Dr. Ferdinand Piëch (the grandson of",
+            "images": 2
+          },
+          {
+            "file": "02_Elmelet/Eloadasok/BMEGEATARAM (S2026E020) eloadas.md",
+            "page": 29,
+            "score": 3.69,
+            "matched": [
+              "lagrange",
+              "euler-féle",
+              "stacioner"
+            ],
+            "title": "Dr. Suda Jenő Miklós",
+            "images": 7
+          },
+          {
+            "file": "02_Elmelet/Eloadasok/BMEGEATARAM (S2026E040) eloadas.md",
+            "page": 8,
+            "score": 3.69,
+            "matched": [
+              "pálya",
+              "áramvonal",
+              "nyomvonal"
+            ],
+            "title": "Dr. Suda Jenő Miklós",
+            "images": 2
+          },
+          {
+            "file": "02_Elmelet/Eloadasok/BMEGEATARAM (S2026E040) eloadas.md",
+            "page": 1,
+            "score": 3.0,
+            "matched": [
+              "pálya",
+              "áramvonal",
+              "nyomvonal"
+            ],
+            "title": "Dr. Suda Jenő Miklós",
+            "images": 1
+          },
+          {
+            "file": "02_Elmelet/Eloadasok/BMEGEATARAM (S2026E010) eloadas.md",
+            "page": 57,
+            "score": 2.69,
+            "matched": [
+              "stacioner",
+              "instacioner"
+            ],
+            "title": "ÁRAMLÁSTAN tantárgy tematikája",
+            "images": 1
+          },
+          {
+            "file": "02_Elmelet/Eloadasok/BMEGEATARAM (S2026E040) eloadas.md",
+            "page": 6,
+            "score": 2.69,
+            "matched": [
+              "stacioner",
+              "instacioner"
+            ],
+            "title": "2.1.2. Stacioner / instacioner áramlások",
+            "images": 2
+          },
+          {
+            "file": "02_Elmelet/Eloadasok/BMEGEATARAM (S2026E060) eloadas.md",
+            "page": 35,
+            "score": 2.69,
+            "matched": [
+              "stacioner",
+              "instacioner"
+            ],
+            "title": "Dr. Suda Jenő Miklós",
+            "images": 1
+          }
+        ],
+        "notes": [
+          {
+            "file": "02_Elmelet/Jegyzet_es_segedanyag/LajosT-Az-aramlastan-alapjai-hasznalata2015_2026.md",
+            "page": 3,
+            "score": 5.39,
+            "matched": [
+              "deformáció",
+              "rotáció",
+              "konvektív",
+              "áramcső"
+            ],
+            "title": "2.1.2. pont",
+            "images": 0
+          },
+          {
+            "file": "02_Elmelet/Jegyzet_es_segedanyag/LajosT-Az-aramlastan-alapjai-hasznalata2015_2026.md",
+            "page": 2,
+            "score": 5.0,
+            "matched": [
+              "deformáció",
+              "rotáció",
+              "pálya",
+              "áramvonal",
+              "nyomvonal"
+            ],
+            "title": "Lajos Tamás: Az áramlástan alapjai (2015) tankönyv használata",
+            "images": 0
+          }
+        ],
+        "practice_sheets": [
+          {
+            "file": "03_Gyakorlat/Gyakorlati_peldak/ARAMLASTAN_06gyak_2026o_peldak.md",
+            "page": 3,
+            "score": 8.3,
+            "matched": [
+              "lokális gyorsulás",
+              "áramvonal",
+              "stacioner",
+              "instacioner"
+            ],
+            "title": "PÉLDA (Bernoulli-egyenlet alkalmazása instacioner áramlásra)",
+            "images": 6
+          },
+          {
+            "file": "03_Gyakorlat/Gyakorlati_peldak/ARAMLASTAN_05gyak_2026o_peldak.md",
+            "page": 1,
+            "score": 7.89,
+            "matched": [
+              "konvektív",
+              "áramvonal",
+              "áramcső",
+              "stacioner",
+              "instacioner"
+            ],
+            "title": "5.GYAKORLAT (5. oktatási hét) ÁRAMLÁSTAN BSc",
+            "images": 5
+          },
+          {
+            "file": "03_Gyakorlat/Gyakorlati_peldak/ARAMLASTAN_06gyak_2026o_peldak.md",
+            "page": 5,
+            "score": 7.65,
+            "matched": [
+              "áramvonal",
+              "stacioner",
+              "instacioner"
+            ],
+            "title": "PÉLDA (Bernoulli-egyenlet alkalmazása instacioner áramlásra)",
+            "images": 1
+          },
+          {
+            "file": "03_Gyakorlat/Gyakorlati_peldak/ARAMLASTAN_06gyak_2026o_peldak.md",
+            "page": 1,
+            "score": 5.77,
+            "matched": [
+              "áramvonal",
+              "stacioner",
+              "instacioner"
+            ],
+            "title": "6.GYAKORLAT (6. oktatási hét) ÁRAMLÁSTAN BSc",
+            "images": 10
+          },
+          {
+            "file": "03_Gyakorlat/Gyakorlati_peldak/ARAMLASTAN_06gyak_2026o_peldak.md",
+            "page": 2,
+            "score": 5.77,
+            "matched": [
+              "áramvonal",
+              "stacioner",
+              "instacioner"
+            ],
+            "title": "PÉLDA (Bernoulli-egyenlet relatív áramvonalon)",
+            "images": 5
+          },
+          {
+            "file": "03_Gyakorlat/Gyakorlati_peldak/ARAMLASTAN_05gyak_2026o_peldak.md",
+            "page": 4,
+            "score": 5.08,
+            "matched": [
+              "áramvonal",
+              "áramcső",
+              "stacioner"
+            ],
+            "title": "PÉLDA (Bernoulli-egyenlet, ideális közeg stacioner áramlása)",
+            "images": 2
+          }
+        ],
+        "exercise_books": [
+          {
+            "file": "03_Gyakorlat/Feladatgyujtemenyek/Aramlastan-II-feladatgyujtemenyM_SudaJM_2026.md",
+            "page": 34,
+            "score": 6.33,
+            "matched": [
+              "áramvonal",
+              "stacioner",
+              "instacioner"
+            ],
+            "title": "GYAKORLÓ PÉLDATÁR (II. RÉSZ) MEGOLDÁSSAL",
+            "images": 15
+          },
+          {
+            "file": "03_Gyakorlat/Feladatgyujtemenyek/Aramlastan-II-feladatgyujtemenyM_SudaJM_2026.md",
+            "page": 35,
+            "score": 6.33,
+            "matched": [
+              "áramvonal",
+              "stacioner",
+              "instacioner"
+            ],
+            "title": "GYAKORLÓ PÉLDATÁR (II. RÉSZ) MEGOLDÁSSAL",
+            "images": 12
+          },
+          {
+            "file": "03_Gyakorlat/Feladatgyujtemenyek/Aramlastan-II-feladatgyujtemenyM_SudaJM_2026.md",
+            "page": 36,
+            "score": 6.33,
+            "matched": [
+              "áramvonal",
+              "stacioner",
+              "instacioner"
+            ],
+            "title": "GYAKORLÓ PÉLDATÁR (II. RÉSZ) MEGOLDÁSSAL",
+            "images": 1
+          },
+          {
+            "file": "03_Gyakorlat/Feladatgyujtemenyek/Aramlastan-II-feladatgyujtemenyM_SudaJM_2026.md",
+            "page": 3,
+            "score": 5.89,
+            "matched": [
+              "áramvonal",
+              "stacioner",
+              "instacioner"
+            ],
+            "title": "GYAKORLÓ PÉLDATÁR (II. RÉSZ) MEGOLDÁSSAL",
+            "images": 0
+          },
+          {
+            "file": "03_Gyakorlat/Feladatgyujtemenyek/Aramlastan-II-feladatgyujtemenyM_SudaJM_2026.md",
+            "page": 37,
+            "score": 5.77,
+            "matched": [
+              "áramvonal",
+              "stacioner",
+              "instacioner"
+            ],
+            "title": "GYAKORLÓ PÉLDATÁR (II. RÉSZ) MEGOLDÁSSAL",
+            "images": 1
+          },
+          {
+            "file": "03_Gyakorlat/Feladatgyujtemenyek/Aramlastan-II-feladatgyujtemenyM_SudaJM_2026.md",
+            "page": 4,
+            "score": 5.48,
+            "matched": [
+              "áramvonal",
+              "stacioner",
+              "instacioner"
+            ],
+            "title": "GYAKORLÓ PÉLDATÁR (II. RÉSZ) MEGOLDÁSSAL",
+            "images": 0
+          },
+          {
+            "file": "03_Gyakorlat/Feladatgyujtemenyek/Aramlastan-II-feladatgyujtemenyM_SudaJM_2026.md",
+            "page": 6,
+            "score": 5.1,
+            "matched": [
+              "pálya",
+              "áramvonal",
+              "nyomvonal",
+              "stacioner"
+            ],
+            "title": "GYAKORLÓ PÉLDATÁR (II. RÉSZ) MEGOLDÁSSAL",
+            "images": 5
+          },
+          {
+            "file": "03_Gyakorlat/Feladatgyujtemenyek/Aramlastan-I-feladatgyujtemenyM_SudaJM_2026.md",
+            "page": 45,
+            "score": 5.08,
+            "matched": [
+              "lokális gyorsulás",
+              "stacioner"
+            ],
+            "title": "GYAKORLÓ PÉLDATÁR (I. RÉSZ) MEGOLDÁSSAL",
+            "images": 3
+          }
+        ]
+      }
+    },
+    {
+      "id": 3,
+      "title": "Folytonosság (kontinuitás) tétele",
+      "requires_derivation": true,
+      "prompt": "Vezesse le a folytonosság (kontinuitás) tételét! Fizikai alapelv, érvényességi feltételek, általános integrál és differenciál alak. Magyarázza a tagok jelentését! Folytonosság tétel egyszerűsített alakjai: stacioner áramlás és összenyomhatatlan közeg feltétel esetén. Alkalmazza a folytonosság tételét áramcsőre!",
+      "keywords": [
+        "folytonosság",
+        "kontinuitás",
+        "tömegmegmaradás",
+        "divergencia",
+        "térfogatáram",
+        "tömegáram",
+        "áramcső",
+        "ellenőrző felület",
+        "ellenőrző térfogat"
+      ],
+      "exam_doc_hits": 31,
+      "fakzh_doc_hits": 24,
+      "total_doc_hits": 55,
+      "sources": {
+        "lectures": [
+          {
+            "file": "02_Elmelet/Eloadasok/BMEGEATARAM (S2026E040) eloadas.md",
+            "page": 31,
+            "score": 5.69,
+            "matched": [
+              "folytonosság",
+              "kontinuitás",
+              "térfogatáram",
+              "tömegáram",
+              "áramcső"
+            ],
+            "title": "Dr. Suda Jenő Miklós",
+            "images": 1
+          },
+          {
+            "file": "02_Elmelet/Eloadasok/BMEGEATARAM (S2026E040) eloadas.md",
+            "page": 1,
+            "score": 3.39,
+            "matched": [
+              "folytonosság",
+              "kontinuitás"
+            ],
+            "title": "Dr. Suda Jenő Miklós",
+            "images": 1
+          },
+          {
+            "file": "02_Elmelet/Eloadasok/BMEGEATARAM (S2026E080) eloadas.md",
+            "page": 37,
+            "score": 3.39,
+            "matched": [
+              "ellenőrző felület"
+            ],
+            "title": "Dr. Suda Jenő Miklós",
+            "images": 7
+          },
+          {
+            "file": "02_Elmelet/Eloadasok/BMEGEATARAM (S2026E020) eloadas.md",
+            "page": 72,
+            "score": 3.0,
+            "matched": [
+              "folytonosság",
+              "kontinuitás",
+              "divergencia"
+            ],
+            "title": "Dr. Suda Jenő Miklós",
+            "images": 1
+          },
+          {
+            "file": "02_Elmelet/Eloadasok/BMEGEATARAM (S2026E060) eloadas.md",
+            "page": 18,
+            "score": 3.0,
+            "matched": [
+              "folytonosság",
+              "kontinuitás",
+              "térfogatáram"
+            ],
+            "title": "I.) Bernoulli-egyenlet „1” és „2” között (U1=g∙z1; U2=g∙z2, ahol z1=0 és z2=m):",
+            "images": 9
+          },
+          {
+            "file": "02_Elmelet/Eloadasok/BMEGEATARAM (S2026E040) eloadas.md",
+            "page": 23,
+            "score": 2.69,
+            "matched": [
+              "folytonosság",
+              "kontinuitás"
+            ],
+            "title": "Dr. Suda Jenő Miklós",
+            "images": 2
+          },
+          {
+            "file": "02_Elmelet/Eloadasok/BMEGEATARAM (S2026E010) eloadas.md",
+            "page": 57,
+            "score": 2.0,
+            "matched": [
+              "térfogatáram",
+              "tömegáram"
+            ],
+            "title": "ÁRAMLÁSTAN tantárgy tematikája",
+            "images": 1
+          },
+          {
+            "file": "02_Elmelet/Eloadasok/BMEGEATARAM (S2026E020) eloadas.md",
+            "page": 2,
+            "score": 2.0,
+            "matched": [
+              "folytonosság",
+              "divergencia"
+            ],
+            "title": "Dr. Suda Jenő Miklós",
+            "images": 2
+          },
+          {
+            "file": "02_Elmelet/Eloadasok/BMEGEATARAM (S2026E040) eloadas.md",
+            "page": 25,
+            "score": 2.0,
+            "matched": [
+              "folytonosság",
+              "áramcső"
+            ],
+            "title": "Dr. Suda Jenő Miklós",
+            "images": 2
+          },
+          {
+            "file": "02_Elmelet/Eloadasok/BMEGEATARAM (S2026E040) eloadas.md",
+            "page": 26,
+            "score": 2.0,
+            "matched": [
+              "folytonosság",
+              "áramcső"
+            ],
+            "title": "𝜌1v1⊾ A1= 𝜌2v2⊾ A2",
+            "images": 3
+          }
+        ],
+        "notes": [
+          {
+            "file": "02_Elmelet/Jegyzet_es_segedanyag/LajosT-Az-aramlastan-alapjai-hasznalata2015_2026.md",
+            "page": 3,
+            "score": 5.1,
+            "matched": [
+              "folytonosság",
+              "kontinuitás",
+              "térfogatáram",
+              "áramcső"
+            ],
+            "title": "2.1.2. pont",
+            "images": 0
+          },
+          {
+            "file": "02_Elmelet/Jegyzet_es_segedanyag/LajosT-Az-aramlastan-alapjai-hasznalata2015_2026.md",
+            "page": 5,
+            "score": 2.39,
+            "matched": [
+              "térfogatáram"
+            ],
+            "title": "5. Fejezet",
+            "images": 0
+          },
+          {
+            "file": "02_Elmelet/Jegyzet_es_segedanyag/LajosT-Az-aramlastan-alapjai-hasznalata2015_2026.md",
+            "page": 2,
+            "score": 2.0,
+            "matched": [
+              "folytonosság",
+              "divergencia"
+            ],
+            "title": "Lajos Tamás: Az áramlástan alapjai (2015) tankönyv használata",
+            "images": 0
+          },
+          {
+            "file": "02_Elmelet/Jegyzet_es_segedanyag/LajosT-Az-aramlastan-alapjai-hasznalata2015_2026.md",
+            "page": 6,
+            "score": 2.0,
+            "matched": [
+              "ellenőrző felület"
+            ],
+            "title": "6.4.2. pont",
+            "images": 0
+          }
+        ],
+        "practice_sheets": [
+          {
+            "file": "03_Gyakorlat/Gyakorlati_peldak/ARAMLASTAN_03gyak_2026o_peldak.md",
+            "page": 1,
+            "score": 11.33,
+            "matched": [
+              "folytonosság",
+              "kontinuitás",
+              "térfogatáram",
+              "tömegáram",
+              "áramcső"
+            ],
+            "title": "3.GYAKORLAT (3. oktatási hét) ÁRAMLÁSTAN BSc",
+            "images": 0
+          },
+          {
+            "file": "03_Gyakorlat/Gyakorlati_peldak/ARAMLASTAN_03gyak_2026o_peldak.md",
+            "page": 3,
+            "score": 8.84,
+            "matched": [
+              "folytonosság",
+              "térfogatáram",
+              "tömegáram",
+              "áramcső"
+            ],
+            "title": "PÉLDA (folytonosság tétele)",
+            "images": 5
+          },
+          {
+            "file": "03_Gyakorlat/Gyakorlati_peldak/ARAMLASTAN_03gyak_2026o_peldak.md",
+            "page": 4,
+            "score": 8.61,
+            "matched": [
+              "folytonosság",
+              "térfogatáram",
+              "tömegáram",
+              "áramcső"
+            ],
+            "title": "PÉLDA (folytonosság tétele)",
+            "images": 7
+          },
+          {
+            "file": "03_Gyakorlat/Gyakorlati_peldak/ARAMLASTAN_03gyak_2026o_peldak.md",
+            "page": 6,
+            "score": 8.09,
+            "matched": [
+              "folytonosság",
+              "térfogatáram",
+              "tömegáram",
+              "áramcső"
+            ],
+            "title": "PÉLDA  (folytonosság tétele)",
+            "images": 5
+          },
+          {
+            "file": "03_Gyakorlat/Gyakorlati_peldak/ARAMLASTAN_03gyak_2026o_peldak.md",
+            "page": 8,
+            "score": 6.18,
+            "matched": [
+              "folytonosság",
+              "térfogatáram",
+              "tömegáram"
+            ],
+            "title": "FELADAT (folytonosság tétele)",
+            "images": 12
+          },
+          {
+            "file": "03_Gyakorlat/Gyakorlati_peldak/ARAMLASTAN_03gyak_2026o_peldak.md",
+            "page": 5,
+            "score": 6.08,
+            "matched": [
+              "folytonosság",
+              "térfogatáram",
+              "tömegáram",
+              "áramcső"
+            ],
+            "title": "PÉLDA (folytonosság tétele)",
+            "images": 9
+          }
+        ],
+        "exercise_books": [
+          {
+            "file": "03_Gyakorlat/Feladatgyujtemenyek/Aramlastan-I-feladatgyujtemenyM_SudaJM_2026.md",
+            "page": 51,
+            "score": 6.2,
+            "matched": [
+              "folytonosság",
+              "térfogatáram",
+              "tömegáram",
+              "áramcső"
+            ],
+            "title": "GYAKORLÓ PÉLDATÁR (I. RÉSZ) MEGOLDÁSSAL",
+            "images": 0
+          },
+          {
+            "file": "03_Gyakorlat/Feladatgyujtemenyek/Aramlastan-I-feladatgyujtemenyM_SudaJM_2026.md",
+            "page": 47,
+            "score": 5.79,
+            "matched": [
+              "folytonosság",
+              "térfogatáram",
+              "tömegáram",
+              "áramcső"
+            ],
+            "title": "GYAKORLÓ PÉLDATÁR (I. RÉSZ) MEGOLDÁSSAL",
+            "images": 4
+          },
+          {
+            "file": "03_Gyakorlat/Feladatgyujtemenyek/Aramlastan-II-feladatgyujtemenyM_SudaJM_2026.md",
+            "page": 30,
+            "score": 5.77,
+            "matched": [
+              "folytonosság",
+              "térfogatáram",
+              "tömegáram"
+            ],
+            "title": "GYAKORLÓ PÉLDATÁR (II. RÉSZ) MEGOLDÁSSAL",
+            "images": 6
+          },
+          {
+            "file": "03_Gyakorlat/Feladatgyujtemenyek/Aramlastan-II-feladatgyujtemenyM_SudaJM_2026.md",
+            "page": 55,
+            "score": 5.77,
+            "matched": [
+              "folytonosság",
+              "ellenőrző felület"
+            ],
+            "title": "GYAKORLÓ PÉLDATÁR (II. RÉSZ) MEGOLDÁSSAL",
+            "images": 0
+          },
+          {
+            "file": "03_Gyakorlat/Feladatgyujtemenyek/Aramlastan-I-feladatgyujtemenyM_SudaJM_2026.md",
+            "page": 12,
+            "score": 5.58,
+            "matched": [
+              "folytonosság",
+              "kontinuitás"
+            ],
+            "title": "GYAKORLÓ PÉLDATÁR (I. RÉSZ) MEGOLDÁSSAL",
+            "images": 0
+          },
+          {
+            "file": "03_Gyakorlat/Feladatgyujtemenyek/Aramlastan-I-feladatgyujtemenyM_SudaJM_2026.md",
+            "page": 67,
+            "score": 5.48,
+            "matched": [
+              "folytonosság",
+              "térfogatáram",
+              "tömegáram"
+            ],
+            "title": "GYAKORLÓ PÉLDATÁR (I. RÉSZ) MEGOLDÁSSAL",
+            "images": 14
+          },
+          {
+            "file": "03_Gyakorlat/Feladatgyujtemenyek/Aramlastan-I-feladatgyujtemenyM_SudaJM_2026.md",
+            "page": 50,
+            "score": 5.39,
+            "matched": [
+              "folytonosság",
+              "térfogatáram",
+              "tömegáram",
+              "áramcső"
+            ],
+            "title": "GYAKORLÓ PÉLDATÁR (I. RÉSZ) MEGOLDÁSSAL",
+            "images": 7
+          },
+          {
+            "file": "03_Gyakorlat/Feladatgyujtemenyek/Aramlastan-I-feladatgyujtemenyM_SudaJM_2026.md",
+            "page": 54,
+            "score": 5.39,
+            "matched": [
+              "folytonosság",
+              "térfogatáram",
+              "tömegáram",
+              "áramcső"
+            ],
+            "title": "GYAKORLÓ PÉLDATÁR (I. RÉSZ) MEGOLDÁSSAL",
+            "images": 10
+          }
+        ]
+      }
+    },
+    {
+      "id": 4,
+      "title": "Euler-egyenlet és természetes koordináta-rendszer",
+      "requires_derivation": true,
+      "prompt": "Vezesse le az Euler-egyenletet! Fizikai alapelv és érvényességi feltételek ismertetése. Magyarázza el az egyenlet tagjainak jelentését! Ismertesse az Euler-egyenlet természetes koordináta-rendszerben felírt normális irányú komponens-egyenletét és annak gyakorlati műszaki alkalmazásait!",
+      "keywords": [
+        "euler-egyenlet",
+        "euler egyenlet",
+        "természetes koordináta",
+        "normális irány",
+        "görbületi sugár",
+        "nyomásgradiens",
+        "térerősség",
+        "centripetális",
+        "centrifugális",
+        "súrlódásmentes"
+      ],
+      "exam_doc_hits": 1,
+      "fakzh_doc_hits": 17,
+      "total_doc_hits": 18,
+      "sources": {
+        "lectures": [
+          {
+            "file": "02_Elmelet/Eloadasok/BMEGEATARAM (S2026E052) eloadas.md",
+            "page": 58,
+            "score": 8.47,
+            "matched": [
+              "euler-egyenlet",
+              "természetes koordináta",
+              "normális irány"
+            ],
+            "title": "Dr. Suda Jenő Miklós",
+            "images": 3
+          },
+          {
+            "file": "02_Elmelet/Eloadasok/BMEGEATARAM (S2026E052) eloadas.md",
+            "page": 59,
+            "score": 8.47,
+            "matched": [
+              "euler-egyenlet",
+              "természetes koordináta",
+              "normális irány"
+            ],
+            "title": "Dr. Suda Jenő Miklós",
+            "images": 4
+          },
+          {
+            "file": "02_Elmelet/Eloadasok/BMEGEATARAM (S2026E052) eloadas.md",
+            "page": 60,
+            "score": 8.47,
+            "matched": [
+              "euler-egyenlet",
+              "természetes koordináta",
+              "normális irány"
+            ],
+            "title": "Dr. Suda Jenő Miklós",
+            "images": 8
+          },
+          {
+            "file": "02_Elmelet/Eloadasok/BMEGEATARAM (S2026E052) eloadas.md",
+            "page": 61,
+            "score": 8.47,
+            "matched": [
+              "euler-egyenlet",
+              "természetes koordináta",
+              "normális irány"
+            ],
+            "title": "Dr. Suda Jenő Miklós",
+            "images": 3
+          },
+          {
+            "file": "02_Elmelet/Eloadasok/BMEGEATARAM (S2026E052) eloadas.md",
+            "page": 62,
+            "score": 8.47,
+            "matched": [
+              "euler-egyenlet",
+              "természetes koordináta",
+              "normális irány"
+            ],
+            "title": "Dr. Suda Jenő Miklós",
+            "images": 4
+          },
+          {
+            "file": "02_Elmelet/Eloadasok/BMEGEATARAM (S2026E051) eloadas.md",
+            "page": 10,
+            "score": 6.0,
+            "matched": [
+              "euler-egyenlet",
+              "természetes koordináta"
+            ],
+            "title": "Dr. Suda Jenő Miklós",
+            "images": 1
+          },
+          {
+            "file": "02_Elmelet/Eloadasok/BMEGEATARAM (S2026E052) eloadas.md",
+            "page": 63,
+            "score": 5.69,
+            "matched": [
+              "euler-egyenlet",
+              "természetes koordináta",
+              "normális irány"
+            ],
+            "title": "Dr. Suda Jenő Miklós",
+            "images": 1
+          },
+          {
+            "file": "02_Elmelet/Eloadasok/BMEGEATARAM (S2026E052) eloadas.md",
+            "page": 25,
+            "score": 5.08,
+            "matched": [
+              "euler-egyenlet",
+              "természetes koordináta"
+            ],
+            "title": "Dr. Suda Jenő Miklós",
+            "images": 2
+          },
+          {
+            "file": "02_Elmelet/Eloadasok/BMEGEATARAM (S2026E052) eloadas.md",
+            "page": 57,
+            "score": 5.08,
+            "matched": [
+              "euler-egyenlet",
+              "természetes koordináta"
+            ],
+            "title": "Dr. Suda Jenő Miklós",
+            "images": 3
+          },
+          {
+            "file": "02_Elmelet/Eloadasok/BMEGEATARAM (S2026E052) eloadas.md",
+            "page": 26,
+            "score": 5.0,
+            "matched": [
+              "euler-egyenlet",
+              "természetes koordináta",
+              "normális irány"
+            ],
+            "title": "áramvonal",
+            "images": 2
+          }
+        ],
+        "notes": [
+          {
+            "file": "02_Elmelet/Jegyzet_es_segedanyag/LajosT-Az-aramlastan-alapjai-hasznalata2015_2026.md",
+            "page": 3,
+            "score": 4.61,
+            "matched": [
+              "euler-egyenlet",
+              "euler egyenlet"
+            ],
+            "title": "2.1.2. pont",
+            "images": 0
+          },
+          {
+            "file": "02_Elmelet/Jegyzet_es_segedanyag/LajosT-Az-aramlastan-alapjai-hasznalata2015_2026.md",
+            "page": 4,
+            "score": 4.39,
+            "matched": [
+              "euler-egyenlet",
+              "természetes koordináta"
+            ],
+            "title": "Feladatok",
+            "images": 0
+          }
+        ],
+        "practice_sheets": [
+          {
+            "file": "03_Gyakorlat/Gyakorlati_peldak/ARAMLASTAN_07gyak_2026o_peldak.md",
+            "page": 1,
+            "score": 9.68,
+            "matched": [
+              "euler-egyenlet",
+              "természetes koordináta",
+              "normális irány"
+            ],
+            "title": "7.GYAKORLAT (7. oktatási hét) ÁRAMLÁSTAN BSc",
+            "images": 7
+          },
+          {
+            "file": "03_Gyakorlat/Gyakorlati_peldak/ARAMLASTAN_07gyak_2026o_peldak.md",
+            "page": 2,
+            "score": 7.89,
+            "matched": [
+              "euler-egyenlet",
+              "természetes koordináta",
+              "normális irány"
+            ],
+            "title": "PÉLDA (Euler-egyenlet természetes koordinátarendszerben)",
+            "images": 10
+          },
+          {
+            "file": "03_Gyakorlat/Gyakorlati_peldak/ARAMLASTAN_05gyak_2026o_peldak.md",
+            "page": 1,
+            "score": 3.69,
+            "matched": [
+              "euler-egyenlet",
+              "természetes koordináta"
+            ],
+            "title": "5.GYAKORLAT (5. oktatási hét) ÁRAMLÁSTAN BSc",
+            "images": 5
+          },
+          {
+            "file": "03_Gyakorlat/Gyakorlati_peldak/ARAMLASTAN_07gyak_2026o_peldak.md",
+            "page": 3,
+            "score": 3.0,
+            "matched": [
+              "euler-egyenlet",
+              "természetes koordináta"
+            ],
+            "title": "PÉLDA (Euler-egyenlet természetes koordinátarendszerben)",
+            "images": 11
+          },
+          {
+            "file": "03_Gyakorlat/Gyakorlati_peldak/ARAMLASTAN_09-10gyak_2026o_peldak.md",
+            "page": 11,
+            "score": 2.69,
+            "matched": [
+              "térerősség",
+              "súrlódásmentes"
+            ],
+            "title": "PÉLDA (impulzustétel)",
+            "images": 6
+          }
+        ],
+        "exercise_books": [
+          {
+            "file": "03_Gyakorlat/Feladatgyujtemenyek/Aramlastan-II-feladatgyujtemenyM_SudaJM_2026.md",
+            "page": 52,
+            "score": 10.28,
+            "matched": [
+              "euler-egyenlet",
+              "természetes koordináta",
+              "normális irány",
+              "nyomásgradiens"
+            ],
+            "title": "GYAKORLÓ PÉLDATÁR (II. RÉSZ) MEGOLDÁSSAL",
+            "images": 7
+          },
+          {
+            "file": "03_Gyakorlat/Feladatgyujtemenyek/Aramlastan-II-feladatgyujtemenyM_SudaJM_2026.md",
+            "page": 118,
+            "score": 6.39,
+            "matched": [
+              "euler-egyenlet",
+              "természetes koordináta",
+              "normális irány"
+            ],
+            "title": "GYAKORLÓ PÉLDATÁR (II. RÉSZ) MEGOLDÁSSAL",
+            "images": 1
+          },
+          {
+            "file": "03_Gyakorlat/Feladatgyujtemenyek/Aramlastan-I-feladatgyujtemenyM_SudaJM_2026.md",
+            "page": 6,
+            "score": 5.79,
+            "matched": [
+              "euler-egyenlet",
+              "nyomásgradiens",
+              "térerősség",
+              "súrlódásmentes"
+            ],
+            "title": "GYAKORLÓ PÉLDATÁR (I. RÉSZ) MEGOLDÁSSAL",
+            "images": 0
+          },
+          {
+            "file": "03_Gyakorlat/Feladatgyujtemenyek/Aramlastan-II-feladatgyujtemenyM_SudaJM_2026.md",
+            "page": 111,
+            "score": 5.39,
+            "matched": [
+              "természetes koordináta",
+              "normális irány"
+            ],
+            "title": "GYAKORLÓ PÉLDATÁR (II. RÉSZ) MEGOLDÁSSAL",
+            "images": 2
+          },
+          {
+            "file": "03_Gyakorlat/Feladatgyujtemenyek/Aramlastan-II-feladatgyujtemenyM_SudaJM_2026.md",
+            "page": 114,
+            "score": 5.39,
+            "matched": [
+              "természetes koordináta",
+              "normális irány"
+            ],
+            "title": "GYAKORLÓ PÉLDATÁR (II. RÉSZ) MEGOLDÁSSAL",
+            "images": 1
+          },
+          {
+            "file": "03_Gyakorlat/Feladatgyujtemenyek/Aramlastan-II-feladatgyujtemenyM_SudaJM_2026.md",
+            "page": 116,
+            "score": 5.39,
+            "matched": [
+              "természetes koordináta",
+              "normális irány"
+            ],
+            "title": "GYAKORLÓ PÉLDATÁR (II. RÉSZ) MEGOLDÁSSAL",
+            "images": 1
+          },
+          {
+            "file": "03_Gyakorlat/Feladatgyujtemenyek/Aramlastan-II-feladatgyujtemenyM_SudaJM_2026.md",
+            "page": 49,
+            "score": 5.0,
+            "matched": [
+              "euler-egyenlet",
+              "természetes koordináta",
+              "normális irány"
+            ],
+            "title": "GYAKORLÓ PÉLDATÁR (II. RÉSZ) MEGOLDÁSSAL",
+            "images": 0
+          },
+          {
+            "file": "03_Gyakorlat/Feladatgyujtemenyek/Aramlastan-II-feladatgyujtemenyM_SudaJM_2026.md",
+            "page": 50,
+            "score": 5.0,
+            "matched": [
+              "euler-egyenlet",
+              "természetes koordináta",
+              "normális irány"
+            ],
+            "title": "GYAKORLÓ PÉLDATÁR (II. RÉSZ) MEGOLDÁSSAL",
+            "images": 5
+          }
+        ]
+      }
+    },
+    {
+      "id": 5,
+      "title": "Hidrosztatika alapegyenlete és erőterek",
+      "requires_derivation": false,
+      "prompt": "Írja fel a hidrosztatika alapegyenletét és ismertesse a tagok jelentését, fizikai alapelvet és érvényességi feltételeket. Mutassa meg az egyenlet megoldását összenyomhatatlan közegre! Erőterek jellemzése (térerősségvektor, skalár potenciál), térerősségvektor és a folyadékfelszín ill. nyomásgradiens kapcsolata.",
+      "keywords": [
+        "hidrosztatika",
+        "hidrosztatikai",
+        "alapegyenlet",
+        "térerősség",
+        "potenciál",
+        "folyadékfelszín",
+        "nyomóerő",
+        "felhajtóerő",
+        "archimedes",
+        "pascal",
+        "sík felület",
+        "gát",
+        "csapóajtó",
+        "szilárdtest"
+      ],
+      "exam_doc_hits": 31,
+      "fakzh_doc_hits": 25,
+      "total_doc_hits": 56,
+      "sources": {
+        "lectures": [
+          {
+            "file": "02_Elmelet/Eloadasok/BMEGEATARAM (S2026E020) eloadas.md",
+            "page": 30,
+            "score": 4.48,
+            "matched": [
+              "térerősség",
+              "potenciál"
+            ],
+            "title": "Dr. Suda Jenő Miklós",
+            "images": 2
+          },
+          {
+            "file": "02_Elmelet/Eloadasok/BMEGEATARAM (S2026E020) eloadas.md",
+            "page": 71,
+            "score": 4.3,
+            "matched": [
+              "térerősség",
+              "potenciál"
+            ],
+            "title": "Dr. Suda Jenő Miklós",
+            "images": 1
+          },
+          {
+            "file": "02_Elmelet/Eloadasok/BMEGEATARAM (S2026E020) eloadas.md",
+            "page": 25,
+            "score": 3.1,
+            "matched": [
+              "folyadékfelszín",
+              "gát"
+            ],
+            "title": "Dr. Suda Jenő Miklós",
+            "images": 2
+          },
+          {
+            "file": "02_Elmelet/Eloadasok/BMEGEATARAM (S2026E060) eloadas.md",
+            "page": 61,
+            "score": 3.0,
+            "matched": [
+              "hidrosztatika",
+              "alapegyenlet",
+              "folyadékfelszín"
+            ],
+            "title": "Összefoglalás",
+            "images": 1
+          },
+          {
+            "file": "02_Elmelet/Eloadasok/BMEGEATARAM (S2026E010) eloadas.md",
+            "page": 57,
+            "score": 2.0,
+            "matched": [
+              "felhajtóerő",
+              "gát"
+            ],
+            "title": "ÁRAMLÁSTAN tantárgy tematikája",
+            "images": 1
+          },
+          {
+            "file": "02_Elmelet/Eloadasok/BMEGEATARAM (S2026E020) eloadas.md",
+            "page": 9,
+            "score": 2.0,
+            "matched": [
+              "sík felület"
+            ],
+            "title": "Dr. Suda Jenő Miklós",
+            "images": 2
+          },
+          {
+            "file": "02_Elmelet/Eloadasok/BMEGEATARAM (S2026E020) eloadas.md",
+            "page": 28,
+            "score": 2.0,
+            "matched": [
+              "pascal",
+              "gát"
+            ],
+            "title": "Dr. Suda Jenő Miklós",
+            "images": 2
+          },
+          {
+            "file": "02_Elmelet/Eloadasok/BMEGEATARAM (S2026E020) eloadas.md",
+            "page": 60,
+            "score": 2.0,
+            "matched": [
+              "hidrosztatika",
+              "hidrosztatikai"
+            ],
+            "title": "Dr. Suda Jenő Miklós",
+            "images": 2
+          }
+        ],
+        "notes": [
+          {
+            "file": "02_Elmelet/Jegyzet_es_segedanyag/LajosT-Az-aramlastan-alapjai-hasznalata2015_2026.md",
+            "page": 4,
+            "score": 4.69,
+            "matched": [
+              "hidrosztatika",
+              "alapegyenlet",
+              "folyadékfelszín",
+              "gát"
+            ],
+            "title": "Feladatok",
+            "images": 0
+          },
+          {
+            "file": "02_Elmelet/Jegyzet_es_segedanyag/LajosT-Az-aramlastan-alapjai-hasznalata2015_2026.md",
+            "page": 3,
+            "score": 3.1,
+            "matched": [
+              "potenciál",
+              "gát"
+            ],
+            "title": "2.1.2. pont",
+            "images": 0
+          },
+          {
+            "file": "02_Elmelet/Jegyzet_es_segedanyag/LajosT-Az-aramlastan-alapjai-hasznalata2015_2026.md",
+            "page": 1,
+            "score": 2.61,
+            "matched": [
+              "gát"
+            ],
+            "title": "Lajos Tamás: Az áramlástan alapjai (2015) tankönyv használata",
+            "images": 0
+          },
+          {
+            "file": "02_Elmelet/Jegyzet_es_segedanyag/LajosT-Az-aramlastan-alapjai-hasznalata2015_2026.md",
+            "page": 5,
+            "score": 2.39,
+            "matched": [
+              "gát"
+            ],
+            "title": "5. Fejezet",
+            "images": 0
+          }
+        ],
+        "practice_sheets": [
+          {
+            "file": "03_Gyakorlat/Gyakorlati_peldak/ARAMLASTAN_04gyak_2026o_peldak.md",
+            "page": 5,
+            "score": 11.12,
+            "matched": [
+              "hidrosztatika",
+              "alapegyenlet",
+              "térerősség",
+              "potenciál",
+              "folyadékfelszín",
+              "gát"
+            ],
+            "title": "PÉLDA (hidrosztatika, nehézségi és tehetetlenségi erőtér együtt)",
+            "images": 12
+          },
+          {
+            "file": "03_Gyakorlat/Gyakorlati_peldak/ARAMLASTAN_04gyak_2026o_peldak.md",
+            "page": 7,
+            "score": 10.48,
+            "matched": [
+              "hidrosztatika",
+              "alapegyenlet",
+              "potenciál",
+              "folyadékfelszín",
+              "gát"
+            ],
+            "title": "PÉLDA (hidrosztatika: nehézségi és forgó erőtér együtt)",
+            "images": 5
+          },
+          {
+            "file": "03_Gyakorlat/Gyakorlati_peldak/ARAMLASTAN_04gyak_2026o_peldak.md",
+            "page": 9,
+            "score": 8.58,
+            "matched": [
+              "hidrosztatika",
+              "alapegyenlet",
+              "potenciál",
+              "folyadékfelszín",
+              "gát"
+            ],
+            "title": "PÉLDA (hidrosztatika: nehézségi és forgó erőtér együtt)",
+            "images": 8
+          },
+          {
+            "file": "03_Gyakorlat/Gyakorlati_peldak/ARAMLASTAN_04gyak_2026o_peldak.md",
+            "page": 10,
+            "score": 7.56,
+            "matched": [
+              "hidrosztatika",
+              "alapegyenlet",
+              "potenciál"
+            ],
+            "title": "közben a baloldali függőleges szárat pgőz=2000Pa nyomású telített gőz tölti ki, míg a",
+            "images": 0
+          },
+          {
+            "file": "03_Gyakorlat/Gyakorlati_peldak/ARAMLASTAN_04gyak_2026o_peldak.md",
+            "page": 2,
+            "score": 7.18,
+            "matched": [
+              "hidrosztatika",
+              "hidrosztatikai",
+              "alapegyenlet",
+              "potenciál"
+            ],
+            "title": "HOSSZÚ MEGOLDÁS:",
+            "images": 0
+          },
+          {
+            "file": "03_Gyakorlat/Gyakorlati_peldak/ARAMLASTAN_04gyak_2026o_peldak.md",
+            "page": 1,
+            "score": 5.48,
+            "matched": [
+              "hidrosztatika",
+              "térerősség",
+              "potenciál"
+            ],
+            "title": "4.GYAKORLAT (4. oktatási hét) ÁRAMLÁSTAN BSc",
+            "images": 15
+          }
+        ],
+        "exercise_books": [
+          {
+            "file": "03_Gyakorlat/Feladatgyujtemenyek/Aramlastan-I-feladatgyujtemenyM_SudaJM_2026.md",
+            "page": 81,
+            "score": 11.12,
+            "matched": [
+              "hidrosztatika",
+              "alapegyenlet",
+              "térerősség",
+              "potenciál",
+              "folyadékfelszín",
+              "gát"
+            ],
+            "title": "GYAKORLÓ PÉLDATÁR (I. RÉSZ) MEGOLDÁSSAL",
+            "images": 13
+          },
+          {
+            "file": "03_Gyakorlat/Feladatgyujtemenyek/Aramlastan-I-feladatgyujtemenyM_SudaJM_2026.md",
+            "page": 83,
+            "score": 7.08,
+            "matched": [
+              "hidrosztatika",
+              "alapegyenlet",
+              "potenciál",
+              "folyadékfelszín",
+              "gát"
+            ],
+            "title": "GYAKORLÓ PÉLDATÁR (I. RÉSZ) MEGOLDÁSSAL",
+            "images": 8
+          },
+          {
+            "file": "03_Gyakorlat/Feladatgyujtemenyek/Aramlastan-I-feladatgyujtemenyM_SudaJM_2026.md",
+            "page": 6,
+            "score": 6.71,
+            "matched": [
+              "hidrosztatika",
+              "alapegyenlet",
+              "térerősség",
+              "potenciál"
+            ],
+            "title": "GYAKORLÓ PÉLDATÁR (I. RÉSZ) MEGOLDÁSSAL",
+            "images": 0
+          },
+          {
+            "file": "03_Gyakorlat/Feladatgyujtemenyek/Aramlastan-I-feladatgyujtemenyM_SudaJM_2026.md",
+            "page": 34,
+            "score": 6.18,
+            "matched": [
+              "folyadékfelszín",
+              "felhajtóerő",
+              "gát"
+            ],
+            "title": "GYAKORLÓ PÉLDATÁR (I. RÉSZ) MEGOLDÁSSAL",
+            "images": 3
+          },
+          {
+            "file": "03_Gyakorlat/Feladatgyujtemenyek/Aramlastan-I-feladatgyujtemenyM_SudaJM_2026.md",
+            "page": 71,
+            "score": 5.2,
+            "matched": [
+              "hidrosztatika",
+              "alapegyenlet",
+              "folyadékfelszín"
+            ],
+            "title": "GYAKORLÓ PÉLDATÁR (I. RÉSZ) MEGOLDÁSSAL",
+            "images": 13
+          },
+          {
+            "file": "03_Gyakorlat/Feladatgyujtemenyek/Aramlastan-I-feladatgyujtemenyM_SudaJM_2026.md",
+            "page": 7,
+            "score": 4.69,
+            "matched": [
+              "hidrosztatika",
+              "alapegyenlet",
+              "térerősség",
+              "potenciál"
+            ],
+            "title": "GYAKORLÓ PÉLDATÁR (I. RÉSZ) MEGOLDÁSSAL",
+            "images": 0
+          },
+          {
+            "file": "03_Gyakorlat/Feladatgyujtemenyek/Aramlastan-I-feladatgyujtemenyM_SudaJM_2026.md",
+            "page": 73,
+            "score": 4.39,
+            "matched": [
+              "hidrosztatika",
+              "alapegyenlet",
+              "folyadékfelszín"
+            ],
+            "title": "GYAKORLÓ PÉLDATÁR (I. RÉSZ) MEGOLDÁSSAL",
+            "images": 14
+          },
+          {
+            "file": "03_Gyakorlat/Feladatgyujtemenyek/Aramlastan-I-feladatgyujtemenyM_SudaJM_2026.md",
+            "page": 82,
+            "score": 4.1,
+            "matched": [
+              "hidrosztatika",
+              "folyadékfelszín",
+              "gát"
+            ],
+            "title": "GYAKORLÓ PÉLDATÁR (I. RÉSZ) MEGOLDÁSSAL",
+            "images": 12
+          }
+        ]
+      }
+    },
+    {
+      "id": 6,
+      "title": "Légköri nyomás magasság szerinti változása",
+      "requires_derivation": true,
+      "prompt": "Vezesse le és ismertesse a légköri nyomás magasság szerinti változását kifejező összefüggést a) összenyomhatatlan közeg feltétel és b) izotermikus atmoszféra feltétel esetén! Rajzolja fel jellegre helyesen ezen feltételek esetén a nyomás magasság szerinti változását!",
+      "keywords": [
+        "légköri nyomás",
+        "izotermikus",
+        "atmoszféra",
+        "barometrikus",
+        "magasság",
+        "gáztörvény",
+        "politropikus",
+        "exponenciális"
+      ],
+      "exam_doc_hits": 4,
+      "fakzh_doc_hits": 13,
+      "total_doc_hits": 17,
+      "sources": {
+        "lectures": [
+          {
+            "file": "02_Elmelet/Eloadasok/BMEGEATARAM (S2026E060) eloadas.md",
+            "page": 27,
+            "score": 4.1,
+            "matched": [
+              "légköri nyomás",
+              "magasság"
+            ],
+            "title": "A levegő sűrűség és a légköri nyomás a magasság függvényében",
+            "images": 3
+          },
+          {
+            "file": "02_Elmelet/Eloadasok/BMEGEATARAM (S2026E060) eloadas.md",
+            "page": 1,
+            "score": 2.0,
+            "matched": [
+              "izotermikus",
+              "atmoszféra"
+            ],
+            "title": "Dr. Suda Jenő Miklós",
+            "images": 1
+          },
+          {
+            "file": "02_Elmelet/Eloadasok/BMEGEATARAM (S2026E060) eloadas.md",
+            "page": 19,
+            "score": 2.0,
+            "matched": [
+              "izotermikus",
+              "atmoszféra"
+            ],
+            "title": "Dr. Suda Jenő Miklós",
+            "images": 3
+          },
+          {
+            "file": "02_Elmelet/Eloadasok/BMEGEATARAM (S2026E060) eloadas.md",
+            "page": 61,
+            "score": 2.0,
+            "matched": [
+              "izotermikus",
+              "atmoszféra"
+            ],
+            "title": "Összefoglalás",
+            "images": 1
+          }
+        ],
+        "notes": [
+          {
+            "file": "02_Elmelet/Jegyzet_es_segedanyag/LajosT-Az-aramlastan-alapjai-hasznalata2015_2026.md",
+            "page": 4,
+            "score": 3.39,
+            "matched": [
+              "izotermikus",
+              "atmoszféra"
+            ],
+            "title": "Feladatok",
+            "images": 0
+          }
+        ],
+        "practice_sheets": [
+          {
+            "file": "03_Gyakorlat/Gyakorlati_peldak/ARAMLASTAN_08gyak_2026o_peldak.md",
+            "page": 1,
+            "score": 7.28,
+            "matched": [
+              "izotermikus",
+              "atmoszféra",
+              "magasság"
+            ],
+            "title": "8.GYAKORLAT (8. oktatási hét) ÁRAMLÁSTAN BSc",
+            "images": 8
+          },
+          {
+            "file": "03_Gyakorlat/Gyakorlati_peldak/ARAMLASTAN_08gyak_2026o_peldak.md",
+            "page": 6,
+            "score": 6.0,
+            "matched": [
+              "izotermikus",
+              "atmoszféra",
+              "magasság"
+            ],
+            "title": "PÉLDA (izoterm atmoszféra) g=9,81N/kg",
+            "images": 4
+          },
+          {
+            "file": "03_Gyakorlat/Gyakorlati_peldak/ARAMLASTAN_08gyak_2026o_peldak.md",
+            "page": 7,
+            "score": 5.91,
+            "matched": [
+              "atmoszféra",
+              "magasság"
+            ],
+            "title": "PÉLDA (izoterm atmoszféra) g=9,81N/kg",
+            "images": 5
+          },
+          {
+            "file": "03_Gyakorlat/Gyakorlati_peldak/ARAMLASTAN_08gyak_2026o_peldak.md",
+            "page": 3,
+            "score": 5.87,
+            "matched": [
+              "atmoszféra",
+              "magasság"
+            ],
+            "title": "PÉLDA(izoterm atmoszféra) g=9,81N/kg",
+            "images": 7
+          },
+          {
+            "file": "03_Gyakorlat/Gyakorlati_peldak/ARAMLASTAN_08gyak_2026o_peldak.md",
+            "page": 5,
+            "score": 5.69,
+            "matched": [
+              "atmoszféra",
+              "magasság"
+            ],
+            "title": "PÉLDA (izoterm atmoszféra) g=9,81N/kg",
+            "images": 0
+          },
+          {
+            "file": "03_Gyakorlat/Gyakorlati_peldak/ARAMLASTAN_08gyak_2026o_peldak.md",
+            "page": 2,
+            "score": 5.4,
+            "matched": [
+              "atmoszféra",
+              "magasság"
+            ],
+            "title": "PÉLDA (izoterm atmoszféra) g=9,81N/kg",
+            "images": 8
+          }
+        ],
+        "exercise_books": [
+          {
+            "file": "03_Gyakorlat/Feladatgyujtemenyek/Aramlastan-I-feladatgyujtemenyM_SudaJM_2026.md",
+            "page": 16,
+            "score": 5.81,
+            "matched": [
+              "atmoszféra",
+              "magasság"
+            ],
+            "title": "GYAKORLÓ PÉLDATÁR (I. RÉSZ) MEGOLDÁSSAL",
+            "images": 0
+          },
+          {
+            "file": "03_Gyakorlat/Feladatgyujtemenyek/Aramlastan-I-feladatgyujtemenyM_SudaJM_2026.md",
+            "page": 85,
+            "score": 5.71,
+            "matched": [
+              "izotermikus",
+              "atmoszféra",
+              "magasság"
+            ],
+            "title": "GYAKORLÓ PÉLDATÁR (I. RÉSZ) MEGOLDÁSSAL",
+            "images": 0
+          },
+          {
+            "file": "03_Gyakorlat/Feladatgyujtemenyek/Aramlastan-I-feladatgyujtemenyM_SudaJM_2026.md",
+            "page": 102,
+            "score": 5.61,
+            "matched": [
+              "légköri nyomás",
+              "atmoszféra",
+              "magasság"
+            ],
+            "title": "GYAKORLÓ PÉLDATÁR (I. RÉSZ) MEGOLDÁSSAL",
+            "images": 0
+          },
+          {
+            "file": "03_Gyakorlat/Feladatgyujtemenyek/Aramlastan-I-feladatgyujtemenyM_SudaJM_2026.md",
+            "page": 99,
+            "score": 5.5,
+            "matched": [
+              "atmoszféra",
+              "magasság"
+            ],
+            "title": "GYAKORLÓ PÉLDATÁR (I. RÉSZ) MEGOLDÁSSAL",
+            "images": 5
+          },
+          {
+            "file": "03_Gyakorlat/Feladatgyujtemenyek/Aramlastan-I-feladatgyujtemenyM_SudaJM_2026.md",
+            "page": 87,
+            "score": 5.4,
+            "matched": [
+              "atmoszféra",
+              "magasság"
+            ],
+            "title": "GYAKORLÓ PÉLDATÁR (I. RÉSZ) MEGOLDÁSSAL",
+            "images": 6
+          },
+          {
+            "file": "03_Gyakorlat/Feladatgyujtemenyek/Aramlastan-I-feladatgyujtemenyM_SudaJM_2026.md",
+            "page": 100,
+            "score": 5.33,
+            "matched": [
+              "atmoszféra",
+              "magasság"
+            ],
+            "title": "GYAKORLÓ PÉLDATÁR (I. RÉSZ) MEGOLDÁSSAL",
+            "images": 7
+          },
+          {
+            "file": "03_Gyakorlat/Feladatgyujtemenyek/Aramlastan-I-feladatgyujtemenyM_SudaJM_2026.md",
+            "page": 86,
+            "score": 5.22,
+            "matched": [
+              "atmoszféra",
+              "magasság"
+            ],
+            "title": "GYAKORLÓ PÉLDATÁR (I. RÉSZ) MEGOLDÁSSAL",
+            "images": 8
+          },
+          {
+            "file": "03_Gyakorlat/Feladatgyujtemenyek/Aramlastan-I-feladatgyujtemenyM_SudaJM_2026.md",
+            "page": 17,
+            "score": 4.48,
+            "matched": [
+              "atmoszféra",
+              "magasság"
+            ],
+            "title": "GYAKORLÓ PÉLDATÁR (I. RÉSZ) MEGOLDÁSSAL",
+            "images": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": 7,
+      "title": "Bernoulli-egyenlet (stacioner és instacioner)",
+      "requires_derivation": true,
+      "prompt": "Az Euler-egyenletből kiindulva vezesse le a Bernoulli-egyenlet általános alakját! Fizikai alapelv és érvényességi feltételek ismertetése. Elemezze az egyes tagok jelentését, és mutassa meg elhagyásuk, átalakításuk feltételeit és egyszerűsített alakjait! Stacioner és instacioner áramlásokra felírt alak értelmezése.",
+      "keywords": [
+        "bernoulli",
+        "stacioner",
+        "instacioner",
+        "torlónyomás",
+        "statikus nyomás",
+        "dinamikus nyomás",
+        "pitot",
+        "prandtl",
+        "venturi",
+        "torricelli",
+        "energiamegmaradás",
+        "össznyomás"
+      ],
+      "exam_doc_hits": 27,
+      "fakzh_doc_hits": 25,
+      "total_doc_hits": 52,
+      "sources": {
+        "lectures": [
+          {
+            "file": "02_Elmelet/Eloadasok/BMEGEATARAM (S2026E051) eloadas.md",
+            "page": 10,
+            "score": 10.16,
+            "matched": [
+              "bernoulli",
+              "statikus nyomás",
+              "dinamikus nyomás",
+              "össznyomás"
+            ],
+            "title": "Dr. Suda Jenő Miklós",
+            "images": 1
+          },
+          {
+            "file": "02_Elmelet/Eloadasok/BMEGEATARAM (S2026E052) eloadas.md",
+            "page": 1,
+            "score": 8.1,
+            "matched": [
+              "bernoulli",
+              "statikus nyomás",
+              "dinamikus nyomás",
+              "prandtl",
+              "össznyomás"
+            ],
+            "title": "Dr. Suda Jenő Miklós",
+            "images": 1
+          },
+          {
+            "file": "02_Elmelet/Eloadasok/BMEGEATARAM (S2026E052) eloadas.md",
+            "page": 63,
+            "score": 7.0,
+            "matched": [
+              "bernoulli",
+              "statikus nyomás",
+              "dinamikus nyomás",
+              "prandtl",
+              "össznyomás"
+            ],
+            "title": "Dr. Suda Jenő Miklós",
+            "images": 1
+          },
+          {
+            "file": "02_Elmelet/Eloadasok/BMEGEATARAM (S2026E000) eloadas.md",
+            "page": 4,
+            "score": 6.77,
+            "matched": [
+              "bernoulli",
+              "pitot",
+              "prandtl",
+              "venturi"
+            ],
+            "title": "AZ ÁRAMLÁSTAN ALAPJAI",
+            "images": 3
+          },
+          {
+            "file": "02_Elmelet/Eloadasok/BMEGEATARAM (S2026E000) eloadas.md",
+            "page": 5,
+            "score": 6.77,
+            "matched": [
+              "bernoulli",
+              "pitot",
+              "prandtl",
+              "venturi"
+            ],
+            "title": "AZ ÁRAMLÁSTAN ALAPJAI",
+            "images": 9
+          },
+          {
+            "file": "02_Elmelet/Eloadasok/BMEGEATARAM (S2026E051) eloadas.md",
+            "page": 1,
+            "score": 6.69,
+            "matched": [
+              "bernoulli",
+              "statikus nyomás",
+              "dinamikus nyomás",
+              "össznyomás"
+            ],
+            "title": "Dr. Suda Jenő Miklós",
+            "images": 1
+          },
+          {
+            "file": "02_Elmelet/Eloadasok/BMEGEATARAM (S2026E052) eloadas.md",
+            "page": 2,
+            "score": 6.0,
+            "matched": [
+              "bernoulli",
+              "statikus nyomás",
+              "dinamikus nyomás",
+              "össznyomás"
+            ],
+            "title": "Dr. Suda Jenő Miklós",
+            "images": 5
+          },
+          {
+            "file": "02_Elmelet/Eloadasok/BMEGEATARAM (S2026E040) eloadas.md",
+            "page": 7,
+            "score": 5.81,
+            "matched": [
+              "stacioner",
+              "instacioner"
+            ],
+            "title": "Dr. Suda Jenő Miklós",
+            "images": 2
+          },
+          {
+            "file": "02_Elmelet/Eloadasok/BMEGEATARAM (S2026E052) eloadas.md",
+            "page": 14,
+            "score": 5.0,
+            "matched": [
+              "pitot",
+              "prandtl"
+            ],
+            "title": "Pitot-cső ( Pitot-probe)",
+            "images": 3
+          },
+          {
+            "file": "02_Elmelet/Eloadasok/BMEGEATARAM (S2026E060) eloadas.md",
+            "page": 61,
+            "score": 4.69,
+            "matched": [
+              "bernoulli",
+              "stacioner",
+              "instacioner",
+              "venturi"
+            ],
+            "title": "Összefoglalás",
+            "images": 1
+          }
+        ],
+        "notes": [
+          {
+            "file": "02_Elmelet/Jegyzet_es_segedanyag/LajosT-Az-aramlastan-alapjai-hasznalata2015_2026.md",
+            "page": 3,
+            "score": 8.08,
+            "matched": [
+              "bernoulli",
+              "statikus nyomás",
+              "dinamikus nyomás",
+              "össznyomás"
+            ],
+            "title": "2.1.2. pont",
+            "images": 0
+          },
+          {
+            "file": "02_Elmelet/Jegyzet_es_segedanyag/LajosT-Az-aramlastan-alapjai-hasznalata2015_2026.md",
+            "page": 4,
+            "score": 2.69,
+            "matched": [
+              "venturi",
+              "össznyomás"
+            ],
+            "title": "Feladatok",
+            "images": 0
+          },
+          {
+            "file": "02_Elmelet/Jegyzet_es_segedanyag/LajosT-Az-aramlastan-alapjai-hasznalata2015_2026.md",
+            "page": 5,
+            "score": 2.0,
+            "matched": [
+              "dinamikus nyomás"
+            ],
+            "title": "5. Fejezet",
+            "images": 0
+          }
+        ],
+        "practice_sheets": [
+          {
+            "file": "03_Gyakorlat/Gyakorlati_peldak/ARAMLASTAN_05gyak_2026o_peldak.md",
+            "page": 1,
+            "score": 16.67,
+            "matched": [
+              "bernoulli",
+              "stacioner",
+              "instacioner",
+              "statikus nyomás",
+              "dinamikus nyomás",
+              "össznyomás"
+            ],
+            "title": "5.GYAKORLAT (5. oktatási hét) ÁRAMLÁSTAN BSc",
+            "images": 5
+          },
+          {
+            "file": "03_Gyakorlat/Gyakorlati_peldak/ARAMLASTAN_05gyak_2026o_peldak.md",
+            "page": 6,
+            "score": 13.86,
+            "matched": [
+              "bernoulli",
+              "stacioner",
+              "statikus nyomás",
+              "dinamikus nyomás"
+            ],
+            "title": "PÉLDA (Bernoulli-egyenlet alkalmazása stacioner áramlásra)",
+            "images": 5
+          },
+          {
+            "file": "03_Gyakorlat/Gyakorlati_peldak/ARAMLASTAN_05gyak_2026o_peldak.md",
+            "page": 5,
+            "score": 13.05,
+            "matched": [
+              "bernoulli",
+              "stacioner",
+              "statikus nyomás",
+              "dinamikus nyomás"
+            ],
+            "title": "PÉLDA (Bernoulli-egyenlet alkalmazása stacioner áramlásra)",
+            "images": 6
+          },
+          {
+            "file": "03_Gyakorlat/Gyakorlati_peldak/ARAMLASTAN_05gyak_2026o_peldak.md",
+            "page": 4,
+            "score": 9.69,
+            "matched": [
+              "bernoulli",
+              "stacioner",
+              "statikus nyomás",
+              "dinamikus nyomás"
+            ],
+            "title": "PÉLDA (Bernoulli-egyenlet, ideális közeg stacioner áramlása)",
+            "images": 2
+          },
+          {
+            "file": "03_Gyakorlat/Gyakorlati_peldak/ARAMLASTAN_05gyak_2026o_peldak.md",
+            "page": 3,
+            "score": 9.56,
+            "matched": [
+              "bernoulli",
+              "stacioner",
+              "statikus nyomás",
+              "venturi"
+            ],
+            "title": "PÉLDA (Bernoulli-egyenlet, folytonosság tétele, ideális közeg",
+            "images": 10
+          },
+          {
+            "file": "03_Gyakorlat/Gyakorlati_peldak/ARAMLASTAN_07gyak_2026o_peldak.md",
+            "page": 4,
+            "score": 8.39,
+            "matched": [
+              "statikus nyomás",
+              "dinamikus nyomás",
+              "pitot",
+              "prandtl",
+              "venturi"
+            ],
+            "title": "PÉLDA (áramlástani mérések: mennyiség (térfogatáram) mérése)",
+            "images": 0
+          }
+        ],
+        "exercise_books": [
+          {
+            "file": "03_Gyakorlat/Feladatgyujtemenyek/Aramlastan-II-feladatgyujtemenyM_SudaJM_2026.md",
+            "page": 3,
+            "score": 13.09,
+            "matched": [
+              "bernoulli",
+              "stacioner",
+              "instacioner",
+              "statikus nyomás",
+              "pitot",
+              "prandtl",
+              "össznyomás"
+            ],
+            "title": "GYAKORLÓ PÉLDATÁR (II. RÉSZ) MEGOLDÁSSAL",
+            "images": 0
+          },
+          {
+            "file": "03_Gyakorlat/Feladatgyujtemenyek/Aramlastan-I-feladatgyujtemenyM_SudaJM_2026.md",
+            "page": 12,
+            "score": 10.69,
+            "matched": [
+              "stacioner",
+              "instacioner",
+              "statikus nyomás",
+              "pitot",
+              "prandtl",
+              "össznyomás"
+            ],
+            "title": "GYAKORLÓ PÉLDATÁR (I. RÉSZ) MEGOLDÁSSAL",
+            "images": 0
+          },
+          {
+            "file": "03_Gyakorlat/Feladatgyujtemenyek/Aramlastan-II-feladatgyujtemenyM_SudaJM_2026.md",
+            "page": 28,
+            "score": 9.28,
+            "matched": [
+              "bernoulli",
+              "stacioner",
+              "statikus nyomás",
+              "venturi"
+            ],
+            "title": "GYAKORLÓ PÉLDATÁR (II. RÉSZ) MEGOLDÁSSAL",
+            "images": 20
+          },
+          {
+            "file": "03_Gyakorlat/Feladatgyujtemenyek/Aramlastan-II-feladatgyujtemenyM_SudaJM_2026.md",
+            "page": 29,
+            "score": 9.28,
+            "matched": [
+              "bernoulli",
+              "stacioner",
+              "statikus nyomás",
+              "venturi"
+            ],
+            "title": "GYAKORLÓ PÉLDATÁR (II. RÉSZ) MEGOLDÁSSAL",
+            "images": 17
+          },
+          {
+            "file": "03_Gyakorlat/Feladatgyujtemenyek/Aramlastan-II-feladatgyujtemenyM_SudaJM_2026.md",
+            "page": 16,
+            "score": 8.47,
+            "matched": [
+              "bernoulli",
+              "stacioner",
+              "statikus nyomás",
+              "venturi"
+            ],
+            "title": "GYAKORLÓ PÉLDATÁR (II. RÉSZ) MEGOLDÁSSAL",
+            "images": 11
+          },
+          {
+            "file": "03_Gyakorlat/Feladatgyujtemenyek/Aramlastan-II-feladatgyujtemenyM_SudaJM_2026.md",
+            "page": 12,
+            "score": 8.39,
+            "matched": [
+              "bernoulli",
+              "stacioner",
+              "statikus nyomás",
+              "dinamikus nyomás",
+              "össznyomás"
+            ],
+            "title": "GYAKORLÓ PÉLDATÁR (II. RÉSZ) MEGOLDÁSSAL",
+            "images": 7
+          },
+          {
+            "file": "03_Gyakorlat/Feladatgyujtemenyek/Aramlastan-II-feladatgyujtemenyM_SudaJM_2026.md",
+            "page": 17,
+            "score": 8.1,
+            "matched": [
+              "stacioner",
+              "statikus nyomás",
+              "dinamikus nyomás",
+              "prandtl",
+              "össznyomás"
+            ],
+            "title": "GYAKORLÓ PÉLDATÁR (II. RÉSZ) MEGOLDÁSSAL",
+            "images": 0
+          },
+          {
+            "file": "03_Gyakorlat/Feladatgyujtemenyek/Aramlastan-II-feladatgyujtemenyM_SudaJM_2026.md",
+            "page": 34,
+            "score": 7.94,
+            "matched": [
+              "bernoulli",
+              "stacioner",
+              "instacioner"
+            ],
+            "title": "GYAKORLÓ PÉLDATÁR (II. RÉSZ) MEGOLDÁSSAL",
+            "images": 15
+          }
+        ]
+      }
+    },
+    {
+      "id": 8,
+      "title": "Örvénytételek (Thomson/Kelvin, Helmholtz I. és II.)",
+      "requires_derivation": false,
+      "prompt": "Írja fel és ismertesse az örvénytételek (Thomson (Lord Kelvin) tétel, Helmholtz I. és Helmholtz II. tételek) fizikai jelentését és adja meg milyen feltételek esetén érvényesek! Magyarázatát illusztrálja vázlatrajzzal!",
+      "keywords": [
+        "örvény",
+        "örvénytétel",
+        "thomson",
+        "kelvin",
+        "helmholtz",
+        "cirkuláció",
+        "örvénycső",
+        "örvényvonal",
+        "örvényszál",
+        "örvényerősség",
+        "potenciálos"
+      ],
+      "exam_doc_hits": 0,
+      "fakzh_doc_hits": 8,
+      "total_doc_hits": 8,
+      "sources": {
+        "lectures": [
+          {
+            "file": "02_Elmelet/Eloadasok/BMEGEATARAM (S2026E070) eloadas.md",
+            "page": 29,
+            "score": 11.79,
+            "matched": [
+              "örvény",
+              "örvénytétel",
+              "thomson",
+              "helmholtz",
+              "cirkuláció",
+              "örvénycső",
+              "örvényvonal"
+            ],
+            "title": "5. Örvénytételek (összefoglalás)",
+            "images": 1
+          },
+          {
+            "file": "02_Elmelet/Eloadasok/BMEGEATARAM (S2026E070) eloadas.md",
+            "page": 8,
+            "score": 6.48,
+            "matched": [
+              "örvény",
+              "örvénytétel",
+              "thomson",
+              "helmholtz"
+            ],
+            "title": "Dr. Suda Jenő Miklós",
+            "images": 1
+          },
+          {
+            "file": "02_Elmelet/Eloadasok/BMEGEATARAM (S2026E070) eloadas.md",
+            "page": 2,
+            "score": 5.64,
+            "matched": [
+              "örvény",
+              "örvénytétel",
+              "örvénycső"
+            ],
+            "title": "Dr. Suda Jenő Miklós",
+            "images": 8
+          },
+          {
+            "file": "02_Elmelet/Eloadasok/BMEGEATARAM (S2026E070) eloadas.md",
+            "page": 28,
+            "score": 5.48,
+            "matched": [
+              "örvény",
+              "örvénytétel",
+              "örvénycső"
+            ],
+            "title": "Dr. Suda Jenő Miklós",
+            "images": 7
+          },
+          {
+            "file": "02_Elmelet/Eloadasok/BMEGEATARAM (S2026E070) eloadas.md",
+            "page": 35,
+            "score": 4.79,
+            "matched": [
+              "örvény",
+              "örvénytétel",
+              "örvénycső"
+            ],
+            "title": "Dr. Suda Jenő Miklós",
+            "images": 3
+          },
+          {
+            "file": "02_Elmelet/Eloadasok/BMEGEATARAM (S2026E070) eloadas.md",
+            "page": 41,
+            "score": 4.1,
+            "matched": [
+              "örvény",
+              "örvénytétel",
+              "örvénycső"
+            ],
+            "title": "Dr. Suda Jenő Miklós",
+            "images": 2
+          },
+          {
+            "file": "02_Elmelet/Eloadasok/BMEGEATARAM (S2026E070) eloadas.md",
+            "page": 1,
+            "score": 4.0,
+            "matched": [
+              "örvény",
+              "örvénytétel",
+              "thomson",
+              "helmholtz"
+            ],
+            "title": "Dr. Suda Jenő Miklós",
+            "images": 5
+          },
+          {
+            "file": "02_Elmelet/Eloadasok/BMEGEATARAM (S2026E070) eloadas.md",
+            "page": 10,
+            "score": 4.0,
+            "matched": [
+              "örvény",
+              "örvénytétel",
+              "thomson",
+              "helmholtz"
+            ],
+            "title": "Dr. Suda Jenő Miklós",
+            "images": 5
+          },
+          {
+            "file": "02_Elmelet/Eloadasok/BMEGEATARAM (S2026E070) eloadas.md",
+            "page": 20,
+            "score": 4.0,
+            "matched": [
+              "örvény",
+              "örvénytétel",
+              "thomson",
+              "helmholtz"
+            ],
+            "title": "Dr. Suda Jenő Miklós",
+            "images": 5
+          },
+          {
+            "file": "02_Elmelet/Eloadasok/BMEGEATARAM (S2026E070) eloadas.md",
+            "page": 30,
+            "score": 3.69,
+            "matched": [
+              "örvény",
+              "örvénytétel",
+              "örvénycső"
+            ],
+            "title": "Dr. Suda Jenő Miklós",
+            "images": 3
+          }
+        ],
+        "notes": [
+          {
+            "file": "02_Elmelet/Jegyzet_es_segedanyag/LajosT-Az-aramlastan-alapjai-hasznalata2015_2026.md",
+            "page": 5,
+            "score": 6.89,
+            "matched": [
+              "örvény",
+              "örvénytétel",
+              "thomson",
+              "helmholtz"
+            ],
+            "title": "5. Fejezet",
+            "images": 0
+          },
+          {
+            "file": "02_Elmelet/Jegyzet_es_segedanyag/LajosT-Az-aramlastan-alapjai-hasznalata2015_2026.md",
+            "page": 3,
+            "score": 3.79,
+            "matched": [
+              "örvény",
+              "potenciálos"
+            ],
+            "title": "2.1.2. pont",
+            "images": 0
+          }
+        ],
+        "practice_sheets": [
+          {
+            "file": "03_Gyakorlat/Gyakorlati_peldak/ARAMLASTAN_02gyak_2026o_peldak.md",
+            "page": 6,
+            "score": 2.39,
+            "matched": [
+              "örvény"
+            ],
+            "title": "PÉLDA (Newton-féle viszkozitási törvény)",
+            "images": 13
+          },
+          {
+            "file": "03_Gyakorlat/Gyakorlati_peldak/ARAMLASTAN_04gyak_2026o_peldak.md",
+            "page": 11,
+            "score": 2.1,
+            "matched": [
+              "örvény"
+            ],
+            "title": "PÉLDA (hidrosztatika: csak forgó erőtér, izoterm de lev≠áll.)",
+            "images": 7
+          }
+        ],
+        "exercise_books": [
+          {
+            "file": "03_Gyakorlat/Feladatgyujtemenyek/Aramlastan-II-feladatgyujtemenyM_SudaJM_2026.md",
+            "page": 3,
+            "score": 2.1,
+            "matched": [
+              "potenciálos"
+            ],
+            "title": "GYAKORLÓ PÉLDATÁR (II. RÉSZ) MEGOLDÁSSAL",
+            "images": 0
+          },
+          {
+            "file": "03_Gyakorlat/Feladatgyujtemenyek/Aramlastan-II-feladatgyujtemenyM_SudaJM_2026.md",
+            "page": 2,
+            "score": 2.0,
+            "matched": [
+              "örvény",
+              "örvénytétel"
+            ],
+            "title": "GYAKORLÓ PÉLDATÁR (II. RÉSZ) MEGOLDÁSSAL",
+            "images": 0
+          },
+          {
+            "file": "03_Gyakorlat/Feladatgyujtemenyek/Aramlastan-II-feladatgyujtemenyM_SudaJM_2026.md",
+            "page": 54,
+            "score": 2.0,
+            "matched": [
+              "örvény",
+              "örvénytétel"
+            ],
+            "title": "GYAKORLÓ PÉLDATÁR (II. RÉSZ) MEGOLDÁSSAL",
+            "images": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": 9,
+      "title": "Impulzustétel általános integrál alakja",
+      "requires_derivation": false,
+      "prompt": "Írja fel és értelmezze az impulzustétel általános integrál alakját! Fizikai alapelv és érvényességi feltételek ismertetése. Magyarázza az egyenlet tagjainak jelentését, illetve elhagyásuk, átalakításuk feltételeit! Ismertesse az impulzustétel alkalmazását abban az esetben, ha szilárd test van az ellenőrző felületen belül!",
+      "keywords": [
+        "impulzustétel",
+        "impulzus",
+        "lendület",
+        "ellenőrző felület",
+        "ellenőrző térfogat",
+        "támasztóerő",
+        "reakcióerő",
+        "vízsugár",
+        "lapát",
+        "könyök",
+        "szilárd test"
+      ],
+      "exam_doc_hits": 31,
+      "fakzh_doc_hits": 14,
+      "total_doc_hits": 45,
+      "sources": {
+        "lectures": [
+          {
+            "file": "02_Elmelet/Eloadasok/BMEGEATARAM (S2026E080) eloadas.md",
+            "page": 37,
+            "score": 5.39,
+            "matched": [
+              "impulzustétel",
+              "impulzus",
+              "ellenőrző felület"
+            ],
+            "title": "Dr. Suda Jenő Miklós",
+            "images": 7
+          },
+          {
+            "file": "02_Elmelet/Eloadasok/BMEGEATARAM (S2026E080) eloadas.md",
+            "page": 17,
+            "score": 4.0,
+            "matched": [
+              "ellenőrző felület",
+              "vízsugár",
+              "lapát"
+            ],
+            "title": "Dr. Suda Jenő Miklós",
+            "images": 2
+          },
+          {
+            "file": "02_Elmelet/Eloadasok/BMEGEATARAM (S2026E080) eloadas.md",
+            "page": 1,
+            "score": 3.79,
+            "matched": [
+              "impulzustétel",
+              "impulzus"
+            ],
+            "title": "Dr. Suda Jenő Miklós",
+            "images": 1
+          },
+          {
+            "file": "02_Elmelet/Eloadasok/BMEGEATARAM (S2026E080) eloadas.md",
+            "page": 44,
+            "score": 3.79,
+            "matched": [
+              "impulzustétel",
+              "impulzus"
+            ],
+            "title": "Dr. Suda Jenő Miklós",
+            "images": 1
+          },
+          {
+            "file": "02_Elmelet/Eloadasok/BMEGEATARAM (S2026E080) eloadas.md",
+            "page": 35,
+            "score": 3.39,
+            "matched": [
+              "impulzustétel",
+              "impulzus"
+            ],
+            "title": "Dr. Suda Jenő Miklós",
+            "images": 3
+          },
+          {
+            "file": "02_Elmelet/Eloadasok/BMEGEATARAM (S2026E080) eloadas.md",
+            "page": 23,
+            "score": 3.0,
+            "matched": [
+              "impulzustétel",
+              "impulzus",
+              "könyök"
+            ],
+            "title": "Dr. Suda Jenő Miklós",
+            "images": 8
+          },
+          {
+            "file": "02_Elmelet/Eloadasok/BMEGEATARAM (S2026E060) eloadas.md",
+            "page": 58,
+            "score": 2.61,
+            "matched": [
+              "lapát"
+            ],
+            "title": "ELŐTERELŐ LAPÁTSOR",
+            "images": 4
+          },
+          {
+            "file": "02_Elmelet/Eloadasok/BMEGEATARAM (S2026E060) eloadas.md",
+            "page": 54,
+            "score": 2.39,
+            "matched": [
+              "lapát"
+            ],
+            "title": "4.5.3 RADIÁLIS VENTILÁTOR, EULER-TURBINAEGYENLET",
+            "images": 6
+          },
+          {
+            "file": "02_Elmelet/Eloadasok/BMEGEATARAM (S2026E060) eloadas.md",
+            "page": 59,
+            "score": 2.39,
+            "matched": [
+              "lapát"
+            ],
+            "title": "UTÓTERELŐ                    ELŐTERELŐ és UTÓTERELŐ",
+            "images": 5
+          },
+          {
+            "file": "02_Elmelet/Eloadasok/BMEGEATARAM (S2026E010) eloadas.md",
+            "page": 60,
+            "score": 2.0,
+            "matched": [
+              "impulzustétel",
+              "impulzus"
+            ],
+            "title": "Lajos Tamás:",
+            "images": 3
+          }
+        ],
+        "notes": [
+          {
+            "file": "02_Elmelet/Jegyzet_es_segedanyag/LajosT-Az-aramlastan-alapjai-hasznalata2015_2026.md",
+            "page": 6,
+            "score": 9.18,
+            "matched": [
+              "impulzustétel",
+              "impulzus",
+              "ellenőrző felület",
+              "szilárd test"
+            ],
+            "title": "6.4.2. pont",
+            "images": 0
+          },
+          {
+            "file": "02_Elmelet/Jegyzet_es_segedanyag/LajosT-Az-aramlastan-alapjai-hasznalata2015_2026.md",
+            "page": 2,
+            "score": 2.0,
+            "matched": [
+              "szilárd test"
+            ],
+            "title": "Lajos Tamás: Az áramlástan alapjai (2015) tankönyv használata",
+            "images": 0
+          }
+        ],
+        "practice_sheets": [
+          {
+            "file": "03_Gyakorlat/Gyakorlati_peldak/ARAMLASTAN_09-10gyak_2026o_peldak.md",
+            "page": 1,
+            "score": 11.42,
+            "matched": [
+              "impulzustétel",
+              "impulzus",
+              "ellenőrző felület",
+              "szilárd test"
+            ],
+            "title": "9.+10. GYAKORLAT (9.+10. hét) ÁRAMLÁSTAN BSc",
+            "images": 9
+          },
+          {
+            "file": "03_Gyakorlat/Gyakorlati_peldak/ARAMLASTAN_09-10gyak_2026o_peldak.md",
+            "page": 6,
+            "score": 10.7,
+            "matched": [
+              "impulzustétel",
+              "impulzus",
+              "ellenőrző felület",
+              "vízsugár"
+            ],
+            "title": "PÉLDA (impulzustétel)",
+            "images": 11
+          },
+          {
+            "file": "03_Gyakorlat/Gyakorlati_peldak/ARAMLASTAN_09-10gyak_2026o_peldak.md",
+            "page": 3,
+            "score": 10.28,
+            "matched": [
+              "impulzustétel",
+              "impulzus",
+              "ellenőrző felület",
+              "vízsugár",
+              "lapát"
+            ],
+            "title": "PÉLDA (impulzustétel)",
+            "images": 11
+          },
+          {
+            "file": "03_Gyakorlat/Gyakorlati_peldak/ARAMLASTAN_09-10gyak_2026o_peldak.md",
+            "page": 9,
+            "score": 10.09,
+            "matched": [
+              "impulzustétel",
+              "impulzus",
+              "ellenőrző felület",
+              "könyök"
+            ],
+            "title": "PÉLDA (impulzustétel, további gyakorlásként)",
+            "images": 13
+          },
+          {
+            "file": "03_Gyakorlat/Gyakorlati_peldak/ARAMLASTAN_09-10gyak_2026o_peldak.md",
+            "page": 2,
+            "score": 9.99,
+            "matched": [
+              "impulzustétel",
+              "impulzus",
+              "ellenőrző felület",
+              "vízsugár",
+              "lapát"
+            ],
+            "title": "PÉLDA (impulzustétel)",
+            "images": 19
+          },
+          {
+            "file": "03_Gyakorlat/Gyakorlati_peldak/ARAMLASTAN_09-10gyak_2026o_peldak.md",
+            "page": 4,
+            "score": 9.97,
+            "matched": [
+              "impulzustétel",
+              "impulzus",
+              "ellenőrző felület",
+              "vízsugár"
+            ],
+            "title": "PÉLDA (impulzustétel)",
+            "images": 18
+          }
+        ],
+        "exercise_books": [
+          {
+            "file": "03_Gyakorlat/Feladatgyujtemenyek/Aramlastan-II-feladatgyujtemenyM_SudaJM_2026.md",
+            "page": 74,
+            "score": 10.97,
+            "matched": [
+              "impulzustétel",
+              "impulzus",
+              "ellenőrző felület",
+              "szilárd test"
+            ],
+            "title": "GYAKORLÓ PÉLDATÁR (II. RÉSZ) MEGOLDÁSSAL",
+            "images": 5
+          },
+          {
+            "file": "03_Gyakorlat/Feladatgyujtemenyek/Aramlastan-II-feladatgyujtemenyM_SudaJM_2026.md",
+            "page": 59,
+            "score": 9.85,
+            "matched": [
+              "impulzustétel",
+              "impulzus",
+              "ellenőrző felület",
+              "vízsugár"
+            ],
+            "title": "GYAKORLÓ PÉLDATÁR (II. RÉSZ) MEGOLDÁSSAL",
+            "images": 11
+          },
+          {
+            "file": "03_Gyakorlat/Feladatgyujtemenyek/Aramlastan-II-feladatgyujtemenyM_SudaJM_2026.md",
+            "page": 56,
+            "score": 9.28,
+            "matched": [
+              "impulzustétel",
+              "impulzus",
+              "ellenőrző felület",
+              "vízsugár"
+            ],
+            "title": "GYAKORLÓ PÉLDATÁR (II. RÉSZ) MEGOLDÁSSAL",
+            "images": 6
+          },
+          {
+            "file": "03_Gyakorlat/Feladatgyujtemenyek/Aramlastan-II-feladatgyujtemenyM_SudaJM_2026.md",
+            "page": 55,
+            "score": 9.26,
+            "matched": [
+              "impulzustétel",
+              "impulzus",
+              "ellenőrző felület"
+            ],
+            "title": "GYAKORLÓ PÉLDATÁR (II. RÉSZ) MEGOLDÁSSAL",
+            "images": 0
+          },
+          {
+            "file": "03_Gyakorlat/Feladatgyujtemenyek/Aramlastan-II-feladatgyujtemenyM_SudaJM_2026.md",
+            "page": 7,
+            "score": 8.77,
+            "matched": [
+              "impulzustétel",
+              "impulzus",
+              "ellenőrző felület",
+              "szilárd test"
+            ],
+            "title": "GYAKORLÓ PÉLDATÁR (II. RÉSZ) MEGOLDÁSSAL",
+            "images": 0
+          },
+          {
+            "file": "03_Gyakorlat/Feladatgyujtemenyek/Aramlastan-II-feladatgyujtemenyM_SudaJM_2026.md",
+            "page": 8,
+            "score": 8.77,
+            "matched": [
+              "impulzustétel",
+              "impulzus",
+              "ellenőrző felület",
+              "szilárd test"
+            ],
+            "title": "GYAKORLÓ PÉLDATÁR (II. RÉSZ) MEGOLDÁSSAL",
+            "images": 0
+          },
+          {
+            "file": "03_Gyakorlat/Feladatgyujtemenyek/Aramlastan-II-feladatgyujtemenyM_SudaJM_2026.md",
+            "page": 60,
+            "score": 7.48,
+            "matched": [
+              "impulzustétel",
+              "impulzus",
+              "ellenőrző felület",
+              "könyök"
+            ],
+            "title": "GYAKORLÓ PÉLDATÁR (II. RÉSZ) MEGOLDÁSSAL",
+            "images": 3
+          },
+          {
+            "file": "03_Gyakorlat/Feladatgyujtemenyek/Aramlastan-II-feladatgyujtemenyM_SudaJM_2026.md",
+            "page": 61,
+            "score": 7.48,
+            "matched": [
+              "impulzustétel",
+              "impulzus",
+              "ellenőrző felület",
+              "könyök"
+            ],
+            "title": "GYAKORLÓ PÉLDATÁR (II. RÉSZ) MEGOLDÁSSAL",
+            "images": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": 10,
+      "title": "Légcsavar sugárelmélete és szélturbina (Betz)",
+      "requires_derivation": true,
+      "prompt": "Légcsavar sugárelmélete: vezesse le impulzustétel segítségével a légcsavaron átáramló közeg átlagos átáramlási sebességére vonatkozó összefüggést! Ismertesse a légcsavar tolóerejének és a szélturbina elméleti maximális teljesítményének számítását!",
+      "keywords": [
+        "légcsavar",
+        "sugárelmélet",
+        "tolóerő",
+        "szélturbina",
+        "betz",
+        "propeller",
+        "rotor",
+        "aktuátor"
+      ],
+      "exam_doc_hits": 1,
+      "fakzh_doc_hits": 5,
+      "total_doc_hits": 6,
+      "sources": {
+        "lectures": [
+          {
+            "file": "02_Elmelet/Eloadasok/BMEGEATARAM (S2026E080) eloadas.md",
+            "page": 32,
+            "score": 2.69,
+            "matched": [
+              "szélturbina",
+              "betz"
+            ],
+            "title": "Dr. Suda Jenő Miklós",
+            "images": 2
+          },
+          {
+            "file": "02_Elmelet/Eloadasok/BMEGEATARAM (S2026E080) eloadas.md",
+            "page": 33,
+            "score": 2.69,
+            "matched": [
+              "szélturbina",
+              "betz"
+            ],
+            "title": "Idézet: \"Vegyek-e egy mini szélturbinát?\"",
+            "images": 5
+          },
+          {
+            "file": "02_Elmelet/Eloadasok/BMEGEATARAM (S2026E080) eloadas.md",
+            "page": 26,
+            "score": 2.0,
+            "matched": [
+              "légcsavar",
+              "sugárelmélet"
+            ],
+            "title": "Dr. Suda Jenő Miklós",
+            "images": 4
+          }
+        ],
+        "notes": [
+          {
+            "file": "02_Elmelet/Jegyzet_es_segedanyag/LajosT-Az-aramlastan-alapjai-hasznalata2015_2026.md",
+            "page": 6,
+            "score": 2.69,
+            "matched": [
+              "légcsavar",
+              "sugárelmélet"
+            ],
+            "title": "6.4.2. pont",
+            "images": 0
+          }
+        ],
+        "practice_sheets": [
+          {
+            "file": "03_Gyakorlat/Gyakorlati_peldak/ARAMLASTAN_09-10gyak_2026o_peldak.md",
+            "page": 1,
+            "score": 3.69,
+            "matched": [
+              "légcsavar",
+              "sugárelmélet",
+              "szélturbina"
+            ],
+            "title": "9.+10. GYAKORLAT (9.+10. hét) ÁRAMLÁSTAN BSc",
+            "images": 9
+          },
+          {
+            "file": "03_Gyakorlat/Gyakorlati_peldak/ARAMLASTAN_09-10gyak_2026o_peldak.md",
+            "page": 14,
+            "score": 3.2,
+            "matched": [
+              "szélturbina"
+            ],
+            "title": "PÉLDA (impulzustétel",
+            "images": 8
+          }
+        ],
+        "exercise_books": [
+          {
+            "file": "03_Gyakorlat/Feladatgyujtemenyek/Aramlastan-II-feladatgyujtemenyM_SudaJM_2026.md",
+            "page": 109,
+            "score": 2.1,
+            "matched": [
+              "tolóerő"
+            ],
+            "title": "GYAKORLÓ PÉLDATÁR (II. RÉSZ) MEGOLDÁSSAL",
+            "images": 2
+          }
+        ]
+      }
+    },
+    {
+      "id": 11,
+      "title": "Borda-Carnot hirtelen keresztmetszet-növekedés",
+      "requires_derivation": true,
+      "prompt": "Vezesse le a hirtelen keresztmetszet-növekedés (Borda-Carnot idom) nyomásveszteségét impulzustétel segítségével! Ismertesse a levezetés során alkalmazott feltételeket és magyarázza a levezetés lépéseit!",
+      "keywords": [
+        "borda",
+        "carnot",
+        "borda-carnot",
+        "hirtelen keresztmetszet",
+        "keresztmetszet-növekedés",
+        "bővület",
+        "kiszélesedés",
+        "veszteség"
+      ],
+      "exam_doc_hits": 25,
+      "fakzh_doc_hits": 21,
+      "total_doc_hits": 46,
+      "sources": {
+        "lectures": [
+          {
+            "file": "02_Elmelet/Eloadasok/BMEGEATARAM (S2026E130) eloadas.md",
+            "page": 15,
+            "score": 8.48,
+            "matched": [
+              "borda",
+              "carnot",
+              "borda-carnot",
+              "hirtelen keresztmetszet",
+              "veszteség"
+            ],
+            "title": "10. HIDRAULIKA",
+            "images": 2
+          },
+          {
+            "file": "02_Elmelet/Eloadasok/BMEGEATARAM (S2026E130) eloadas.md",
+            "page": 16,
+            "score": 4.64,
+            "matched": [
+              "borda",
+              "veszteség"
+            ],
+            "title": "10. HIDRAULIKA",
+            "images": 2
+          },
+          {
+            "file": "02_Elmelet/Eloadasok/BMEGEATARAM (S2026E080) eloadas.md",
+            "page": 1,
+            "score": 3.69,
+            "matched": [
+              "borda",
+              "carnot",
+              "borda-carnot"
+            ],
+            "title": "Dr. Suda Jenő Miklós",
+            "images": 1
+          },
+          {
+            "file": "02_Elmelet/Eloadasok/BMEGEATARAM (S2026E080) eloadas.md",
+            "page": 44,
+            "score": 3.69,
+            "matched": [
+              "borda",
+              "carnot",
+              "borda-carnot"
+            ],
+            "title": "Dr. Suda Jenő Miklós",
+            "images": 1
+          },
+          {
+            "file": "02_Elmelet/Eloadasok/BMEGEATARAM (S2026E000) eloadas.md",
+            "page": 4,
+            "score": 3.39,
+            "matched": [
+              "borda",
+              "carnot"
+            ],
+            "title": "AZ ÁRAMLÁSTAN ALAPJAI",
+            "images": 3
+          },
+          {
+            "file": "02_Elmelet/Eloadasok/BMEGEATARAM (S2026E000) eloadas.md",
+            "page": 5,
+            "score": 3.39,
+            "matched": [
+              "borda",
+              "carnot"
+            ],
+            "title": "AZ ÁRAMLÁSTAN ALAPJAI",
+            "images": 9
+          },
+          {
+            "file": "02_Elmelet/Eloadasok/BMEGEATARAM (S2026E130) eloadas.md",
+            "page": 12,
+            "score": 3.08,
+            "matched": [
+              "veszteség"
+            ],
+            "title": "10. HIDRAULIKA",
+            "images": 2
+          },
+          {
+            "file": "02_Elmelet/Eloadasok/BMEGEATARAM (S2026E080) eloadas.md",
+            "page": 37,
+            "score": 3.0,
+            "matched": [
+              "borda",
+              "carnot",
+              "borda-carnot"
+            ],
+            "title": "Dr. Suda Jenő Miklós",
+            "images": 7
+          },
+          {
+            "file": "02_Elmelet/Eloadasok/BMEGEATARAM (S2026E130) eloadas.md",
+            "page": 17,
+            "score": 2.95,
+            "matched": [
+              "veszteség"
+            ],
+            "title": "10. HIDRAULIKA",
+            "images": 5
+          },
+          {
+            "file": "02_Elmelet/Eloadasok/BMEGEATARAM (S2026E070) eloadas.md",
+            "page": 38,
+            "score": 2.1,
+            "matched": [
+              "veszteség"
+            ],
+            "title": "Dr. Suda Jenő Miklós",
+            "images": 5
+          }
+        ],
+        "notes": [
+          {
+            "file": "02_Elmelet/Jegyzet_es_segedanyag/LajosT-Az-aramlastan-alapjai-hasznalata2015_2026.md",
+            "page": 8,
+            "score": 6.08,
+            "matched": [
+              "borda",
+              "carnot",
+              "borda-carnot",
+              "veszteség"
+            ],
+            "title": "9. Fejezet",
+            "images": 0
+          },
+          {
+            "file": "02_Elmelet/Jegyzet_es_segedanyag/LajosT-Az-aramlastan-alapjai-hasznalata2015_2026.md",
+            "page": 6,
+            "score": 5.77,
+            "matched": [
+              "borda",
+              "carnot",
+              "borda-carnot"
+            ],
+            "title": "6.4.2. pont",
+            "images": 0
+          },
+          {
+            "file": "02_Elmelet/Jegyzet_es_segedanyag/LajosT-Az-aramlastan-alapjai-hasznalata2015_2026.md",
+            "page": 9,
+            "score": 2.0,
+            "matched": [
+              "hirtelen keresztmetszet"
+            ],
+            "title": "10.3.3.pont",
+            "images": 0
+          }
+        ],
+        "practice_sheets": [
+          {
+            "file": "03_Gyakorlat/Gyakorlati_peldak/ARAMLASTAN_09-10gyak_2026o_peldak.md",
+            "page": 15,
+            "score": 8.3,
+            "matched": [
+              "borda",
+              "carnot",
+              "borda-carnot",
+              "hirtelen keresztmetszet"
+            ],
+            "title": "PÉLDA (Impulzustétel",
+            "images": 0
+          },
+          {
+            "file": "03_Gyakorlat/Gyakorlati_peldak/ARAMLASTAN_12-13gyak_2026o_peldak.md",
+            "page": 4,
+            "score": 7.95,
+            "matched": [
+              "borda",
+              "carnot",
+              "borda-carnot",
+              "hirtelen keresztmetszet",
+              "veszteség"
+            ],
+            "title": "2.PÉLDA (HIDRAULIKA)",
+            "images": 1
+          },
+          {
+            "file": "03_Gyakorlat/Gyakorlati_peldak/ARAMLASTAN_12-13gyak_2026o_peldak.md",
+            "page": 3,
+            "score": 5.95,
+            "matched": [
+              "borda",
+              "carnot",
+              "borda-carnot",
+              "veszteség"
+            ],
+            "title": "1.PÉLDA (HIDRAULIKA)",
+            "images": 7
+          },
+          {
+            "file": "03_Gyakorlat/Gyakorlati_peldak/ARAMLASTAN_12-13gyak_2026o_peldak.md",
+            "page": 1,
+            "score": 5.79,
+            "matched": [
+              "borda",
+              "carnot",
+              "borda-carnot",
+              "veszteség"
+            ],
+            "title": "12.+13. GYAKORLAT (12.+13. oktatási hetek)",
+            "images": 0
+          },
+          {
+            "file": "03_Gyakorlat/Gyakorlati_peldak/ARAMLASTAN_09-10gyak_2026o_peldak.md",
+            "page": 1,
+            "score": 4.69,
+            "matched": [
+              "borda",
+              "carnot",
+              "borda-carnot",
+              "veszteség"
+            ],
+            "title": "9.+10. GYAKORLAT (9.+10. hét) ÁRAMLÁSTAN BSc",
+            "images": 9
+          },
+          {
+            "file": "03_Gyakorlat/Gyakorlati_peldak/ARAMLASTAN_02gyak_2026o_peldak.md",
+            "page": 5,
+            "score": 2.95,
+            "matched": [
+              "veszteség"
+            ],
+            "title": "PÉLDA",
+            "images": 4
+          }
+        ],
+        "exercise_books": [
+          {
+            "file": "03_Gyakorlat/Feladatgyujtemenyek/Aramlastan-II-feladatgyujtemenyM_SudaJM_2026.md",
+            "page": 86,
+            "score": 12.03,
+            "matched": [
+              "borda",
+              "carnot",
+              "borda-carnot",
+              "hirtelen keresztmetszet",
+              "veszteség"
+            ],
+            "title": "GYAKORLÓ PÉLDATÁR (II. RÉSZ) MEGOLDÁSSAL",
+            "images": 0
+          },
+          {
+            "file": "03_Gyakorlat/Feladatgyujtemenyek/Aramlastan-II-feladatgyujtemenyM_SudaJM_2026.md",
+            "page": 74,
+            "score": 11.24,
+            "matched": [
+              "borda",
+              "carnot",
+              "borda-carnot",
+              "hirtelen keresztmetszet",
+              "veszteség"
+            ],
+            "title": "GYAKORLÓ PÉLDATÁR (II. RÉSZ) MEGOLDÁSSAL",
+            "images": 5
+          },
+          {
+            "file": "03_Gyakorlat/Feladatgyujtemenyek/Aramlastan-II-feladatgyujtemenyM_SudaJM_2026.md",
+            "page": 80,
+            "score": 8.2,
+            "matched": [
+              "borda",
+              "carnot",
+              "borda-carnot",
+              "hirtelen keresztmetszet",
+              "veszteség"
+            ],
+            "title": "GYAKORLÓ PÉLDATÁR (II. RÉSZ) MEGOLDÁSSAL",
+            "images": 0
+          },
+          {
+            "file": "03_Gyakorlat/Feladatgyujtemenyek/Aramlastan-II-feladatgyujtemenyM_SudaJM_2026.md",
+            "page": 75,
+            "score": 7.47,
+            "matched": [
+              "borda",
+              "carnot",
+              "borda-carnot",
+              "veszteség"
+            ],
+            "title": "GYAKORLÓ PÉLDATÁR (II. RÉSZ) MEGOLDÁSSAL",
+            "images": 0
+          },
+          {
+            "file": "03_Gyakorlat/Feladatgyujtemenyek/Aramlastan-II-feladatgyujtemenyM_SudaJM_2026.md",
+            "page": 4,
+            "score": 6.0,
+            "matched": [
+              "borda",
+              "carnot",
+              "borda-carnot",
+              "hirtelen keresztmetszet",
+              "veszteség"
+            ],
+            "title": "GYAKORLÓ PÉLDATÁR (II. RÉSZ) MEGOLDÁSSAL",
+            "images": 0
+          },
+          {
+            "file": "03_Gyakorlat/Feladatgyujtemenyek/Aramlastan-II-feladatgyujtemenyM_SudaJM_2026.md",
+            "page": 106,
+            "score": 5.0,
+            "matched": [
+              "borda",
+              "carnot",
+              "hirtelen keresztmetszet",
+              "veszteség"
+            ],
+            "title": "GYAKORLÓ PÉLDATÁR (II. RÉSZ) MEGOLDÁSSAL",
+            "images": 0
+          },
+          {
+            "file": "03_Gyakorlat/Feladatgyujtemenyek/Aramlastan-II-feladatgyujtemenyM_SudaJM_2026.md",
+            "page": 7,
+            "score": 4.69,
+            "matched": [
+              "borda",
+              "carnot",
+              "borda-carnot",
+              "veszteség"
+            ],
+            "title": "GYAKORLÓ PÉLDATÁR (II. RÉSZ) MEGOLDÁSSAL",
+            "images": 0
+          },
+          {
+            "file": "03_Gyakorlat/Feladatgyujtemenyek/Aramlastan-II-feladatgyujtemenyM_SudaJM_2026.md",
+            "page": 76,
+            "score": 4.69,
+            "matched": [
+              "borda",
+              "carnot",
+              "borda-carnot",
+              "veszteség"
+            ],
+            "title": "GYAKORLÓ PÉLDATÁR (II. RÉSZ) MEGOLDÁSSAL",
+            "images": 11
+          }
+        ]
+      }
+    },
+    {
+      "id": 12,
+      "title": "Valós közeg mozgásegyenlete és Navier-Stokes egyenlet",
+      "requires_derivation": false,
+      "prompt": "Írja fel a valós közegre vonatkozó mozgásegyenlet általános alakját, ismertesse a fizikai alapelvet és érvényességi feltételeket. Magyarázza az egyenlet tagjainak jelentését! Írja fel a Navier-Stokes egyenletet és ismertesse az érvényességi feltételeit, magyarázza az általános mozgásegyenlettől való eltéréseket!",
+      "keywords": [
+        "navier-stokes",
+        "navier",
+        "stokes",
+        "mozgásegyenlet",
+        "feszültségtenzor",
+        "newton-féle",
+        "inpresszibilis",
+        "valós közeg",
+        "laplace"
+      ],
+      "exam_doc_hits": 1,
+      "fakzh_doc_hits": 10,
+      "total_doc_hits": 11,
+      "sources": {
+        "lectures": [
+          {
+            "file": "02_Elmelet/Eloadasok/BMEGEATARAM (S2026E010) eloadas.md",
+            "page": 57,
+            "score": 4.0,
+            "matched": [
+              "navier-stokes",
+              "navier",
+              "stokes",
+              "mozgásegyenlet"
+            ],
+            "title": "ÁRAMLÁSTAN tantárgy tematikája",
+            "images": 1
+          },
+          {
+            "file": "02_Elmelet/Eloadasok/BMEGEATARAM (S2026E000) eloadas.md",
+            "page": 4,
+            "score": 3.39,
+            "matched": [
+              "navier",
+              "stokes"
+            ],
+            "title": "AZ ÁRAMLÁSTAN ALAPJAI",
+            "images": 3
+          },
+          {
+            "file": "02_Elmelet/Eloadasok/BMEGEATARAM (S2026E000) eloadas.md",
+            "page": 5,
+            "score": 3.39,
+            "matched": [
+              "navier",
+              "stokes"
+            ],
+            "title": "AZ ÁRAMLÁSTAN ALAPJAI",
+            "images": 9
+          },
+          {
+            "file": "02_Elmelet/Eloadasok/BMEGEATARAM (S2026E100) eloadas.md",
+            "page": 8,
+            "score": 3.0,
+            "matched": [
+              "navier-stokes",
+              "navier",
+              "stokes"
+            ],
+            "title": "komponensegyenletei",
+            "images": 7
+          },
+          {
+            "file": "02_Elmelet/Eloadasok/BMEGEATARAM (S2026E100) eloadas.md",
+            "page": 9,
+            "score": 3.0,
+            "matched": [
+              "navier-stokes",
+              "navier",
+              "stokes"
+            ],
+            "title": "komponensegyenletei",
+            "images": 6
+          },
+          {
+            "file": "02_Elmelet/Eloadasok/BMEGEATARAM (S2026E100) eloadas.md",
+            "page": 6,
+            "score": 2.69,
+            "matched": [
+              "mozgásegyenlet",
+              "feszültségtenzor"
+            ],
+            "title": "A mozgásegyenlet egyik (x irányú) komponensegyenlete kifejtve:",
+            "images": 5
+          },
+          {
+            "file": "02_Elmelet/Eloadasok/BMEGEATARAM (S2026E020) eloadas.md",
+            "page": 2,
+            "score": 2.0,
+            "matched": [
+              "stokes",
+              "mozgásegyenlet"
+            ],
+            "title": "Dr. Suda Jenő Miklós",
+            "images": 2
+          },
+          {
+            "file": "02_Elmelet/Eloadasok/BMEGEATARAM (S2026E020) eloadas.md",
+            "page": 72,
+            "score": 2.0,
+            "matched": [
+              "stokes",
+              "newton-féle"
+            ],
+            "title": "Dr. Suda Jenő Miklós",
+            "images": 1
+          }
+        ],
+        "notes": [
+          {
+            "file": "02_Elmelet/Jegyzet_es_segedanyag/LajosT-Az-aramlastan-alapjai-hasznalata2015_2026.md",
+            "page": 7,
+            "score": 7.69,
+            "matched": [
+              "navier-stokes",
+              "navier",
+              "stokes",
+              "mozgásegyenlet"
+            ],
+            "title": "7.7.2. pont",
+            "images": 0
+          }
+        ],
+        "practice_sheets": [
+          {
+            "file": "03_Gyakorlat/Gyakorlati_peldak/ARAMLASTAN_02gyak_2026o_peldak.md",
+            "page": 6,
+            "score": 2.39,
+            "matched": [
+              "newton-féle"
+            ],
+            "title": "PÉLDA (Newton-féle viszkozitási törvény)",
+            "images": 13
+          },
+          {
+            "file": "03_Gyakorlat/Gyakorlati_peldak/ARAMLASTAN_01gyak_2026o_peldak.md",
+            "page": 1,
+            "score": 2.0,
+            "matched": [
+              "valós közeg"
+            ],
+            "title": "1.GYAKORLAT (1. oktatási hét) ÁRAMLÁSTAN BSc",
+            "images": 5
+          }
+        ],
+        "exercise_books": [
+          {
+            "file": "03_Gyakorlat/Feladatgyujtemenyek/Aramlastan-II-feladatgyujtemenyM_SudaJM_2026.md",
+            "page": 80,
+            "score": 6.08,
+            "matched": [
+              "navier-stokes",
+              "navier",
+              "stokes",
+              "mozgásegyenlet"
+            ],
+            "title": "GYAKORLÓ PÉLDATÁR (II. RÉSZ) MEGOLDÁSSAL",
+            "images": 0
+          },
+          {
+            "file": "03_Gyakorlat/Feladatgyujtemenyek/Aramlastan-I-feladatgyujtemenyM_SudaJM_2026.md",
+            "page": 4,
+            "score": 5.2,
+            "matched": [
+              "newton-féle",
+              "valós közeg"
+            ],
+            "title": "GYAKORLÓ PÉLDATÁR (I. RÉSZ) MEGOLDÁSSAL",
+            "images": 0
+          },
+          {
+            "file": "03_Gyakorlat/Feladatgyujtemenyek/Aramlastan-II-feladatgyujtemenyM_SudaJM_2026.md",
+            "page": 7,
+            "score": 4.0,
+            "matched": [
+              "navier-stokes",
+              "navier",
+              "stokes",
+              "mozgásegyenlet"
+            ],
+            "title": "GYAKORLÓ PÉLDATÁR (II. RÉSZ) MEGOLDÁSSAL",
+            "images": 0
+          },
+          {
+            "file": "03_Gyakorlat/Feladatgyujtemenyek/Aramlastan-II-feladatgyujtemenyM_SudaJM_2026.md",
+            "page": 102,
+            "score": 2.0,
+            "matched": [
+              "valós közeg"
+            ],
+            "title": "GYAKORLÓ PÉLDATÁR (II. RÉSZ) MEGOLDÁSSAL",
+            "images": 3
+          },
+          {
+            "file": "03_Gyakorlat/Feladatgyujtemenyek/Aramlastan-II-feladatgyujtemenyM_SudaJM_2026.md",
+            "page": 104,
+            "score": 2.0,
+            "matched": [
+              "valós közeg"
+            ],
+            "title": "GYAKORLÓ PÉLDATÁR (II. RÉSZ) MEGOLDÁSSAL",
+            "images": 6
+          }
+        ]
+      }
+    },
+    {
+      "id": 13,
+      "title": "Navier-Stokes dimenziótlanítása és hasonlóság",
+      "requires_derivation": false,
+      "prompt": "Ismertesse a Navier-Stokes egyenlet egyik pl. x irányban felírt komponensegyenletének dimenziótlanítását! Ismertesse az így kapott hasonlósági számokat! Ismertesse az áramlások hasonlóságának feltételeit!",
+      "keywords": [
+        "dimenziótlan",
+        "hasonlóság",
+        "hasonlósági szám",
+        "strouhal",
+        "euler-szám",
+        "froude",
+        "reynolds",
+        "mach",
+        "modell",
+        "méretezés",
+        "átskálázás"
+      ],
+      "exam_doc_hits": 7,
+      "fakzh_doc_hits": 6,
+      "total_doc_hits": 13,
+      "sources": {
+        "lectures": [
+          {
+            "file": "02_Elmelet/Eloadasok/BMEGEATARAM (S2026E000) eloadas.md",
+            "page": 4,
+            "score": 6.77,
+            "matched": [
+              "strouhal",
+              "froude",
+              "reynolds",
+              "mach"
+            ],
+            "title": "AZ ÁRAMLÁSTAN ALAPJAI",
+            "images": 3
+          },
+          {
+            "file": "02_Elmelet/Eloadasok/BMEGEATARAM (S2026E000) eloadas.md",
+            "page": 5,
+            "score": 6.77,
+            "matched": [
+              "strouhal",
+              "froude",
+              "reynolds",
+              "mach"
+            ],
+            "title": "AZ ÁRAMLÁSTAN ALAPJAI",
+            "images": 9
+          },
+          {
+            "file": "02_Elmelet/Eloadasok/BMEGEATARAM (S2026E100) eloadas.md",
+            "page": 38,
+            "score": 3.1,
+            "matched": [
+              "hasonlóság",
+              "modell"
+            ],
+            "title": "8.5 Áramlások hasonlósága",
+            "images": 20
+          },
+          {
+            "file": "02_Elmelet/Eloadasok/BMEGEATARAM (S2026E010) eloadas.md",
+            "page": 50,
+            "score": 2.1,
+            "matched": [
+              "modell"
+            ],
+            "title": "Dr. Suda Jenő Miklós",
+            "images": 4
+          },
+          {
+            "file": "02_Elmelet/Eloadasok/BMEGEATARAM (S2026E010) eloadas.md",
+            "page": 45,
+            "score": 2.0,
+            "matched": [
+              "modell",
+              "méretezés"
+            ],
+            "title": "Budapest / magasház „Raiffeisen tornyok”",
+            "images": 4
+          },
+          {
+            "file": "02_Elmelet/Eloadasok/BMEGEATARAM (S2026E100) eloadas.md",
+            "page": 35,
+            "score": 2.0,
+            "matched": [
+              "dimenziótlan",
+              "hasonlóság"
+            ],
+            "title": "8.5 Áramlások hasonlósága",
+            "images": 7
+          },
+          {
+            "file": "02_Elmelet/Eloadasok/BMEGEATARAM (S2026E140) eloadas.md",
+            "page": 27,
+            "score": 2.0,
+            "matched": [
+              "reynolds",
+              "modell"
+            ],
+            "title": "Dr. Suda Jenő Miklós",
+            "images": 3
+          }
+        ],
+        "notes": [
+          {
+            "file": "02_Elmelet/Jegyzet_es_segedanyag/LajosT-Az-aramlastan-alapjai-hasznalata2015_2026.md",
+            "page": 7,
+            "score": 8.18,
+            "matched": [
+              "hasonlóság",
+              "hasonlósági szám",
+              "reynolds",
+              "modell"
+            ],
+            "title": "7.7.2. pont",
+            "images": 0
+          }
+        ],
+        "practice_sheets": [
+          {
+            "file": "03_Gyakorlat/Gyakorlati_peldak/ARAMLASTAN_14gyak_2026o_peldak.md",
+            "page": 2,
+            "score": 8.47,
+            "matched": [
+              "hasonlóság",
+              "hasonlósági szám",
+              "reynolds",
+              "modell"
+            ],
+            "title": "2.PÉLDA (ÁRAMLÁSOK HASONLÓSÁGA + AERODINAMIKA)",
+            "images": 1
+          },
+          {
+            "file": "03_Gyakorlat/Gyakorlati_peldak/ARAMLASTAN_14gyak_2026o_peldak.md",
+            "page": 1,
+            "score": 6.0,
+            "matched": [
+              "hasonlóság",
+              "reynolds",
+              "modell"
+            ],
+            "title": "14. GYAKORLAT (14. hét) ÁRAMLÁSTAN BSc",
+            "images": 1
+          },
+          {
+            "file": "03_Gyakorlat/Gyakorlati_peldak/ARAMLASTAN_14gyak_2026o_peldak.md",
+            "page": 5,
+            "score": 4.3,
+            "matched": [
+              "reynolds",
+              "modell"
+            ],
+            "title": "5.PÉLDA (AERODINAMIKA)",
+            "images": 4
+          },
+          {
+            "file": "03_Gyakorlat/Gyakorlati_peldak/ARAMLASTAN_14gyak_2026o_peldak.md",
+            "page": 10,
+            "score": 4.1,
+            "matched": [
+              "hasonlóság",
+              "reynolds",
+              "modell"
+            ],
+            "title": "+PÉLDA (AERODINAMIKA, otthoni gyakorláshoz)",
+            "images": 2
+          },
+          {
+            "file": "03_Gyakorlat/Gyakorlati_peldak/ARAMLASTAN_12-13gyak_2026o_peldak.md",
+            "page": 1,
+            "score": 2.69,
+            "matched": [
+              "dimenziótlan",
+              "reynolds"
+            ],
+            "title": "12.+13. GYAKORLAT (12.+13. oktatási hetek)",
+            "images": 0
+          },
+          {
+            "file": "03_Gyakorlat/Gyakorlati_peldak/ARAMLASTAN_12-13gyak_2026o_peldak.md",
+            "page": 6,
+            "score": 2.39,
+            "matched": [
+              "reynolds"
+            ],
+            "title": "4.PÉLDA (HIDRAULIKA)",
+            "images": 0
+          }
+        ],
+        "exercise_books": [
+          {
+            "file": "03_Gyakorlat/Feladatgyujtemenyek/Aramlastan-II-feladatgyujtemenyM_SudaJM_2026.md",
+            "page": 80,
+            "score": 9.55,
+            "matched": [
+              "hasonlóság",
+              "hasonlósági szám",
+              "reynolds"
+            ],
+            "title": "GYAKORLÓ PÉLDATÁR (II. RÉSZ) MEGOLDÁSSAL",
+            "images": 0
+          },
+          {
+            "file": "03_Gyakorlat/Feladatgyujtemenyek/Aramlastan-II-feladatgyujtemenyM_SudaJM_2026.md",
+            "page": 83,
+            "score": 6.93,
+            "matched": [
+              "hasonlóság",
+              "reynolds",
+              "modell"
+            ],
+            "title": "GYAKORLÓ PÉLDATÁR (II. RÉSZ) MEGOLDÁSSAL",
+            "images": 1
+          },
+          {
+            "file": "03_Gyakorlat/Feladatgyujtemenyek/Aramlastan-II-feladatgyujtemenyM_SudaJM_2026.md",
+            "page": 84,
+            "score": 6.64,
+            "matched": [
+              "hasonlóság",
+              "reynolds",
+              "modell"
+            ],
+            "title": "GYAKORLÓ PÉLDATÁR (II. RÉSZ) MEGOLDÁSSAL",
+            "images": 0
+          },
+          {
+            "file": "03_Gyakorlat/Feladatgyujtemenyek/Aramlastan-II-feladatgyujtemenyM_SudaJM_2026.md",
+            "page": 81,
+            "score": 6.47,
+            "matched": [
+              "hasonlóság",
+              "reynolds",
+              "modell"
+            ],
+            "title": "GYAKORLÓ PÉLDATÁR (II. RÉSZ) MEGOLDÁSSAL",
+            "images": 0
+          },
+          {
+            "file": "03_Gyakorlat/Feladatgyujtemenyek/Aramlastan-II-feladatgyujtemenyM_SudaJM_2026.md",
+            "page": 85,
+            "score": 5.4,
+            "matched": [
+              "hasonlóság",
+              "reynolds",
+              "modell"
+            ],
+            "title": "GYAKORLÓ PÉLDATÁR (II. RÉSZ) MEGOLDÁSSAL",
+            "images": 0
+          },
+          {
+            "file": "03_Gyakorlat/Feladatgyujtemenyek/Aramlastan-II-feladatgyujtemenyM_SudaJM_2026.md",
+            "page": 82,
+            "score": 3.69,
+            "matched": [
+              "hasonlóság",
+              "reynolds",
+              "modell"
+            ],
+            "title": "GYAKORLÓ PÉLDATÁR (II. RÉSZ) MEGOLDÁSSAL",
+            "images": 0
+          },
+          {
+            "file": "03_Gyakorlat/Feladatgyujtemenyek/Aramlastan-II-feladatgyujtemenyM_SudaJM_2026.md",
+            "page": 87,
+            "score": 2.39,
+            "matched": [
+              "reynolds"
+            ],
+            "title": "GYAKORLÓ PÉLDATÁR (II. RÉSZ) MEGOLDÁSSAL",
+            "images": 3
+          },
+          {
+            "file": "03_Gyakorlat/Feladatgyujtemenyek/Aramlastan-II-feladatgyujtemenyM_SudaJM_2026.md",
+            "page": 125,
+            "score": 2.1,
+            "matched": [
+              "modell"
+            ],
+            "title": "GYAKORLÓ PÉLDATÁR (II. RÉSZ) MEGOLDÁSSAL",
+            "images": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": 14,
+      "title": "Határréteg-áramlás és határréteg leválás",
+      "requires_derivation": false,
+      "prompt": "Határréteg-áramlás jellemzése (sebességprofil, fali csúsztatófeszültség meghatározása, határréteg-vastagság definíciója, lamináris/turbulens határréteg tulajdonságai, Reynolds-szám). Határréteg leválás kialakulásának feltételei, a határréteg leválás elkerülésének / megszüntetésének különböző módjai.",
+      "keywords": [
+        "határréteg",
+        "leválás",
+        "sebességprofil",
+        "lamináris",
+        "turbulens",
+        "fali csúsztatófeszültség",
+        "blasius",
+        "prandtl",
+        "átmeneti",
+        "kiszívás",
+        "befúvás"
+      ],
+      "exam_doc_hits": 9,
+      "fakzh_doc_hits": 15,
+      "total_doc_hits": 24,
+      "sources": {
+        "lectures": [
+          {
+            "file": "02_Elmelet/Eloadasok/BMEGEATARAM (S2026E120) eloadas.md",
+            "page": 5,
+            "score": 8.18,
+            "matched": [
+              "határréteg",
+              "sebességprofil",
+              "lamináris",
+              "turbulens",
+              "átmeneti"
+            ],
+            "title": "Def.: határréteg (lamináris / turbulens)",
+            "images": 9
+          },
+          {
+            "file": "02_Elmelet/Eloadasok/BMEGEATARAM (S2026E120) eloadas.md",
+            "page": 10,
+            "score": 7.48,
+            "matched": [
+              "határréteg",
+              "leválás",
+              "fali csúsztatófeszültség",
+              "befúvás"
+            ],
+            "title": "Módszerek a határréteg leválás megszüntetésére / elkerülésére :",
+            "images": 12
+          },
+          {
+            "file": "02_Elmelet/Eloadasok/BMEGEATARAM (S2026E140) eloadas.md",
+            "page": 22,
+            "score": 5.39,
+            "matched": [
+              "határréteg",
+              "lamináris",
+              "turbulens",
+              "blasius"
+            ],
+            "title": "11. AERODINAMIKA",
+            "images": 2
+          },
+          {
+            "file": "02_Elmelet/Eloadasok/BMEGEATARAM (S2026E120) eloadas.md",
+            "page": 1,
+            "score": 4.1,
+            "matched": [
+              "határréteg",
+              "fali csúsztatófeszültség"
+            ],
+            "title": "9. Határrétegek",
+            "images": 3
+          },
+          {
+            "file": "02_Elmelet/Eloadasok/BMEGEATARAM (S2026E000) eloadas.md",
+            "page": 4,
+            "score": 3.39,
+            "matched": [
+              "blasius",
+              "prandtl"
+            ],
+            "title": "AZ ÁRAMLÁSTAN ALAPJAI",
+            "images": 3
+          },
+          {
+            "file": "02_Elmelet/Eloadasok/BMEGEATARAM (S2026E000) eloadas.md",
+            "page": 5,
+            "score": 3.39,
+            "matched": [
+              "blasius",
+              "prandtl"
+            ],
+            "title": "AZ ÁRAMLÁSTAN ALAPJAI",
+            "images": 9
+          },
+          {
+            "file": "02_Elmelet/Eloadasok/BMEGEATARAM (S2026E140) eloadas.md",
+            "page": 7,
+            "score": 3.39,
+            "matched": [
+              "fali csúsztatófeszültség"
+            ],
+            "title": "11. AERODINAMIKA",
+            "images": 4
+          },
+          {
+            "file": "02_Elmelet/Eloadasok/BMEGEATARAM (S2026E120) eloadas.md",
+            "page": 9,
+            "score": 3.1,
+            "matched": [
+              "határréteg",
+              "leválás"
+            ],
+            "title": "Def.: határréteg, határréteg leválása",
+            "images": 8
+          },
+          {
+            "file": "02_Elmelet/Eloadasok/BMEGEATARAM (S2026E130) eloadas.md",
+            "page": 9,
+            "score": 3.0,
+            "matched": [
+              "lamináris",
+              "turbulens",
+              "blasius"
+            ],
+            "title": "10. HIDRAULIKA",
+            "images": 2
+          },
+          {
+            "file": "02_Elmelet/Eloadasok/BMEGEATARAM (S2026E120) eloadas.md",
+            "page": 2,
+            "score": 2.69,
+            "matched": [
+              "határréteg",
+              "prandtl"
+            ],
+            "title": "9. HATÁRRÉTEGEK",
+            "images": 5
+          }
+        ],
+        "notes": [
+          {
+            "file": "02_Elmelet/Jegyzet_es_segedanyag/LajosT-Az-aramlastan-alapjai-hasznalata2015_2026.md",
+            "page": 8,
+            "score": 7.43,
+            "matched": [
+              "határréteg",
+              "leválás",
+              "turbulens"
+            ],
+            "title": "9. Fejezet",
+            "images": 0
+          },
+          {
+            "file": "02_Elmelet/Jegyzet_es_segedanyag/LajosT-Az-aramlastan-alapjai-hasznalata2015_2026.md",
+            "page": 7,
+            "score": 4.71,
+            "matched": [
+              "lamináris",
+              "turbulens"
+            ],
+            "title": "7.7.2. pont",
+            "images": 0
+          }
+        ],
+        "practice_sheets": [
+          {
+            "file": "03_Gyakorlat/Gyakorlati_peldak/ARAMLASTAN_14gyak_2026o_peldak.md",
+            "page": 7,
+            "score": 7.58,
+            "matched": [
+              "határréteg",
+              "lamináris",
+              "turbulens",
+              "blasius"
+            ],
+            "title": "7.PÉLDA (AERODINAMIKA - SÍKLAP)",
+            "images": 2
+          },
+          {
+            "file": "03_Gyakorlat/Gyakorlati_peldak/ARAMLASTAN_12-13gyak_2026o_peldak.md",
+            "page": 1,
+            "score": 5.48,
+            "matched": [
+              "lamináris",
+              "turbulens",
+              "blasius"
+            ],
+            "title": "12.+13. GYAKORLAT (12.+13. oktatási hetek)",
+            "images": 0
+          },
+          {
+            "file": "03_Gyakorlat/Gyakorlati_peldak/ARAMLASTAN_12-13gyak_2026o_peldak.md",
+            "page": 12,
+            "score": 4.79,
+            "matched": [
+              "lamináris",
+              "turbulens",
+              "blasius"
+            ],
+            "title": "9.PÉLDA (HIDRAULIKA -nem kör keresztmetszetű vezeték)",
+            "images": 0
+          },
+          {
+            "file": "03_Gyakorlat/Gyakorlati_peldak/ARAMLASTAN_14gyak_2026o_peldak.md",
+            "page": 8,
+            "score": 3.69,
+            "matched": [
+              "határréteg",
+              "lamináris",
+              "turbulens"
+            ],
+            "title": "Tájékoztatásul ábrázoltuk a jelen példa adataival a lamináris ill. turbulens határréteg",
+            "images": 3
+          },
+          {
+            "file": "03_Gyakorlat/Gyakorlati_peldak/ARAMLASTAN_12-13gyak_2026o_peldak.md",
+            "page": 9,
+            "score": 3.39,
+            "matched": [
+              "lamináris",
+              "turbulens"
+            ],
+            "title": "7.PÉLDA (HIDRAULIKA)",
+            "images": 1
+          },
+          {
+            "file": "03_Gyakorlat/Gyakorlati_peldak/ARAMLASTAN_12-13gyak_2026o_peldak.md",
+            "page": 2,
+            "score": 3.0,
+            "matched": [
+              "lamináris",
+              "turbulens",
+              "blasius"
+            ],
+            "title": "A csősúrlódási tényező",
+            "images": 1
+          }
+        ],
+        "exercise_books": [
+          {
+            "file": "03_Gyakorlat/Feladatgyujtemenyek/Aramlastan-II-feladatgyujtemenyM_SudaJM_2026.md",
+            "page": 88,
+            "score": 7.87,
+            "matched": [
+              "határréteg",
+              "lamináris",
+              "turbulens",
+              "blasius"
+            ],
+            "title": "GYAKORLÓ PÉLDATÁR (II. RÉSZ) MEGOLDÁSSAL",
+            "images": 0
+          },
+          {
+            "file": "03_Gyakorlat/Feladatgyujtemenyek/Aramlastan-II-feladatgyujtemenyM_SudaJM_2026.md",
+            "page": 80,
+            "score": 5.79,
+            "matched": [
+              "határréteg",
+              "lamináris",
+              "turbulens",
+              "blasius"
+            ],
+            "title": "GYAKORLÓ PÉLDATÁR (II. RÉSZ) MEGOLDÁSSAL",
+            "images": 0
+          },
+          {
+            "file": "03_Gyakorlat/Feladatgyujtemenyek/Aramlastan-II-feladatgyujtemenyM_SudaJM_2026.md",
+            "page": 87,
+            "score": 4.2,
+            "matched": [
+              "lamináris",
+              "turbulens"
+            ],
+            "title": "GYAKORLÓ PÉLDATÁR (II. RÉSZ) MEGOLDÁSSAL",
+            "images": 3
+          },
+          {
+            "file": "03_Gyakorlat/Feladatgyujtemenyek/Aramlastan-II-feladatgyujtemenyM_SudaJM_2026.md",
+            "page": 98,
+            "score": 4.2,
+            "matched": [
+              "lamináris",
+              "turbulens"
+            ],
+            "title": "GYAKORLÓ PÉLDATÁR (II. RÉSZ) MEGOLDÁSSAL",
+            "images": 0
+          },
+          {
+            "file": "03_Gyakorlat/Feladatgyujtemenyek/Aramlastan-II-feladatgyujtemenyM_SudaJM_2026.md",
+            "page": 93,
+            "score": 3.69,
+            "matched": [
+              "lamináris",
+              "turbulens",
+              "blasius"
+            ],
+            "title": "GYAKORLÓ PÉLDATÁR (II. RÉSZ) MEGOLDÁSSAL",
+            "images": 0
+          },
+          {
+            "file": "03_Gyakorlat/Feladatgyujtemenyek/Aramlastan-II-feladatgyujtemenyM_SudaJM_2026.md",
+            "page": 91,
+            "score": 3.39,
+            "matched": [
+              "lamináris",
+              "turbulens"
+            ],
+            "title": "GYAKORLÓ PÉLDATÁR (II. RÉSZ) MEGOLDÁSSAL",
+            "images": 0
+          },
+          {
+            "file": "03_Gyakorlat/Feladatgyujtemenyek/Aramlastan-II-feladatgyujtemenyM_SudaJM_2026.md",
+            "page": 92,
+            "score": 3.39,
+            "matched": [
+              "lamináris",
+              "turbulens"
+            ],
+            "title": "GYAKORLÓ PÉLDATÁR (II. RÉSZ) MEGOLDÁSSAL",
+            "images": 0
+          },
+          {
+            "file": "03_Gyakorlat/Feladatgyujtemenyek/Aramlastan-II-feladatgyujtemenyM_SudaJM_2026.md",
+            "page": 94,
+            "score": 3.39,
+            "matched": [
+              "lamináris",
+              "turbulens"
+            ],
+            "title": "GYAKORLÓ PÉLDATÁR (II. RÉSZ) MEGOLDÁSSAL",
+            "images": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": 15,
+      "title": "Veszteséges (kibővített) Bernoulli-egyenlet és veszteségtényező",
+      "requires_derivation": false,
+      "prompt": "Írja fel és értelmezze a súrlódási veszteségeket figyelembe vevő taggal kibővített Bernoulli-egyenletet! Fizikai alapelv, érvényességi feltételek. Magyarázza az egyenlet tagjainak jelentését. A veszteségtényező definíciója. Különböző hidraulikai elemekre a nyomásveszteség és a veszteségtényező értelmezése.",
+      "keywords": [
+        "kibővített bernoulli",
+        "veszteséges bernoulli",
+        "veszteségtényező",
+        "nyomásveszteség",
+        "helyi veszteség",
+        "idom",
+        "szelep",
+        "szivattyú",
+        "csőrendszer",
+        "szállítási magasság",
+        "jelleggörbe",
+        "munkapont"
+      ],
+      "exam_doc_hits": 29,
+      "fakzh_doc_hits": 15,
+      "total_doc_hits": 44,
+      "sources": {
+        "lectures": [
+          {
+            "file": "02_Elmelet/Eloadasok/BMEGEATARAM (S2026E130) eloadas.md",
+            "page": 12,
+            "score": 4.39,
+            "matched": [
+              "veszteségtényező",
+              "nyomásveszteség",
+              "idom"
+            ],
+            "title": "10. HIDRAULIKA",
+            "images": 2
+          },
+          {
+            "file": "02_Elmelet/Eloadasok/BMEGEATARAM (S2026E130) eloadas.md",
+            "page": 17,
+            "score": 4.39,
+            "matched": [
+              "veszteségtényező",
+              "nyomásveszteség",
+              "idom"
+            ],
+            "title": "10. HIDRAULIKA",
+            "images": 5
+          },
+          {
+            "file": "02_Elmelet/Eloadasok/BMEGEATARAM (S2026E130) eloadas.md",
+            "page": 18,
+            "score": 4.0,
+            "matched": [
+              "veszteségtényező",
+              "nyomásveszteség",
+              "idom",
+              "szelep"
+            ],
+            "title": "10. HIDRAULIKA",
+            "images": 10
+          },
+          {
+            "file": "02_Elmelet/Eloadasok/BMEGEATARAM (S2026E130) eloadas.md",
+            "page": 15,
+            "score": 3.69,
+            "matched": [
+              "veszteségtényező",
+              "nyomásveszteség",
+              "idom"
+            ],
+            "title": "10. HIDRAULIKA",
+            "images": 2
+          },
+          {
+            "file": "02_Elmelet/Eloadasok/BMEGEATARAM (S2026E130) eloadas.md",
+            "page": 13,
+            "score": 3.0,
+            "matched": [
+              "veszteségtényező",
+              "nyomásveszteség",
+              "idom"
+            ],
+            "title": "10. HIDRAULIKA",
+            "images": 2
+          },
+          {
+            "file": "02_Elmelet/Eloadasok/BMEGEATARAM (S2026E130) eloadas.md",
+            "page": 14,
+            "score": 3.0,
+            "matched": [
+              "veszteségtényező",
+              "nyomásveszteség",
+              "idom"
+            ],
+            "title": "10. HIDRAULIKA",
+            "images": 4
+          },
+          {
+            "file": "02_Elmelet/Eloadasok/BMEGEATARAM (S2026E130) eloadas.md",
+            "page": 16,
+            "score": 3.0,
+            "matched": [
+              "veszteségtényező",
+              "nyomásveszteség",
+              "idom"
+            ],
+            "title": "10. HIDRAULIKA",
+            "images": 2
+          },
+          {
+            "file": "02_Elmelet/Eloadasok/BMEGEATARAM (S2026E130) eloadas.md",
+            "page": 19,
+            "score": 3.0,
+            "matched": [
+              "veszteségtényező",
+              "nyomásveszteség",
+              "idom"
+            ],
+            "title": "10. HIDRAULIKA",
+            "images": 8
+          },
+          {
+            "file": "02_Elmelet/Eloadasok/BMEGEATARAM (S2026E060) eloadas.md",
+            "page": 51,
+            "score": 2.69,
+            "matched": [
+              "jelleggörbe",
+              "munkapont"
+            ],
+            "title": "MUNKAPONT (M)",
+            "images": 2
+          },
+          {
+            "file": "02_Elmelet/Eloadasok/BMEGEATARAM (S2026E060) eloadas.md",
+            "page": 50,
+            "score": 2.1,
+            "matched": [
+              "jelleggörbe"
+            ],
+            "title": "ÁRAMLÁSTECHNIKAI GÉPEK",
+            "images": 5
+          }
+        ],
+        "notes": [
+          {
+            "file": "02_Elmelet/Jegyzet_es_segedanyag/LajosT-Az-aramlastan-alapjai-hasznalata2015_2026.md",
+            "page": 8,
+            "score": 2.0,
+            "matched": [
+              "veszteségtényező",
+              "idom"
+            ],
+            "title": "9. Fejezet",
+            "images": 0
+          },
+          {
+            "file": "02_Elmelet/Jegyzet_es_segedanyag/LajosT-Az-aramlastan-alapjai-hasznalata2015_2026.md",
+            "page": 9,
+            "score": 2.0,
+            "matched": [
+              "szelep",
+              "szivattyú"
+            ],
+            "title": "10.3.3.pont",
+            "images": 0
+          }
+        ],
+        "practice_sheets": [
+          {
+            "file": "03_Gyakorlat/Gyakorlati_peldak/ARAMLASTAN_12-13gyak_2026o_peldak.md",
+            "page": 1,
+            "score": 9.47,
+            "matched": [
+              "kibővített bernoulli",
+              "veszteségtényező",
+              "nyomásveszteség",
+              "idom",
+              "szelep"
+            ],
+            "title": "12.+13. GYAKORLAT (12.+13. oktatási hetek)",
+            "images": 0
+          },
+          {
+            "file": "03_Gyakorlat/Gyakorlati_peldak/ARAMLASTAN_12-13gyak_2026o_peldak.md",
+            "page": 3,
+            "score": 7.69,
+            "matched": [
+              "veszteséges bernoulli",
+              "nyomásveszteség",
+              "idom"
+            ],
+            "title": "1.PÉLDA (HIDRAULIKA)",
+            "images": 7
+          },
+          {
+            "file": "03_Gyakorlat/Gyakorlati_peldak/ARAMLASTAN_12-13gyak_2026o_peldak.md",
+            "page": 8,
+            "score": 6.39,
+            "matched": [
+              "kibővített bernoulli",
+              "nyomásveszteség",
+              "idom",
+              "szivattyú"
+            ],
+            "title": "6.PÉLDA (HIDRAULIKA)",
+            "images": 1
+          },
+          {
+            "file": "03_Gyakorlat/Gyakorlati_peldak/ARAMLASTAN_12-13gyak_2026o_peldak.md",
+            "page": 7,
+            "score": 5.1,
+            "matched": [
+              "kibővített bernoulli",
+              "veszteségtényező",
+              "nyomásveszteség"
+            ],
+            "title": "5.PÉLDA (HIDRAULIKA)",
+            "images": 6
+          },
+          {
+            "file": "03_Gyakorlat/Gyakorlati_peldak/ARAMLASTAN_06gyak_2026o_peldak.md",
+            "page": 9,
+            "score": 4.71,
+            "matched": [
+              "idom",
+              "szelep"
+            ],
+            "title": "PÉLDA (Bernoulli-egyenlet alkalmazása instacioner áramlásra)",
+            "images": 8
+          },
+          {
+            "file": "03_Gyakorlat/Gyakorlati_peldak/ARAMLASTAN_12-13gyak_2026o_peldak.md",
+            "page": 4,
+            "score": 4.69,
+            "matched": [
+              "veszteséges bernoulli",
+              "nyomásveszteség",
+              "idom"
+            ],
+            "title": "2.PÉLDA (HIDRAULIKA)",
+            "images": 1
+          }
+        ],
+        "exercise_books": [
+          {
+            "file": "03_Gyakorlat/Feladatgyujtemenyek/Aramlastan-II-feladatgyujtemenyM_SudaJM_2026.md",
+            "page": 86,
+            "score": 13.24,
+            "matched": [
+              "veszteséges bernoulli",
+              "veszteségtényező",
+              "nyomásveszteség",
+              "idom",
+              "szelep"
+            ],
+            "title": "GYAKORLÓ PÉLDATÁR (II. RÉSZ) MEGOLDÁSSAL",
+            "images": 0
+          },
+          {
+            "file": "03_Gyakorlat/Feladatgyujtemenyek/Aramlastan-II-feladatgyujtemenyM_SudaJM_2026.md",
+            "page": 75,
+            "score": 7.87,
+            "matched": [
+              "veszteséges bernoulli",
+              "nyomásveszteség",
+              "idom"
+            ],
+            "title": "GYAKORLÓ PÉLDATÁR (II. RÉSZ) MEGOLDÁSSAL",
+            "images": 0
+          },
+          {
+            "file": "03_Gyakorlat/Feladatgyujtemenyek/Aramlastan-II-feladatgyujtemenyM_SudaJM_2026.md",
+            "page": 74,
+            "score": 7.04,
+            "matched": [
+              "veszteséges bernoulli",
+              "nyomásveszteség",
+              "idom"
+            ],
+            "title": "GYAKORLÓ PÉLDATÁR (II. RÉSZ) MEGOLDÁSSAL",
+            "images": 5
+          },
+          {
+            "file": "03_Gyakorlat/Feladatgyujtemenyek/Aramlastan-II-feladatgyujtemenyM_SudaJM_2026.md",
+            "page": 106,
+            "score": 5.79,
+            "matched": [
+              "nyomásveszteség",
+              "idom",
+              "szelep",
+              "szivattyú"
+            ],
+            "title": "GYAKORLÓ PÉLDATÁR (II. RÉSZ) MEGOLDÁSSAL",
+            "images": 0
+          },
+          {
+            "file": "03_Gyakorlat/Feladatgyujtemenyek/Aramlastan-II-feladatgyujtemenyM_SudaJM_2026.md",
+            "page": 37,
+            "score": 4.89,
+            "matched": [
+              "idom",
+              "szelep"
+            ],
+            "title": "GYAKORLÓ PÉLDATÁR (II. RÉSZ) MEGOLDÁSSAL",
+            "images": 1
+          },
+          {
+            "file": "03_Gyakorlat/Feladatgyujtemenyek/Aramlastan-II-feladatgyujtemenyM_SudaJM_2026.md",
+            "page": 80,
+            "score": 4.69,
+            "matched": [
+              "veszteségtényező",
+              "nyomásveszteség",
+              "idom",
+              "szelep"
+            ],
+            "title": "GYAKORLÓ PÉLDATÁR (II. RÉSZ) MEGOLDÁSSAL",
+            "images": 0
+          },
+          {
+            "file": "03_Gyakorlat/Feladatgyujtemenyek/Aramlastan-II-feladatgyujtemenyM_SudaJM_2026.md",
+            "page": 95,
+            "score": 4.39,
+            "matched": [
+              "veszteséges bernoulli",
+              "idom"
+            ],
+            "title": "GYAKORLÓ PÉLDATÁR (II. RÉSZ) MEGOLDÁSSAL",
+            "images": 1
+          },
+          {
+            "file": "03_Gyakorlat/Feladatgyujtemenyek/Aramlastan-II-feladatgyujtemenyM_SudaJM_2026.md",
+            "page": 36,
+            "score": 4.3,
+            "matched": [
+              "idom",
+              "szelep"
+            ],
+            "title": "GYAKORLÓ PÉLDATÁR (II. RÉSZ) MEGOLDÁSSAL",
+            "images": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": 16,
+      "title": "Csősúrlódási tényező, Moody-diagram, egyenértékű átmérő",
+      "requires_derivation": false,
+      "prompt": "Ismertesse egyenes vezeték csősúrlódási tényezőjének és nyomásveszteségének meghatározását lamináris és turbulens áramlás esetén, kör és nem kör keresztmetszetű vezeték esetén, hidraulikailag sima és érdes belső falú vezeték esetén. Egyenértékű átmérő. Reynolds-szám. Moody-diagram használata.",
+      "keywords": [
+        "csősúrlódás",
+        "moody",
+        "egyenértékű átmérő",
+        "hidraulikus átmérő",
+        "érdes",
+        "sima",
+        "hagen-poiseuille",
+        "poiseuille",
+        "darcy",
+        "weisbach",
+        "nikuradse",
+        "blasius",
+        "colebrook",
+        "relatív érdesség",
+        "csővezeték",
+        "lambda"
+      ],
+      "exam_doc_hits": 31,
+      "fakzh_doc_hits": 25,
+      "total_doc_hits": 56,
+      "sources": {
+        "lectures": [
+          {
+            "file": "02_Elmelet/Eloadasok/BMEGEATARAM (S2026E130) eloadas.md",
+            "page": 9,
+            "score": 8.39,
+            "matched": [
+              "csősúrlódás",
+              "moody",
+              "érdes",
+              "sima",
+              "blasius",
+              "relatív érdesség"
+            ],
+            "title": "10. HIDRAULIKA",
+            "images": 2
+          },
+          {
+            "file": "02_Elmelet/Eloadasok/BMEGEATARAM (S2026E000) eloadas.md",
+            "page": 4,
+            "score": 3.39,
+            "matched": [
+              "moody",
+              "blasius"
+            ],
+            "title": "AZ ÁRAMLÁSTAN ALAPJAI",
+            "images": 3
+          },
+          {
+            "file": "02_Elmelet/Eloadasok/BMEGEATARAM (S2026E000) eloadas.md",
+            "page": 5,
+            "score": 3.39,
+            "matched": [
+              "moody",
+              "blasius"
+            ],
+            "title": "AZ ÁRAMLÁSTAN ALAPJAI",
+            "images": 9
+          },
+          {
+            "file": "02_Elmelet/Eloadasok/BMEGEATARAM (S2026E020) eloadas.md",
+            "page": 16,
+            "score": 3.1,
+            "matched": [
+              "hagen-poiseuille",
+              "poiseuille"
+            ],
+            "title": "Dr. Suda Jenő Miklós",
+            "images": 6
+          },
+          {
+            "file": "02_Elmelet/Eloadasok/BMEGEATARAM (S2026E040) eloadas.md",
+            "page": 29,
+            "score": 2.0,
+            "matched": [
+              "érdes",
+              "sima"
+            ],
+            "title": "SIMA / ÉRDES GÖMB (GOLFLABDA)",
+            "images": 5
+          },
+          {
+            "file": "02_Elmelet/Eloadasok/BMEGEATARAM (S2026E040) eloadas.md",
+            "page": 30,
+            "score": 2.0,
+            "matched": [
+              "érdes",
+              "sima"
+            ],
+            "title": "SIMA / ÉRDES GÖMB (GOLFLABDA)",
+            "images": 7
+          },
+          {
+            "file": "02_Elmelet/Eloadasok/BMEGEATARAM (S2026E130) eloadas.md",
+            "page": 8,
+            "score": 2.0,
+            "matched": [
+              "egyenértékű átmérő"
+            ],
+            "title": "10. HIDRAULIKA",
+            "images": 3
+          }
+        ],
+        "notes": [
+          {
+            "file": "02_Elmelet/Jegyzet_es_segedanyag/LajosT-Az-aramlastan-alapjai-hasznalata2015_2026.md",
+            "page": 8,
+            "score": 5.39,
+            "matched": [
+              "csősúrlódás",
+              "érdes",
+              "relatív érdesség"
+            ],
+            "title": "9. Fejezet",
+            "images": 0
+          }
+        ],
+        "practice_sheets": [
+          {
+            "file": "03_Gyakorlat/Gyakorlati_peldak/ARAMLASTAN_12-13gyak_2026o_peldak.md",
+            "page": 12,
+            "score": 11.47,
+            "matched": [
+              "csősúrlódás",
+              "moody",
+              "egyenértékű átmérő",
+              "érdes",
+              "sima",
+              "blasius",
+              "csővezeték"
+            ],
+            "title": "9.PÉLDA (HIDRAULIKA -nem kör keresztmetszetű vezeték)",
+            "images": 0
+          },
+          {
+            "file": "03_Gyakorlat/Gyakorlati_peldak/ARAMLASTAN_12-13gyak_2026o_peldak.md",
+            "page": 1,
+            "score": 10.18,
+            "matched": [
+              "csősúrlódás",
+              "moody",
+              "egyenértékű átmérő",
+              "érdes",
+              "sima",
+              "blasius"
+            ],
+            "title": "12.+13. GYAKORLAT (12.+13. oktatási hetek)",
+            "images": 0
+          },
+          {
+            "file": "03_Gyakorlat/Gyakorlati_peldak/ARAMLASTAN_12-13gyak_2026o_peldak.md",
+            "page": 4,
+            "score": 9.79,
+            "matched": [
+              "csősúrlódás",
+              "moody",
+              "érdes",
+              "sima",
+              "blasius"
+            ],
+            "title": "2.PÉLDA (HIDRAULIKA)",
+            "images": 1
+          },
+          {
+            "file": "03_Gyakorlat/Gyakorlati_peldak/ARAMLASTAN_12-13gyak_2026o_peldak.md",
+            "page": 14,
+            "score": 8.99,
+            "matched": [
+              "csősúrlódás",
+              "egyenértékű átmérő",
+              "érdes",
+              "sima"
+            ],
+            "title": "10.PÉLDA (HIDRAULIKA) -nem kör keresztmetszetű vezeték",
+            "images": 7
+          },
+          {
+            "file": "03_Gyakorlat/Gyakorlati_peldak/ARAMLASTAN_12-13gyak_2026o_peldak.md",
+            "page": 8,
+            "score": 8.48,
+            "matched": [
+              "csősúrlódás",
+              "moody",
+              "érdes",
+              "relatív érdesség",
+              "csővezeték"
+            ],
+            "title": "6.PÉLDA (HIDRAULIKA)",
+            "images": 1
+          },
+          {
+            "file": "03_Gyakorlat/Gyakorlati_peldak/ARAMLASTAN_12-13gyak_2026o_peldak.md",
+            "page": 11,
+            "score": 8.39,
+            "matched": [
+              "csősúrlódás",
+              "moody",
+              "érdes",
+              "sima",
+              "blasius",
+              "relatív érdesség"
+            ],
+            "title": "v𝑐𝑠ő = √",
+            "images": 0
+          }
+        ],
+        "exercise_books": [
+          {
+            "file": "03_Gyakorlat/Feladatgyujtemenyek/Aramlastan-II-feladatgyujtemenyM_SudaJM_2026.md",
+            "page": 88,
+            "score": 14.28,
+            "matched": [
+              "csősúrlódás",
+              "moody",
+              "érdes",
+              "sima",
+              "blasius"
+            ],
+            "title": "GYAKORLÓ PÉLDATÁR (II. RÉSZ) MEGOLDÁSSAL",
+            "images": 0
+          },
+          {
+            "file": "03_Gyakorlat/Feladatgyujtemenyek/Aramlastan-II-feladatgyujtemenyM_SudaJM_2026.md",
+            "page": 87,
+            "score": 12.3,
+            "matched": [
+              "csősúrlódás",
+              "egyenértékű átmérő",
+              "érdes",
+              "sima",
+              "relatív érdesség"
+            ],
+            "title": "GYAKORLÓ PÉLDATÁR (II. RÉSZ) MEGOLDÁSSAL",
+            "images": 3
+          },
+          {
+            "file": "03_Gyakorlat/Feladatgyujtemenyek/Aramlastan-II-feladatgyujtemenyM_SudaJM_2026.md",
+            "page": 99,
+            "score": 11.0,
+            "matched": [
+              "csősúrlódás",
+              "moody",
+              "érdes",
+              "sima",
+              "blasius",
+              "relatív érdesség",
+              "csővezeték"
+            ],
+            "title": "GYAKORLÓ PÉLDATÁR (II. RÉSZ) MEGOLDÁSSAL",
+            "images": 1
+          },
+          {
+            "file": "03_Gyakorlat/Feladatgyujtemenyek/Aramlastan-II-feladatgyujtemenyM_SudaJM_2026.md",
+            "page": 95,
+            "score": 9.87,
+            "matched": [
+              "csősúrlódás",
+              "moody",
+              "egyenértékű átmérő",
+              "érdes",
+              "sima"
+            ],
+            "title": "GYAKORLÓ PÉLDATÁR (II. RÉSZ) MEGOLDÁSSAL",
+            "images": 1
+          },
+          {
+            "file": "03_Gyakorlat/Feladatgyujtemenyek/Aramlastan-II-feladatgyujtemenyM_SudaJM_2026.md",
+            "page": 96,
+            "score": 9.87,
+            "matched": [
+              "csősúrlódás",
+              "moody",
+              "egyenértékű átmérő",
+              "érdes",
+              "sima"
+            ],
+            "title": "GYAKORLÓ PÉLDATÁR (II. RÉSZ) MEGOLDÁSSAL",
+            "images": 2
+          },
+          {
+            "file": "03_Gyakorlat/Feladatgyujtemenyek/Aramlastan-II-feladatgyujtemenyM_SudaJM_2026.md",
+            "page": 101,
+            "score": 9.47,
+            "matched": [
+              "csősúrlódás",
+              "moody",
+              "érdes",
+              "sima",
+              "blasius",
+              "csővezeték"
+            ],
+            "title": "GYAKORLÓ PÉLDATÁR (II. RÉSZ) MEGOLDÁSSAL",
+            "images": 0
+          },
+          {
+            "file": "03_Gyakorlat/Feladatgyujtemenyek/Aramlastan-II-feladatgyujtemenyM_SudaJM_2026.md",
+            "page": 80,
+            "score": 9.2,
+            "matched": [
+              "csősúrlódás",
+              "moody",
+              "érdes",
+              "sima",
+              "blasius",
+              "relatív érdesség"
+            ],
+            "title": "GYAKORLÓ PÉLDATÁR (II. RÉSZ) MEGOLDÁSSAL",
+            "images": 0
+          },
+          {
+            "file": "03_Gyakorlat/Feladatgyujtemenyek/Aramlastan-II-feladatgyujtemenyM_SudaJM_2026.md",
+            "page": 94,
+            "score": 6.48,
+            "matched": [
+              "csősúrlódás",
+              "moody",
+              "érdes",
+              "sima"
+            ],
+            "title": "GYAKORLÓ PÉLDATÁR (II. RÉSZ) MEGOLDÁSSAL",
+            "images": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": 17,
+      "title": "Aerodinamikai erők, erőtényezők, siklószám",
+      "requires_derivation": false,
+      "prompt": "Áramlásba helyezett testre ható aerodinamikai erővektor iránykomponenseinek, illetve a nyomásból ill. súrlódásból származó összetevőinek ismertetése. Erőtényezők, nyomástényező, fali (bőr) súrlódási tényező, siklószám, ellenállásfelület, aerodinamikai veszteségteljesítmény. Magyarázza egy tetszőleges alakú áramlásba helyezett testre ható erő komponenseit a felületi nyomáseloszlás és az áramvonalak alapján!",
+      "keywords": [
+        "aerodinamikai",
+        "ellenállás",
+        "felhajtóerő",
+        "erőtényező",
+        "ellenállástényező",
+        "nyomástényező",
+        "siklószám",
+        "ellenállásfelület",
+        "veszteségteljesítmény",
+        "szárny",
+        "profil",
+        "áramvonal",
+        "kármán",
+        "nyomáseloszlás",
+        "cw",
+        "cd",
+        "cl"
+      ],
+      "exam_doc_hits": 31,
+      "fakzh_doc_hits": 23,
+      "total_doc_hits": 54,
+      "sources": {
+        "lectures": [
+          {
+            "file": "02_Elmelet/Eloadasok/BMEGEATARAM (S2026E140) eloadas.md",
+            "page": 23,
+            "score": 9.48,
+            "matched": [
+              "aerodinamikai",
+              "ellenállás",
+              "felhajtóerő",
+              "erőtényező",
+              "ellenállástényező",
+              "siklószám",
+              "szárny"
+            ],
+            "title": "Dr. Suda Jenő Miklós",
+            "images": 4
+          },
+          {
+            "file": "02_Elmelet/Eloadasok/BMEGEATARAM (S2026E140) eloadas.md",
+            "page": 8,
+            "score": 9.4,
+            "matched": [
+              "aerodinamikai",
+              "ellenállás",
+              "felhajtóerő",
+              "erőtényező",
+              "ellenállástényező",
+              "nyomáseloszlás"
+            ],
+            "title": "Dr. Suda Jenő Miklós",
+            "images": 2
+          },
+          {
+            "file": "02_Elmelet/Eloadasok/BMEGEATARAM (S2026E140) eloadas.md",
+            "page": 4,
+            "score": 7.48,
+            "matched": [
+              "aerodinamikai",
+              "nyomástényező",
+              "áramvonal",
+              "nyomáseloszlás",
+              "cl"
+            ],
+            "title": "Dr. Suda Jenő Miklós",
+            "images": 8
+          },
+          {
+            "file": "02_Elmelet/Eloadasok/BMEGEATARAM (S2026E140) eloadas.md",
+            "page": 9,
+            "score": 7.47,
+            "matched": [
+              "ellenállás",
+              "felhajtóerő",
+              "ellenállástényező",
+              "áramvonal"
+            ],
+            "title": "Dr. Suda Jenő Miklós",
+            "images": 3
+          },
+          {
+            "file": "02_Elmelet/Eloadasok/BMEGEATARAM (S2026E140) eloadas.md",
+            "page": 24,
+            "score": 6.48,
+            "matched": [
+              "ellenállás",
+              "ellenállástényező",
+              "áramvonal",
+              "cd"
+            ],
+            "title": "Dr. Suda Jenő Miklós",
+            "images": 8
+          },
+          {
+            "file": "02_Elmelet/Eloadasok/BMEGEATARAM (S2026E140) eloadas.md",
+            "page": 3,
+            "score": 6.39,
+            "matched": [
+              "aerodinamikai",
+              "ellenállás",
+              "felhajtóerő",
+              "erőtényező",
+              "ellenállástényező"
+            ],
+            "title": "Dr. Suda Jenő Miklós",
+            "images": 4
+          },
+          {
+            "file": "02_Elmelet/Eloadasok/BMEGEATARAM (S2026E052) eloadas.md",
+            "page": 29,
+            "score": 5.3,
+            "matched": [
+              "szárny",
+              "áramvonal",
+              "nyomáseloszlás"
+            ],
+            "title": "Part II. - Basics of...",
+            "images": 3
+          },
+          {
+            "file": "02_Elmelet/Eloadasok/BMEGEATARAM (S2026E052) eloadas.md",
+            "page": 28,
+            "score": 5.08,
+            "matched": [
+              "szárny",
+              "áramvonal",
+              "nyomáseloszlás"
+            ],
+            "title": "Part II. - Basics of...",
+            "images": 2
+          },
+          {
+            "file": "02_Elmelet/Eloadasok/BMEGEATARAM (S2026E140) eloadas.md",
+            "page": 25,
+            "score": 4.61,
+            "matched": [
+              "ellenállás",
+              "ellenállástényező",
+              "nyomáseloszlás"
+            ],
+            "title": "11. AERODINAMIKA",
+            "images": 6
+          },
+          {
+            "file": "02_Elmelet/Eloadasok/BMEGEATARAM (S2026E052) eloadas.md",
+            "page": 27,
+            "score": 4.39,
+            "matched": [
+              "szárny",
+              "áramvonal",
+              "nyomáseloszlás"
+            ],
+            "title": "Part II. - Basics of...",
+            "images": 3
+          }
+        ],
+        "notes": [
+          {
+            "file": "02_Elmelet/Jegyzet_es_segedanyag/LajosT-Az-aramlastan-alapjai-hasznalata2015_2026.md",
+            "page": 9,
+            "score": 3.39,
+            "matched": [
+              "ellenállás",
+              "szárny"
+            ],
+            "title": "10.3.3.pont",
+            "images": 0
+          }
+        ],
+        "practice_sheets": [
+          {
+            "file": "03_Gyakorlat/Gyakorlati_peldak/ARAMLASTAN_14gyak_2026o_peldak.md",
+            "page": 9,
+            "score": 17.35,
+            "matched": [
+              "aerodinamikai",
+              "ellenállás",
+              "felhajtóerő",
+              "ellenállástényező",
+              "ellenállásfelület",
+              "veszteségteljesítmény",
+              "áramvonal",
+              "cl"
+            ],
+            "title": "+PÉLDA (AERODINAMIKA, otthoni gyakorláshoz)",
+            "images": 5
+          },
+          {
+            "file": "03_Gyakorlat/Gyakorlati_peldak/ARAMLASTAN_14gyak_2026o_peldak.md",
+            "page": 10,
+            "score": 12.47,
+            "matched": [
+              "aerodinamikai",
+              "ellenállás",
+              "felhajtóerő",
+              "erőtényező",
+              "ellenállástényező",
+              "veszteségteljesítmény"
+            ],
+            "title": "+PÉLDA (AERODINAMIKA, otthoni gyakorláshoz)",
+            "images": 2
+          },
+          {
+            "file": "03_Gyakorlat/Gyakorlati_peldak/ARAMLASTAN_14gyak_2026o_peldak.md",
+            "page": 5,
+            "score": 11.58,
+            "matched": [
+              "aerodinamikai",
+              "ellenállás",
+              "felhajtóerő",
+              "erőtényező",
+              "ellenállástényező",
+              "ellenállásfelület",
+              "veszteségteljesítmény",
+              "szárny"
+            ],
+            "title": "5.PÉLDA (AERODINAMIKA)",
+            "images": 4
+          },
+          {
+            "file": "03_Gyakorlat/Gyakorlati_peldak/ARAMLASTAN_14gyak_2026o_peldak.md",
+            "page": 4,
+            "score": 11.36,
+            "matched": [
+              "aerodinamikai",
+              "ellenállás",
+              "felhajtóerő",
+              "ellenállástényező",
+              "veszteségteljesítmény"
+            ],
+            "title": "4.PÉLDA (AERODINAMIKA)",
+            "images": 2
+          },
+          {
+            "file": "03_Gyakorlat/Gyakorlati_peldak/ARAMLASTAN_14gyak_2026o_peldak.md",
+            "page": 3,
+            "score": 10.19,
+            "matched": [
+              "aerodinamikai",
+              "ellenállás",
+              "felhajtóerő",
+              "ellenállástényező",
+              "áramvonal"
+            ],
+            "title": "3.PÉLDA (AERODINAMIKA)",
+            "images": 2
+          },
+          {
+            "file": "03_Gyakorlat/Gyakorlati_peldak/ARAMLASTAN_14gyak_2026o_peldak.md",
+            "page": 6,
+            "score": 10.16,
+            "matched": [
+              "ellenállás",
+              "felhajtóerő",
+              "erőtényező",
+              "ellenállástényező",
+              "siklószám",
+              "szárny"
+            ],
+            "title": "6.PÉLDA (AERODINAMIKA)",
+            "images": 1
+          }
+        ],
+        "exercise_books": [
+          {
+            "file": "03_Gyakorlat/Feladatgyujtemenyek/Aramlastan-II-feladatgyujtemenyM_SudaJM_2026.md",
+            "page": 108,
+            "score": 13.83,
+            "matched": [
+              "aerodinamikai",
+              "ellenállás",
+              "felhajtóerő",
+              "ellenállástényező",
+              "veszteségteljesítmény",
+              "cl"
+            ],
+            "title": "GYAKORLÓ PÉLDATÁR (II. RÉSZ) MEGOLDÁSSAL",
+            "images": 2
+          },
+          {
+            "file": "03_Gyakorlat/Feladatgyujtemenyek/Aramlastan-II-feladatgyujtemenyM_SudaJM_2026.md",
+            "page": 110,
+            "score": 13.17,
+            "matched": [
+              "aerodinamikai",
+              "ellenállás",
+              "felhajtóerő",
+              "ellenállástényező",
+              "veszteségteljesítmény",
+              "cl"
+            ],
+            "title": "GYAKORLÓ PÉLDATÁR (II. RÉSZ) MEGOLDÁSSAL",
+            "images": 3
+          },
+          {
+            "file": "03_Gyakorlat/Feladatgyujtemenyek/Aramlastan-II-feladatgyujtemenyM_SudaJM_2026.md",
+            "page": 113,
+            "score": 10.87,
+            "matched": [
+              "aerodinamikai",
+              "ellenállás",
+              "felhajtóerő",
+              "ellenállástényező",
+              "veszteségteljesítmény",
+              "szárny",
+              "áramvonal"
+            ],
+            "title": "GYAKORLÓ PÉLDATÁR (II. RÉSZ) MEGOLDÁSSAL",
+            "images": 3
+          },
+          {
+            "file": "03_Gyakorlat/Feladatgyujtemenyek/Aramlastan-II-feladatgyujtemenyM_SudaJM_2026.md",
+            "page": 127,
+            "score": 9.56,
+            "matched": [
+              "aerodinamikai",
+              "ellenállás",
+              "felhajtóerő",
+              "ellenállástényező",
+              "veszteségteljesítmény"
+            ],
+            "title": "GYAKORLÓ PÉLDATÁR (II. RÉSZ) MEGOLDÁSSAL",
+            "images": 2
+          },
+          {
+            "file": "03_Gyakorlat/Feladatgyujtemenyek/Aramlastan-II-feladatgyujtemenyM_SudaJM_2026.md",
+            "page": 109,
+            "score": 9.18,
+            "matched": [
+              "aerodinamikai",
+              "ellenállás",
+              "felhajtóerő",
+              "ellenállástényező",
+              "siklószám",
+              "szárny"
+            ],
+            "title": "GYAKORLÓ PÉLDATÁR (II. RÉSZ) MEGOLDÁSSAL",
+            "images": 2
+          },
+          {
+            "file": "03_Gyakorlat/Feladatgyujtemenyek/Aramlastan-II-feladatgyujtemenyM_SudaJM_2026.md",
+            "page": 111,
+            "score": 8.77,
+            "matched": [
+              "aerodinamikai",
+              "ellenállás",
+              "felhajtóerő",
+              "ellenállástényező",
+              "veszteségteljesítmény",
+              "áramvonal"
+            ],
+            "title": "GYAKORLÓ PÉLDATÁR (II. RÉSZ) MEGOLDÁSSAL",
+            "images": 2
+          },
+          {
+            "file": "03_Gyakorlat/Feladatgyujtemenyek/Aramlastan-II-feladatgyujtemenyM_SudaJM_2026.md",
+            "page": 112,
+            "score": 8.77,
+            "matched": [
+              "aerodinamikai",
+              "ellenállás",
+              "felhajtóerő",
+              "ellenállástényező",
+              "veszteségteljesítmény",
+              "áramvonal"
+            ],
+            "title": "GYAKORLÓ PÉLDATÁR (II. RÉSZ) MEGOLDÁSSAL",
+            "images": 2
+          },
+          {
+            "file": "03_Gyakorlat/Feladatgyujtemenyek/Aramlastan-II-feladatgyujtemenyM_SudaJM_2026.md",
+            "page": 123,
+            "score": 8.28,
+            "matched": [
+              "ellenállás",
+              "felhajtóerő",
+              "ellenállástényező",
+              "szárny"
+            ],
+            "title": "GYAKORLÓ PÉLDATÁR (II. RÉSZ) MEGOLDÁSSAL",
+            "images": 1
+          }
+        ]
+      }
+    }
+  ]
+}

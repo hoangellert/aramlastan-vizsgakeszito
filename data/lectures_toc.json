@@ -1,0 +1,4020 @@
+{
+  "lectures": [
+    {
+      "file": "02_Elmelet/Eloadasok/BMEGEATARAM (S2026E000) eloadas.md",
+      "pages": 12,
+      "total_images": 25,
+      "slides": [
+        {
+          "page": 1,
+          "title": "OFFICIAL",
+          "chars": 16,
+          "images": 1
+        },
+        {
+          "page": 2,
+          "title": "un film de Dr. Suda Jenő Miklós",
+          "chars": 76,
+          "images": 2
+        },
+        {
+          "page": 3,
+          "title": "ÁRAMLÁSTAN",
+          "chars": 85,
+          "images": 0
+        },
+        {
+          "page": 4,
+          "title": "AZ ÁRAMLÁSTAN ALAPJAI",
+          "chars": 1242,
+          "images": 3
+        },
+        {
+          "page": 5,
+          "title": "AZ ÁRAMLÁSTAN ALAPJAI",
+          "chars": 1185,
+          "images": 9
+        },
+        {
+          "page": 6,
+          "title": "AZ ÁRAMLÁSTAN ALAPJAI",
+          "chars": 113,
+          "images": 1
+        },
+        {
+          "page": 7,
+          "title": "AZ ÁRAMLÁSTAN ALAPJAI",
+          "chars": 114,
+          "images": 1
+        },
+        {
+          "page": 8,
+          "title": "AZ ÁRAMLÁSTAN ALAPJAI",
+          "chars": 110,
+          "images": 1
+        },
+        {
+          "page": 9,
+          "title": "AZ ÁRAMLÁSTAN ALAPJAI",
+          "chars": 107,
+          "images": 1
+        },
+        {
+          "page": 10,
+          "title": "AZ ÁRAMLÁSTAN ALAPJAI",
+          "chars": 117,
+          "images": 3
+        },
+        {
+          "page": 11,
+          "title": "AZ ÁRAMLÁSTAN ALAPJAI",
+          "chars": 101,
+          "images": 1
+        },
+        {
+          "page": 12,
+          "title": "AZ ÁRAMLÁSTAN ALAPJAI",
+          "chars": 97,
+          "images": 2
+        }
+      ]
+    },
+    {
+      "file": "02_Elmelet/Eloadasok/BMEGEATARAM (S2026E010) eloadas.md",
+      "pages": 64,
+      "total_images": 368,
+      "slides": [
+        {
+          "page": 1,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 526,
+          "images": 1
+        },
+        {
+          "page": 2,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 1953,
+          "images": 1
+        },
+        {
+          "page": 3,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 437,
+          "images": 4
+        },
+        {
+          "page": 4,
+          "title": "MIVEL FOGLALKOZIK AZ ÁRAMLÁSTAN?",
+          "chars": 457,
+          "images": 8
+        },
+        {
+          "page": 5,
+          "title": "ÁRAMLÁSTAN  /FLUID DYNAMICS/",
+          "chars": 30,
+          "images": 19
+        },
+        {
+          "page": 6,
+          "title": "infó",
+          "chars": 113,
+          "images": 4
+        },
+        {
+          "page": 7,
+          "title": "infó",
+          "chars": 107,
+          "images": 7
+        },
+        {
+          "page": 8,
+          "title": "infó",
+          "chars": 84,
+          "images": 6
+        },
+        {
+          "page": 9,
+          "title": "Tanszéki bemutatkozás",
+          "chars": 553,
+          "images": 9
+        },
+        {
+          "page": 10,
+          "title": "Tanulmányok:",
+          "chars": 957,
+          "images": 6
+        },
+        {
+          "page": 11,
+          "title": "A Műegyetemen végzett, majd 1938-1940",
+          "chars": 734,
+          "images": 9
+        },
+        {
+          "page": 12,
+          "title": "Gruber József halálát követően 1972-ben lett a",
+          "chars": 717,
+          "images": 6
+        },
+        {
+          "page": 13,
+          "title": "tanszékvezető: 1991-2009",
+          "chars": 866,
+          "images": 12
+        },
+        {
+          "page": 14,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 260,
+          "images": 4
+        },
+        {
+          "page": 15,
+          "title": "Dr. habil. (habilitált doktor: 2013)",
+          "chars": 431,
+          "images": 7
+        },
+        {
+          "page": 16,
+          "title": "Ph.D. fokozat: 2018",
+          "chars": 466,
+          "images": 8
+        },
+        {
+          "page": 17,
+          "title": "Budapesti Műszaki és Gazdaságtudományi Egyetem",
+          "chars": 431,
+          "images": 19
+        },
+        {
+          "page": 18,
+          "title": "DEPARTMENT OF FLUID MECHANICS",
+          "chars": 464,
+          "images": 18
+        },
+        {
+          "page": 19,
+          "title": "DEPARTMENT OF FLUID MECHANICS",
+          "chars": 204,
+          "images": 12
+        },
+        {
+          "page": 20,
+          "title": "DEPARTMENT OF FLUID MECHANICS",
+          "chars": 204,
+          "images": 9
+        },
+        {
+          "page": 21,
+          "title": "▪Szélcsatornáink",
+          "chars": 40,
+          "images": 5
+        },
+        {
+          "page": 22,
+          "title": "Szélcsatornák fő paraméterei",
+          "chars": 230,
+          "images": 4
+        },
+        {
+          "page": 23,
+          "title": "Budapest University of Technology and Economics Budapesti Műszaki és Gazdaságtudományi Egyetem",
+          "chars": 227,
+          "images": 4
+        },
+        {
+          "page": 24,
+          "title": "DEPARTMENT  OF FLUID MECHANICS",
+          "chars": 205,
+          "images": 3
+        },
+        {
+          "page": 25,
+          "title": "DEPARTMENT  OF FLUID MECHANICS",
+          "chars": 205,
+          "images": 3
+        },
+        {
+          "page": 26,
+          "title": "Budapest University of Technology and Economics Budapesti Műszaki és Gazdaságtudományi Egyetem",
+          "chars": 227,
+          "images": 6
+        },
+        {
+          "page": 27,
+          "title": "Budapest University of Technology and Economics Budapesti Műszaki és Gazdaságtudományi Egyetem",
+          "chars": 227,
+          "images": 3
+        },
+        {
+          "page": 28,
+          "title": "Budapest University of Technology and Economics Budapesti Műszaki és Gazdaságtudományi Egyetem",
+          "chars": 227,
+          "images": 3
+        },
+        {
+          "page": 29,
+          "title": "Budapest University of Technology and Economics Budapesti Műszaki és Gazdaságtudományi Egyetem",
+          "chars": 227,
+          "images": 5
+        },
+        {
+          "page": 30,
+          "title": "▪KUTATÓK ÉJSZAKÁJA 2016",
+          "chars": 217,
+          "images": 3
+        },
+        {
+          "page": 31,
+          "title": "▪1934 Aerodinamikai Intézet („AE” épület)",
+          "chars": 181,
+          "images": 3
+        },
+        {
+          "page": 32,
+          "title": "▪Szélcsatornánk mérőtere",
+          "chars": 27,
+          "images": 4
+        },
+        {
+          "page": 33,
+          "title": "Budapest / Papp László Sportaréna szélterhelésének szélcsatorna",
+          "chars": 131,
+          "images": 7
+        },
+        {
+          "page": 34,
+          "title": "CFD + EXP",
+          "chars": 56,
+          "images": 3
+        },
+        {
+          "page": 35,
+          "title": "CFD + EXP",
+          "chars": 63,
+          "images": 9
+        },
+        {
+          "page": 36,
+          "title": "CFD + EXP",
+          "chars": 101,
+          "images": 9
+        },
+        {
+          "page": 37,
+          "title": "CFD + EXP",
+          "chars": 101,
+          "images": 7
+        },
+        {
+          "page": 38,
+          "title": "CFD + EXP",
+          "chars": 105,
+          "images": 5
+        },
+        {
+          "page": 39,
+          "title": "Szélcsatornák fő paraméterei",
+          "chars": 269,
+          "images": 4
+        },
+        {
+          "page": 40,
+          "title": "„NPL” típ.",
+          "chars": 231,
+          "images": 4
+        },
+        {
+          "page": 41,
+          "title": "„ABL”  típ.",
+          "chars": 211,
+          "images": 4
+        },
+        {
+          "page": 42,
+          "title": "Feketerigó",
+          "chars": 267,
+          "images": 5
+        },
+        {
+          "page": 43,
+          "title": "MIVEL FOGLALKOZIK AZ ÁRAMLÁSTAN?",
+          "chars": 458,
+          "images": 8
+        },
+        {
+          "page": 44,
+          "title": "ÁRAMLÁSTAN  /FLUID MECHANICS/",
+          "chars": 53,
+          "images": 19
+        },
+        {
+          "page": 45,
+          "title": "Budapest / magasház „Raiffeisen tornyok”",
+          "chars": 412,
+          "images": 4
+        },
+        {
+          "page": 46,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 41,
+          "images": 5
+        },
+        {
+          "page": 47,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 68,
+          "images": 2
+        },
+        {
+          "page": 48,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 290,
+          "images": 2
+        },
+        {
+          "page": 49,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 197,
+          "images": 5
+        },
+        {
+          "page": 50,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 364,
+          "images": 4
+        },
+        {
+          "page": 51,
+          "title": "Gyalogoshíd-szekció dinamikus modellje körüli",
+          "chars": 247,
+          "images": 2
+        },
+        {
+          "page": 52,
+          "title": "Gyalogoshíd-szekció dinamikus modellje körüli",
+          "chars": 248,
+          "images": 2
+        },
+        {
+          "page": 53,
+          "title": "Gyalogoshíd-szekció dinamikus modellje körüli",
+          "chars": 224,
+          "images": 2
+        },
+        {
+          "page": 54,
+          "title": "Gyalogoshíd-szekció dinamikus modellje körüli",
+          "chars": 248,
+          "images": 2
+        },
+        {
+          "page": 55,
+          "title": "Hídmodell-változatok körüli",
+          "chars": 221,
+          "images": 7
+        },
+        {
+          "page": 56,
+          "title": "ÁRAMLÁSTAN",
+          "chars": 243,
+          "images": 1
+        },
+        {
+          "page": 57,
+          "title": "ÁRAMLÁSTAN tantárgy tematikája",
+          "chars": 1356,
+          "images": 1
+        },
+        {
+          "page": 58,
+          "title": "TANKÖNYV KÜLÖNBÖZŐ KORÁBBI KIADÁSAI",
+          "chars": 331,
+          "images": 12
+        },
+        {
+          "page": 59,
+          "title": "TANTÁRGYHONLAPON MEGTALÁLHATÓK:",
+          "chars": 468,
+          "images": 3
+        },
+        {
+          "page": 60,
+          "title": "Lajos Tamás:",
+          "chars": 637,
+          "images": 3
+        },
+        {
+          "page": 61,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 420,
+          "images": 4
+        },
+        {
+          "page": 62,
+          "title": "Félév eleje",
+          "chars": 85,
+          "images": 2
+        },
+        {
+          "page": 63,
+          "title": "Köszönöm a figyelmet!",
+          "chars": 67,
+          "images": 4
+        },
+        {
+          "page": 64,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 132,
+          "images": 2
+        }
+      ]
+    },
+    {
+      "file": "02_Elmelet/Eloadasok/BMEGEATARAM (S2026E020) eloadas.md",
+      "pages": 74,
+      "total_images": 219,
+      "slides": [
+        {
+          "page": 1,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 526,
+          "images": 1
+        },
+        {
+          "page": 2,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 1059,
+          "images": 2
+        },
+        {
+          "page": 3,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 1226,
+          "images": 2
+        },
+        {
+          "page": 4,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 887,
+          "images": 2
+        },
+        {
+          "page": 5,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 304,
+          "images": 1
+        },
+        {
+          "page": 6,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 216,
+          "images": 1
+        },
+        {
+          "page": 7,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 904,
+          "images": 2
+        },
+        {
+          "page": 8,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 212,
+          "images": 2
+        },
+        {
+          "page": 9,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 209,
+          "images": 2
+        },
+        {
+          "page": 10,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 405,
+          "images": 5
+        },
+        {
+          "page": 11,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 111,
+          "images": 3
+        },
+        {
+          "page": 12,
+          "title": "mozgó fal",
+          "chars": 306,
+          "images": 3
+        },
+        {
+          "page": 13,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 542,
+          "images": 2
+        },
+        {
+          "page": 14,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 711,
+          "images": 2
+        },
+        {
+          "page": 15,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 817,
+          "images": 2
+        },
+        {
+          "page": 16,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 1370,
+          "images": 6
+        },
+        {
+          "page": 17,
+          "title": "Reológiai görbék",
+          "chars": 320,
+          "images": 2
+        },
+        {
+          "page": 18,
+          "title": "PITCH DROP EXPERIMENT / SZUROKCSEPPENTÉS KÍSÉRLET",
+          "chars": 539,
+          "images": 5
+        },
+        {
+          "page": 19,
+          "title": "PITCH DROP EXPERIMENT / SZUROKCSEPPENTÉS KÍSÉRLET",
+          "chars": 478,
+          "images": 3
+        },
+        {
+          "page": 20,
+          "title": "PITCH DROP EXPERIMENT / SZUROKCSEPPENTÉS KÍSÉRLET",
+          "chars": 1748,
+          "images": 1
+        },
+        {
+          "page": 21,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 189,
+          "images": 2
+        },
+        {
+          "page": 22,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 198,
+          "images": 3
+        },
+        {
+          "page": 23,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 389,
+          "images": 1
+        },
+        {
+          "page": 24,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 806,
+          "images": 2
+        },
+        {
+          "page": 25,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 864,
+          "images": 2
+        },
+        {
+          "page": 26,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 783,
+          "images": 2
+        },
+        {
+          "page": 27,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 184,
+          "images": 1
+        },
+        {
+          "page": 28,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 663,
+          "images": 2
+        },
+        {
+          "page": 29,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 499,
+          "images": 7
+        },
+        {
+          "page": 30,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 775,
+          "images": 2
+        },
+        {
+          "page": 31,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 239,
+          "images": 1
+        },
+        {
+          "page": 32,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 1059,
+          "images": 2
+        },
+        {
+          "page": 33,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 157,
+          "images": 4
+        },
+        {
+          "page": 34,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 131,
+          "images": 2
+        },
+        {
+          "page": 35,
+          "title": "nyomásgradiens",
+          "chars": 677,
+          "images": 3
+        },
+        {
+          "page": 36,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 159,
+          "images": 2
+        },
+        {
+          "page": 37,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 159,
+          "images": 2
+        },
+        {
+          "page": 38,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 159,
+          "images": 2
+        },
+        {
+          "page": 39,
+          "title": "p(r,t),      (r,t),     c(r,t),     T(r,t)",
+          "chars": 193,
+          "images": 3
+        },
+        {
+          "page": 40,
+          "title": "Nyomáseloszlás vízturbina csigaházában",
+          "chars": 379,
+          "images": 6
+        },
+        {
+          "page": 41,
+          "title": "p(r,t)      (r,t)     c(r,t)     T(r,t)",
+          "chars": 245,
+          "images": 9
+        },
+        {
+          "page": 42,
+          "title": "p(r,t)      (r,t)     c(r,t)     T(r,t)",
+          "chars": 340,
+          "images": 10
+        },
+        {
+          "page": 43,
+          "title": "p(r,t),      (r,t),     c(r,t),     T(r,t)",
+          "chars": 258,
+          "images": 5
+        },
+        {
+          "page": 44,
+          "title": "KERÉKPÁRVERSENYZŐ KÖRÜLI",
+          "chars": 344,
+          "images": 5
+        },
+        {
+          "page": 45,
+          "title": "p(r,t),      (r,t),     c(r,t),     T(r,t)",
+          "chars": 332,
+          "images": 2
+        },
+        {
+          "page": 46,
+          "title": "p[Pa],      [kg/m3],     c[kg/m3],     T[K]",
+          "chars": 648,
+          "images": 1
+        },
+        {
+          "page": 47,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 301,
+          "images": 6
+        },
+        {
+          "page": 48,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 328,
+          "images": 9
+        },
+        {
+          "page": 49,
+          "title": "v(r,t)",
+          "chars": 211,
+          "images": 2
+        },
+        {
+          "page": 50,
+          "title": "Vektortér v(r,t)",
+          "chars": 154,
+          "images": 2
+        },
+        {
+          "page": 51,
+          "title": "Vektortér v(r,t)",
+          "chars": 189,
+          "images": 3
+        },
+        {
+          "page": 52,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 252,
+          "images": 4
+        },
+        {
+          "page": 53,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 422,
+          "images": 4
+        },
+        {
+          "page": 54,
+          "title": "Vektortér v(r,t)",
+          "chars": 422,
+          "images": 2
+        },
+        {
+          "page": 55,
+          "title": "Vektortér v(r,t)",
+          "chars": 422,
+          "images": 2
+        },
+        {
+          "page": 56,
+          "title": "Vektortér v(r,t)",
+          "chars": 422,
+          "images": 2
+        },
+        {
+          "page": 57,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 248,
+          "images": 10
+        },
+        {
+          "page": 58,
+          "title": "Vektortér v(r,t)",
+          "chars": 538,
+          "images": 1
+        },
+        {
+          "page": 59,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 536,
+          "images": 2
+        },
+        {
+          "page": 60,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 884,
+          "images": 2
+        },
+        {
+          "page": 61,
+          "title": "Vektortér v(r,t)",
+          "chars": 585,
+          "images": 1
+        },
+        {
+          "page": 62,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 134,
+          "images": 2
+        },
+        {
+          "page": 63,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 126,
+          "images": 2
+        },
+        {
+          "page": 64,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 72,
+          "images": 5
+        },
+        {
+          "page": 65,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 93,
+          "images": 2
+        },
+        {
+          "page": 66,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 72,
+          "images": 2
+        },
+        {
+          "page": 67,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 72,
+          "images": 4
+        },
+        {
+          "page": 68,
+          "title": "Vektortér v(r,t)",
+          "chars": 162,
+          "images": 3
+        },
+        {
+          "page": 69,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 177,
+          "images": 7
+        },
+        {
+          "page": 70,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 57,
+          "images": 2
+        },
+        {
+          "page": 71,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 833,
+          "images": 1
+        },
+        {
+          "page": 72,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 897,
+          "images": 1
+        },
+        {
+          "page": 73,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 498,
+          "images": 2
+        },
+        {
+          "page": 74,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 132,
+          "images": 2
+        }
+      ]
+    },
+    {
+      "file": "02_Elmelet/Eloadasok/BMEGEATARAM (S2026E040) eloadas.md",
+      "pages": 32,
+      "total_images": 109,
+      "slides": [
+        {
+          "page": 1,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 251,
+          "images": 1
+        },
+        {
+          "page": 2,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 1039,
+          "images": 3
+        },
+        {
+          "page": 3,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 280,
+          "images": 3
+        },
+        {
+          "page": 4,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 185,
+          "images": 6
+        },
+        {
+          "page": 5,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 336,
+          "images": 5
+        },
+        {
+          "page": 6,
+          "title": "2.1.2. Stacioner / instacioner áramlások",
+          "chars": 350,
+          "images": 2
+        },
+        {
+          "page": 7,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 769,
+          "images": 2
+        },
+        {
+          "page": 8,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 261,
+          "images": 2
+        },
+        {
+          "page": 9,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 321,
+          "images": 6
+        },
+        {
+          "page": 10,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 203,
+          "images": 2
+        },
+        {
+          "page": 11,
+          "title": "AUDI 100 (1978): the first shape optimized car: Dr. Ferdinand Piëch (the grandson of",
+          "chars": 488,
+          "images": 2
+        },
+        {
+          "page": 12,
+          "title": "S-Class testing at Mercedes Wind Tunnel",
+          "chars": 86,
+          "images": 2
+        },
+        {
+          "page": 13,
+          "title": "Wind tunnel smoke lines with CFD airflow superposed (credit AUDI Wind Tunnel Centre)",
+          "chars": 284,
+          "images": 2
+        },
+        {
+          "page": 14,
+          "title": "Wind tunnel smoke lines with CFD airflow superposed (credit AUDI Wind Tunnel Centre)",
+          "chars": 260,
+          "images": 2
+        },
+        {
+          "page": 15,
+          "title": "jármű / sport aerodinamika",
+          "chars": 222,
+          "images": 5
+        },
+        {
+          "page": 16,
+          "title": "DEPARTMENT  OF FLUID MECHANICS",
+          "chars": 168,
+          "images": 5
+        },
+        {
+          "page": 17,
+          "title": "…láthatóvá tételi vizsgálatok „Járműáramlástan” c. választható MSc tárgyakban",
+          "chars": 158,
+          "images": 6
+        },
+        {
+          "page": 18,
+          "title": "HOGYAN KÉSZÜLT pl. a tanszéki logó?",
+          "chars": 188,
+          "images": 5
+        },
+        {
+          "page": 19,
+          "title": "SZEMÉLYAUTÓ UTASTÉRI LÉGBEFÚVÓ TESZTEK",
+          "chars": 63,
+          "images": 9
+        },
+        {
+          "page": 20,
+          "title": "HOGYAN KÉSZÜLT pl. a tanszéki logó?",
+          "chars": 174,
+          "images": 5
+        },
+        {
+          "page": 21,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 746,
+          "images": 2
+        },
+        {
+          "page": 22,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 531,
+          "images": 2
+        },
+        {
+          "page": 23,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 94,
+          "images": 2
+        },
+        {
+          "page": 24,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 53,
+          "images": 2
+        },
+        {
+          "page": 25,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 80,
+          "images": 2
+        },
+        {
+          "page": 26,
+          "title": "𝜌1v1⊾ A1= 𝜌2v2⊾ A2",
+          "chars": 241,
+          "images": 3
+        },
+        {
+          "page": 27,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 80,
+          "images": 2
+        },
+        {
+          "page": 28,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 77,
+          "images": 4
+        },
+        {
+          "page": 29,
+          "title": "SIMA / ÉRDES GÖMB (GOLFLABDA)",
+          "chars": 157,
+          "images": 5
+        },
+        {
+          "page": 30,
+          "title": "SIMA / ÉRDES GÖMB (GOLFLABDA)",
+          "chars": 166,
+          "images": 7
+        },
+        {
+          "page": 31,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 566,
+          "images": 1
+        },
+        {
+          "page": 32,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 132,
+          "images": 2
+        }
+      ]
+    },
+    {
+      "file": "02_Elmelet/Eloadasok/BMEGEATARAM (S2026E051) eloadas.md",
+      "pages": 11,
+      "total_images": 30,
+      "slides": [
+        {
+          "page": 1,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 272,
+          "images": 1
+        },
+        {
+          "page": 2,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 102,
+          "images": 2
+        },
+        {
+          "page": 3,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 34,
+          "images": 2
+        },
+        {
+          "page": 4,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 31,
+          "images": 2
+        },
+        {
+          "page": 5,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 47,
+          "images": 5
+        },
+        {
+          "page": 6,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 38,
+          "images": 9
+        },
+        {
+          "page": 7,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 25,
+          "images": 2
+        },
+        {
+          "page": 8,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 25,
+          "images": 2
+        },
+        {
+          "page": 9,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 25,
+          "images": 2
+        },
+        {
+          "page": 10,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 845,
+          "images": 1
+        },
+        {
+          "page": 11,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 132,
+          "images": 2
+        }
+      ]
+    },
+    {
+      "file": "02_Elmelet/Eloadasok/BMEGEATARAM (S2026E052) eloadas.md",
+      "pages": 63,
+      "total_images": 188,
+      "slides": [
+        {
+          "page": 1,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 359,
+          "images": 1
+        },
+        {
+          "page": 2,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 198,
+          "images": 5
+        },
+        {
+          "page": 3,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 25,
+          "images": 2
+        },
+        {
+          "page": 4,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 25,
+          "images": 2
+        },
+        {
+          "page": 5,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 25,
+          "images": 2
+        },
+        {
+          "page": 6,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 25,
+          "images": 2
+        },
+        {
+          "page": 7,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 25,
+          "images": 2
+        },
+        {
+          "page": 8,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 25,
+          "images": 2
+        },
+        {
+          "page": 9,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 25,
+          "images": 2
+        },
+        {
+          "page": 10,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 78,
+          "images": 4
+        },
+        {
+          "page": 11,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 126,
+          "images": 2
+        },
+        {
+          "page": 12,
+          "title": "Pitot-cső és Prandtl-cső(„Pitot-static tube”)",
+          "chars": 172,
+          "images": 6
+        },
+        {
+          "page": 13,
+          "title": "Prandtl-cső",
+          "chars": 128,
+          "images": 6
+        },
+        {
+          "page": 14,
+          "title": "Pitot-cső ( Pitot-probe)",
+          "chars": 197,
+          "images": 3
+        },
+        {
+          "page": 15,
+          "title": "Pitot-cső",
+          "chars": 68,
+          "images": 5
+        },
+        {
+          "page": 16,
+          "title": "Pitot- és Prandtl-csövek",
+          "chars": 68,
+          "images": 4
+        },
+        {
+          "page": 17,
+          "title": "Pitot-cső (torlóponti össznyomás pT=pö)",
+          "chars": 76,
+          "images": 5
+        },
+        {
+          "page": 18,
+          "title": "Pitot-cső (torlóponti össznyomás pT=pö)",
+          "chars": 60,
+          "images": 2
+        },
+        {
+          "page": 19,
+          "title": "Pitot-cső (torlóponti össznyomás pT=pö)",
+          "chars": 563,
+          "images": 3
+        },
+        {
+          "page": 20,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 86,
+          "images": 2
+        },
+        {
+          "page": 21,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 26,
+          "images": 2
+        },
+        {
+          "page": 22,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 26,
+          "images": 2
+        },
+        {
+          "page": 23,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 26,
+          "images": 2
+        },
+        {
+          "page": 24,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 26,
+          "images": 2
+        },
+        {
+          "page": 25,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 388,
+          "images": 2
+        },
+        {
+          "page": 26,
+          "title": "áramvonal",
+          "chars": 219,
+          "images": 2
+        },
+        {
+          "page": 27,
+          "title": "Part II. - Basics of...",
+          "chars": 357,
+          "images": 3
+        },
+        {
+          "page": 28,
+          "title": "Part II. - Basics of...",
+          "chars": 408,
+          "images": 2
+        },
+        {
+          "page": 29,
+          "title": "Part II. - Basics of...",
+          "chars": 1012,
+          "images": 3
+        },
+        {
+          "page": 30,
+          "title": "AUDI 100 (1978): the first shape optimized car: Dr. Ferdinand Piëch (the grandson of",
+          "chars": 681,
+          "images": 3
+        },
+        {
+          "page": 31,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 285,
+          "images": 2
+        },
+        {
+          "page": 32,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 74,
+          "images": 2
+        },
+        {
+          "page": 33,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 74,
+          "images": 2
+        },
+        {
+          "page": 34,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 74,
+          "images": 2
+        },
+        {
+          "page": 35,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 74,
+          "images": 2
+        },
+        {
+          "page": 36,
+          "title": "S-Class testing at Mercedes Wind Tunnel",
+          "chars": 137,
+          "images": 2
+        },
+        {
+          "page": 37,
+          "title": "Wind tunnel smoke lines with CFD airflow superposed (credit AUDI Wind Tunnel Centre)",
+          "chars": 329,
+          "images": 2
+        },
+        {
+          "page": 38,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 74,
+          "images": 5
+        },
+        {
+          "page": 39,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 156,
+          "images": 5
+        },
+        {
+          "page": 40,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 163,
+          "images": 3
+        },
+        {
+          "page": 41,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 97,
+          "images": 3
+        },
+        {
+          "page": 42,
+          "title": "KUTATÓK ÉJSZAKÁJA 2023",
+          "chars": 46,
+          "images": 3
+        },
+        {
+          "page": 43,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 132,
+          "images": 6
+        },
+        {
+          "page": 44,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 74,
+          "images": 2
+        },
+        {
+          "page": 45,
+          "title": "TOYOTA PRIUS        I                              II                        III                               IV",
+          "chars": 188,
+          "images": 3
+        },
+        {
+          "page": 46,
+          "title": "cp nyomástényező",
+          "chars": 61,
+          "images": 3
+        },
+        {
+          "page": 47,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 61,
+          "images": 2
+        },
+        {
+          "page": 48,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 61,
+          "images": 2
+        },
+        {
+          "page": 49,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 61,
+          "images": 4
+        },
+        {
+          "page": 50,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 66,
+          "images": 4
+        },
+        {
+          "page": 51,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 130,
+          "images": 3
+        },
+        {
+          "page": 52,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 23,
+          "images": 3
+        },
+        {
+          "page": 53,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 200,
+          "images": 3
+        },
+        {
+          "page": 54,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 26,
+          "images": 2
+        },
+        {
+          "page": 55,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 59,
+          "images": 3
+        },
+        {
+          "page": 56,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 54,
+          "images": 4
+        },
+        {
+          "page": 57,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 354,
+          "images": 3
+        },
+        {
+          "page": 58,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 350,
+          "images": 3
+        },
+        {
+          "page": 59,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 316,
+          "images": 4
+        },
+        {
+          "page": 60,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 357,
+          "images": 8
+        },
+        {
+          "page": 61,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 319,
+          "images": 3
+        },
+        {
+          "page": 62,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 459,
+          "images": 4
+        },
+        {
+          "page": 63,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 626,
+          "images": 1
+        }
+      ]
+    },
+    {
+      "file": "02_Elmelet/Eloadasok/BMEGEATARAM (S2026E060) eloadas.md",
+      "pages": 62,
+      "total_images": 243,
+      "slides": [
+        {
+          "page": 1,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 352,
+          "images": 1
+        },
+        {
+          "page": 2,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 65,
+          "images": 3
+        },
+        {
+          "page": 3,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 25,
+          "images": 2
+        },
+        {
+          "page": 4,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 25,
+          "images": 5
+        },
+        {
+          "page": 5,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 25,
+          "images": 3
+        },
+        {
+          "page": 6,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 25,
+          "images": 11
+        },
+        {
+          "page": 7,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 25,
+          "images": 4
+        },
+        {
+          "page": 8,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 25,
+          "images": 2
+        },
+        {
+          "page": 9,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 25,
+          "images": 6
+        },
+        {
+          "page": 10,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 26,
+          "images": 8
+        },
+        {
+          "page": 11,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 26,
+          "images": 2
+        },
+        {
+          "page": 12,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 146,
+          "images": 5
+        },
+        {
+          "page": 13,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 232,
+          "images": 3
+        },
+        {
+          "page": 14,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 26,
+          "images": 2
+        },
+        {
+          "page": 15,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 139,
+          "images": 3
+        },
+        {
+          "page": 16,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 52,
+          "images": 5
+        },
+        {
+          "page": 17,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 26,
+          "images": 4
+        },
+        {
+          "page": 18,
+          "title": "I.) Bernoulli-egyenlet „1” és „2” között (U1=g∙z1; U2=g∙z2, ahol z1=0 és z2=m):",
+          "chars": 387,
+          "images": 9
+        },
+        {
+          "page": 19,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 53,
+          "images": 3
+        },
+        {
+          "page": 20,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 26,
+          "images": 2
+        },
+        {
+          "page": 21,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 26,
+          "images": 2
+        },
+        {
+          "page": 22,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 92,
+          "images": 3
+        },
+        {
+          "page": 23,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 26,
+          "images": 2
+        },
+        {
+          "page": 24,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 79,
+          "images": 5
+        },
+        {
+          "page": 25,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 45,
+          "images": 4
+        },
+        {
+          "page": 26,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 57,
+          "images": 3
+        },
+        {
+          "page": 27,
+          "title": "A levegő sűrűség és a légköri nyomás a magasság függvényében",
+          "chars": 182,
+          "images": 3
+        },
+        {
+          "page": 28,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 26,
+          "images": 2
+        },
+        {
+          "page": 29,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 55,
+          "images": 2
+        },
+        {
+          "page": 30,
+          "title": "A strato-ugrás (2012, Felix Baumgartner)",
+          "chars": 67,
+          "images": 2
+        },
+        {
+          "page": 31,
+          "title": "(2014, Alan Eustace)",
+          "chars": 47,
+          "images": 3
+        },
+        {
+          "page": 32,
+          "title": "„Felix Baumgartner broke the speed of sound reaching an estimated speed of *833.9 mph (1,342.8 km/h",
+          "chars": 2179,
+          "images": 1
+        },
+        {
+          "page": 33,
+          "title": "Strato-ugrás (2012, Felix Baumgartner)",
+          "chars": 65,
+          "images": 4
+        },
+        {
+          "page": 34,
+          "title": "Strato-ugrás (2012, Felix Baumgartner)",
+          "chars": 65,
+          "images": 3
+        },
+        {
+          "page": 35,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 119,
+          "images": 1
+        },
+        {
+          "page": 36,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 26,
+          "images": 2
+        },
+        {
+          "page": 37,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 26,
+          "images": 2
+        },
+        {
+          "page": 38,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 88,
+          "images": 2
+        },
+        {
+          "page": 39,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 88,
+          "images": 4
+        },
+        {
+          "page": 40,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 80,
+          "images": 4
+        },
+        {
+          "page": 41,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 80,
+          "images": 5
+        },
+        {
+          "page": 42,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 80,
+          "images": 2
+        },
+        {
+          "page": 43,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 90,
+          "images": 2
+        },
+        {
+          "page": 44,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 90,
+          "images": 2
+        },
+        {
+          "page": 45,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 90,
+          "images": 4
+        },
+        {
+          "page": 46,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 193,
+          "images": 4
+        },
+        {
+          "page": 47,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 186,
+          "images": 3
+        },
+        {
+          "page": 48,
+          "title": "ÁRAMLÁSTECHNIKAI GÉPEK",
+          "chars": 218,
+          "images": 7
+        },
+        {
+          "page": 49,
+          "title": "ÁRAMLÁSTECHNIKAI GÉPEK",
+          "chars": 138,
+          "images": 7
+        },
+        {
+          "page": 50,
+          "title": "ÁRAMLÁSTECHNIKAI GÉPEK",
+          "chars": 243,
+          "images": 5
+        },
+        {
+          "page": 51,
+          "title": "MUNKAPONT (M)",
+          "chars": 226,
+          "images": 2
+        },
+        {
+          "page": 52,
+          "title": "ÁRAMLÁSTECHNIKAI GÉPEK",
+          "chars": 136,
+          "images": 10
+        },
+        {
+          "page": 53,
+          "title": "4.5.3 RADIÁLIS VENTILÁTOR, EULER-TURBINAEGYENLET",
+          "chars": 141,
+          "images": 6
+        },
+        {
+          "page": 54,
+          "title": "4.5.3 RADIÁLIS VENTILÁTOR, EULER-TURBINAEGYENLET",
+          "chars": 270,
+          "images": 6
+        },
+        {
+          "page": 55,
+          "title": "4.5.3 RADIÁLIS VENTILÁTOR, EULER-TURBINAEGYENLET",
+          "chars": 75,
+          "images": 6
+        },
+        {
+          "page": 56,
+          "title": "4.5.3 RADIÁLIS VENTILÁTOR, EULER-TURBINAEGYENLET",
+          "chars": 156,
+          "images": 5
+        },
+        {
+          "page": 57,
+          "title": "4.5.3 RADIÁLIS VENTILÁTOR, EULER-TURBINAEGYENLET",
+          "chars": 77,
+          "images": 7
+        },
+        {
+          "page": 58,
+          "title": "ELŐTERELŐ LAPÁTSOR",
+          "chars": 238,
+          "images": 4
+        },
+        {
+          "page": 59,
+          "title": "UTÓTERELŐ                    ELŐTERELŐ és UTÓTERELŐ",
+          "chars": 448,
+          "images": 5
+        },
+        {
+          "page": 60,
+          "title": "LAPÁTALAK / JELLEGGÖRBE / ZAJSZINT",
+          "chars": 78,
+          "images": 11
+        },
+        {
+          "page": 61,
+          "title": "Összefoglalás",
+          "chars": 388,
+          "images": 1
+        },
+        {
+          "page": 62,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 26,
+          "images": 2
+        }
+      ]
+    },
+    {
+      "file": "02_Elmelet/Eloadasok/BMEGEATARAM (S2026E070) eloadas.md",
+      "pages": 43,
+      "total_images": 141,
+      "slides": [
+        {
+          "page": 1,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 140,
+          "images": 5
+        },
+        {
+          "page": 2,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 187,
+          "images": 8
+        },
+        {
+          "page": 3,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 39,
+          "images": 7
+        },
+        {
+          "page": 4,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 39,
+          "images": 2
+        },
+        {
+          "page": 5,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 39,
+          "images": 6
+        },
+        {
+          "page": 6,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 39,
+          "images": 2
+        },
+        {
+          "page": 7,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 39,
+          "images": 3
+        },
+        {
+          "page": 8,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 270,
+          "images": 1
+        },
+        {
+          "page": 9,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 490,
+          "images": 1
+        },
+        {
+          "page": 10,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 141,
+          "images": 5
+        },
+        {
+          "page": 11,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 69,
+          "images": 2
+        },
+        {
+          "page": 12,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 69,
+          "images": 2
+        },
+        {
+          "page": 13,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 69,
+          "images": 2
+        },
+        {
+          "page": 14,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 69,
+          "images": 3
+        },
+        {
+          "page": 15,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 69,
+          "images": 2
+        },
+        {
+          "page": 16,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 94,
+          "images": 6
+        },
+        {
+          "page": 17,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 69,
+          "images": 2
+        },
+        {
+          "page": 18,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 69,
+          "images": 10
+        },
+        {
+          "page": 19,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 69,
+          "images": 2
+        },
+        {
+          "page": 20,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 141,
+          "images": 5
+        },
+        {
+          "page": 21,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 81,
+          "images": 2
+        },
+        {
+          "page": 22,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 81,
+          "images": 2
+        },
+        {
+          "page": 23,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 81,
+          "images": 3
+        },
+        {
+          "page": 24,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 166,
+          "images": 5
+        },
+        {
+          "page": 25,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 81,
+          "images": 3
+        },
+        {
+          "page": 26,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 81,
+          "images": 2
+        },
+        {
+          "page": 27,
+          "title": "5.2. lecke: Helmholtz I. és II. tétele és alkalmazásuk",
+          "chars": 81,
+          "images": 3
+        },
+        {
+          "page": 28,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 141,
+          "images": 7
+        },
+        {
+          "page": 29,
+          "title": "5. Örvénytételek (összefoglalás)",
+          "chars": 607,
+          "images": 1
+        },
+        {
+          "page": 30,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 116,
+          "images": 3
+        },
+        {
+          "page": 31,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 116,
+          "images": 3
+        },
+        {
+          "page": 32,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 116,
+          "images": 2
+        },
+        {
+          "page": 33,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 116,
+          "images": 2
+        },
+        {
+          "page": 34,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 226,
+          "images": 2
+        },
+        {
+          "page": 35,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 146,
+          "images": 3
+        },
+        {
+          "page": 36,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 146,
+          "images": 2
+        },
+        {
+          "page": 37,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 354,
+          "images": 6
+        },
+        {
+          "page": 38,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 412,
+          "images": 5
+        },
+        {
+          "page": 39,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 161,
+          "images": 2
+        },
+        {
+          "page": 40,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 169,
+          "images": 2
+        },
+        {
+          "page": 41,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 204,
+          "images": 2
+        },
+        {
+          "page": 42,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 214,
+          "images": 1
+        },
+        {
+          "page": 43,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 26,
+          "images": 2
+        }
+      ]
+    },
+    {
+      "file": "02_Elmelet/Eloadasok/BMEGEATARAM (S2026E080) eloadas.md",
+      "pages": 45,
+      "total_images": 143,
+      "slides": [
+        {
+          "page": 1,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 532,
+          "images": 1
+        },
+        {
+          "page": 2,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 25,
+          "images": 2
+        },
+        {
+          "page": 3,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 25,
+          "images": 2
+        },
+        {
+          "page": 4,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 25,
+          "images": 2
+        },
+        {
+          "page": 5,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 25,
+          "images": 2
+        },
+        {
+          "page": 6,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 25,
+          "images": 2
+        },
+        {
+          "page": 7,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 25,
+          "images": 3
+        },
+        {
+          "page": 8,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 57,
+          "images": 3
+        },
+        {
+          "page": 9,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 25,
+          "images": 3
+        },
+        {
+          "page": 10,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 26,
+          "images": 3
+        },
+        {
+          "page": 11,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 101,
+          "images": 4
+        },
+        {
+          "page": 12,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 405,
+          "images": 1
+        },
+        {
+          "page": 13,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 26,
+          "images": 2
+        },
+        {
+          "page": 14,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 161,
+          "images": 7
+        },
+        {
+          "page": 15,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 26,
+          "images": 2
+        },
+        {
+          "page": 16,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 26,
+          "images": 3
+        },
+        {
+          "page": 17,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 1186,
+          "images": 2
+        },
+        {
+          "page": 18,
+          "title": "x irányban felírt komponensegyenlet:",
+          "chars": 1260,
+          "images": 1
+        },
+        {
+          "page": 19,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 385,
+          "images": 2
+        },
+        {
+          "page": 20,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 23,
+          "images": 2
+        },
+        {
+          "page": 21,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 85,
+          "images": 4
+        },
+        {
+          "page": 22,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 26,
+          "images": 3
+        },
+        {
+          "page": 23,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 122,
+          "images": 8
+        },
+        {
+          "page": 24,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 26,
+          "images": 2
+        },
+        {
+          "page": 25,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 26,
+          "images": 2
+        },
+        {
+          "page": 26,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 95,
+          "images": 4
+        },
+        {
+          "page": 27,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 26,
+          "images": 4
+        },
+        {
+          "page": 28,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 95,
+          "images": 5
+        },
+        {
+          "page": 29,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 95,
+          "images": 3
+        },
+        {
+          "page": 30,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 26,
+          "images": 2
+        },
+        {
+          "page": 31,
+          "title": "7.4.3. A szélkerék",
+          "chars": 384,
+          "images": 4
+        },
+        {
+          "page": 32,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 646,
+          "images": 2
+        },
+        {
+          "page": 33,
+          "title": "Idézet: \"Vegyek-e egy mini szélturbinát?\"",
+          "chars": 905,
+          "images": 5
+        },
+        {
+          "page": 34,
+          "title": "Légcsavar",
+          "chars": 119,
+          "images": 11
+        },
+        {
+          "page": 35,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 301,
+          "images": 3
+        },
+        {
+          "page": 36,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 26,
+          "images": 2
+        },
+        {
+          "page": 37,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 161,
+          "images": 7
+        },
+        {
+          "page": 38,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 56,
+          "images": 2
+        },
+        {
+          "page": 39,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 28,
+          "images": 3
+        },
+        {
+          "page": 40,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 26,
+          "images": 2
+        },
+        {
+          "page": 41,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 56,
+          "images": 4
+        },
+        {
+          "page": 42,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 26,
+          "images": 5
+        },
+        {
+          "page": 43,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 263,
+          "images": 4
+        },
+        {
+          "page": 44,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 547,
+          "images": 1
+        },
+        {
+          "page": 45,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 26,
+          "images": 2
+        }
+      ]
+    },
+    {
+      "file": "02_Elmelet/Eloadasok/BMEGEATARAM (S2026E100) eloadas.md",
+      "pages": 45,
+      "total_images": 266,
+      "slides": [
+        {
+          "page": 1,
+          "title": "8. Súrlódásos közegek áramlása",
+          "chars": 395,
+          "images": 2
+        },
+        {
+          "page": 2,
+          "title": "8. Súrlódásos közegek áramlása",
+          "chars": 353,
+          "images": 4
+        },
+        {
+          "page": 3,
+          "title": "Súrlódásos közegek áramlása:",
+          "chars": 227,
+          "images": 7
+        },
+        {
+          "page": 4,
+          "title": "N-II.: mozgásegyenlet:",
+          "chars": 170,
+          "images": 9
+        },
+        {
+          "page": 5,
+          "title": "Kontinuitás tétele (=áll.): divv=0",
+          "chars": 330,
+          "images": 11
+        },
+        {
+          "page": 6,
+          "title": "A mozgásegyenlet egyik (x irányú) komponensegyenlete kifejtve:",
+          "chars": 240,
+          "images": 5
+        },
+        {
+          "page": 7,
+          "title": "A mozgásegyenlet x irányú komponensegyenlete",
+          "chars": 110,
+          "images": 5
+        },
+        {
+          "page": 8,
+          "title": "komponensegyenletei",
+          "chars": 163,
+          "images": 7
+        },
+        {
+          "page": 9,
+          "title": "komponensegyenletei",
+          "chars": 175,
+          "images": 6
+        },
+        {
+          "page": 10,
+          "title": "8. Súrlódásos közegek áramlása",
+          "chars": 91,
+          "images": 10
+        },
+        {
+          "page": 11,
+          "title": "8. Súrlódásos közegek áramlása",
+          "chars": 91,
+          "images": 10
+        },
+        {
+          "page": 12,
+          "title": "8. Súrlódásos közegek áramlása",
+          "chars": 68,
+          "images": 5
+        },
+        {
+          "page": 13,
+          "title": "8. Súrlódásos közegek áramlása",
+          "chars": 303,
+          "images": 6
+        },
+        {
+          "page": 14,
+          "title": "8. Súrlódásos közegek áramlása",
+          "chars": 54,
+          "images": 4
+        },
+        {
+          "page": 15,
+          "title": "Reynolds-féle kísérlet (1883)",
+          "chars": 142,
+          "images": 9
+        },
+        {
+          "page": 16,
+          "title": "8. Súrlódásos közegek áramlása",
+          "chars": 75,
+          "images": 10
+        },
+        {
+          "page": 17,
+          "title": "8. Súrlódásos közegek áramlása",
+          "chars": 54,
+          "images": 4
+        },
+        {
+          "page": 18,
+          "title": "Lézer Doppler sebességmérés",
+          "chars": 223,
+          "images": 1
+        },
+        {
+          "page": 19,
+          "title": "Lézer Doppler sebességmérés",
+          "chars": 210,
+          "images": 1
+        },
+        {
+          "page": 20,
+          "title": "\"Number of Samples\" CHECK at position z=50mm, y=20mm",
+          "chars": 314,
+          "images": 1
+        },
+        {
+          "page": 21,
+          "title": "Vagy más jelöléssel:",
+          "chars": 211,
+          "images": 3
+        },
+        {
+          "page": 22,
+          "title": "Áramlási sebességvektor: v(r,t) = vx(r,t)∙i  +  vy(r,t)∙j  +  vz(r,t)∙k",
+          "chars": 408,
+          "images": 2
+        },
+        {
+          "page": 23,
+          "title": "Turbulencia = ?",
+          "chars": 70,
+          "images": 4
+        },
+        {
+          "page": 24,
+          "title": "„Főáramlás a nagy örvényt,",
+          "chars": 199,
+          "images": 3
+        },
+        {
+          "page": 25,
+          "title": "8. Súrlódásos közegek áramlása",
+          "chars": 54,
+          "images": 3
+        },
+        {
+          "page": 26,
+          "title": "8. Súrlódásos közegek áramlása",
+          "chars": 54,
+          "images": 5
+        },
+        {
+          "page": 27,
+          "title": "8. Súrlódásos közegek áramlása",
+          "chars": 54,
+          "images": 4
+        },
+        {
+          "page": 28,
+          "title": "8. Súrlódásos közegek áramlása",
+          "chars": 54,
+          "images": 4
+        },
+        {
+          "page": 29,
+          "title": "8. Súrlódásos közegek áramlása",
+          "chars": 54,
+          "images": 5
+        },
+        {
+          "page": 30,
+          "title": "8. Súrlódásos közegek áramlása",
+          "chars": 54,
+          "images": 7
+        },
+        {
+          "page": 31,
+          "title": "8. Súrlódásos közegek áramlása",
+          "chars": 54,
+          "images": 8
+        },
+        {
+          "page": 32,
+          "title": "8. Súrlódásos közegek áramlása",
+          "chars": 54,
+          "images": 6
+        },
+        {
+          "page": 33,
+          "title": "8.5 Áramlások hasonlósága",
+          "chars": 49,
+          "images": 8
+        },
+        {
+          "page": 34,
+          "title": "8.5 Áramlások hasonlósága",
+          "chars": 87,
+          "images": 8
+        },
+        {
+          "page": 35,
+          "title": "8.5 Áramlások hasonlósága",
+          "chars": 120,
+          "images": 7
+        },
+        {
+          "page": 36,
+          "title": "8.5 Áramlások hasonlósága",
+          "chars": 49,
+          "images": 7
+        },
+        {
+          "page": 37,
+          "title": "8.5 Áramlások hasonlósága",
+          "chars": 100,
+          "images": 9
+        },
+        {
+          "page": 38,
+          "title": "8.5 Áramlások hasonlósága",
+          "chars": 293,
+          "images": 20
+        },
+        {
+          "page": 39,
+          "title": "8.5 Áramlások hasonlósága",
+          "chars": 49,
+          "images": 8
+        },
+        {
+          "page": 40,
+          "title": "8.5 Áramlások hasonlósága",
+          "chars": 49,
+          "images": 4
+        },
+        {
+          "page": 41,
+          "title": "8.5 Áramlások hasonlósága",
+          "chars": 49,
+          "images": 6
+        },
+        {
+          "page": 42,
+          "title": "8.5 Áramlások hasonlósága",
+          "chars": 49,
+          "images": 4
+        },
+        {
+          "page": 43,
+          "title": "8.5 Áramlások hasonlósága",
+          "chars": 49,
+          "images": 6
+        },
+        {
+          "page": 44,
+          "title": "8.5 Áramlások hasonlósága",
+          "chars": 49,
+          "images": 4
+        },
+        {
+          "page": 45,
+          "title": "8. Súrlódásos közegek áramlása",
+          "chars": 376,
+          "images": 4
+        }
+      ]
+    },
+    {
+      "file": "02_Elmelet/Eloadasok/BMEGEATARAM (S2026E120) eloadas.md",
+      "pages": 11,
+      "total_images": 82,
+      "slides": [
+        {
+          "page": 1,
+          "title": "9. Határrétegek",
+          "chars": 545,
+          "images": 3
+        },
+        {
+          "page": 2,
+          "title": "9. HATÁRRÉTEGEK",
+          "chars": 157,
+          "images": 5
+        },
+        {
+          "page": 3,
+          "title": "9. HATÁRRÉTEGEK",
+          "chars": 208,
+          "images": 9
+        },
+        {
+          "page": 4,
+          "title": "Def.: határréteg",
+          "chars": 55,
+          "images": 3
+        },
+        {
+          "page": 5,
+          "title": "Def.: határréteg (lamináris / turbulens)",
+          "chars": 396,
+          "images": 9
+        },
+        {
+          "page": 6,
+          "title": "9. HATÁRRÉTEGEK",
+          "chars": 63,
+          "images": 18
+        },
+        {
+          "page": 7,
+          "title": "Def.: határréteg leválás",
+          "chars": 42,
+          "images": 7
+        },
+        {
+          "page": 8,
+          "title": "Def.: határréteg leválás",
+          "chars": 42,
+          "images": 5
+        },
+        {
+          "page": 9,
+          "title": "Def.: határréteg, határréteg leválása",
+          "chars": 142,
+          "images": 8
+        },
+        {
+          "page": 10,
+          "title": "Módszerek a határréteg leválás megszüntetésére / elkerülésére :",
+          "chars": 729,
+          "images": 12
+        },
+        {
+          "page": 11,
+          "title": "9. Határrétegek",
+          "chars": 352,
+          "images": 3
+        }
+      ]
+    },
+    {
+      "file": "02_Elmelet/Eloadasok/BMEGEATARAM (S2026E130) eloadas.md",
+      "pages": 21,
+      "total_images": 141,
+      "slides": [
+        {
+          "page": 1,
+          "title": "10. Hidraulika",
+          "chars": 221,
+          "images": 3
+        },
+        {
+          "page": 2,
+          "title": "10. HIDRAULIKA",
+          "chars": 120,
+          "images": 15
+        },
+        {
+          "page": 3,
+          "title": "10. HIDRAULIKA",
+          "chars": 289,
+          "images": 29
+        },
+        {
+          "page": 4,
+          "title": "10. HIDRAULIKA",
+          "chars": 424,
+          "images": 11
+        },
+        {
+          "page": 5,
+          "title": "10. HIDRAULIKA",
+          "chars": 243,
+          "images": 13
+        },
+        {
+          "page": 6,
+          "title": "10. HIDRAULIKA",
+          "chars": 114,
+          "images": 6
+        },
+        {
+          "page": 7,
+          "title": "10. HIDRAULIKA",
+          "chars": 214,
+          "images": 6
+        },
+        {
+          "page": 8,
+          "title": "10. HIDRAULIKA",
+          "chars": 546,
+          "images": 3
+        },
+        {
+          "page": 9,
+          "title": "10. HIDRAULIKA",
+          "chars": 484,
+          "images": 2
+        },
+        {
+          "page": 10,
+          "title": "10. HIDRAULIKA",
+          "chars": 102,
+          "images": 3
+        },
+        {
+          "page": 11,
+          "title": "10. HIDRAULIKA",
+          "chars": 90,
+          "images": 2
+        },
+        {
+          "page": 12,
+          "title": "10. HIDRAULIKA",
+          "chars": 394,
+          "images": 2
+        },
+        {
+          "page": 13,
+          "title": "10. HIDRAULIKA",
+          "chars": 511,
+          "images": 2
+        },
+        {
+          "page": 14,
+          "title": "10. HIDRAULIKA",
+          "chars": 515,
+          "images": 4
+        },
+        {
+          "page": 15,
+          "title": "10. HIDRAULIKA",
+          "chars": 508,
+          "images": 2
+        },
+        {
+          "page": 16,
+          "title": "10. HIDRAULIKA",
+          "chars": 492,
+          "images": 2
+        },
+        {
+          "page": 17,
+          "title": "10. HIDRAULIKA",
+          "chars": 740,
+          "images": 5
+        },
+        {
+          "page": 18,
+          "title": "10. HIDRAULIKA",
+          "chars": 373,
+          "images": 10
+        },
+        {
+          "page": 19,
+          "title": "10. HIDRAULIKA",
+          "chars": 188,
+          "images": 8
+        },
+        {
+          "page": 20,
+          "title": "10. HIDRAULIKA",
+          "chars": 472,
+          "images": 10
+        },
+        {
+          "page": 21,
+          "title": "10. Hidraulika",
+          "chars": 344,
+          "images": 3
+        }
+      ]
+    },
+    {
+      "file": "02_Elmelet/Eloadasok/BMEGEATARAM (S2026E140) eloadas.md",
+      "pages": 42,
+      "total_images": 190,
+      "slides": [
+        {
+          "page": 1,
+          "title": "11. Áramlásba helyezett",
+          "chars": 336,
+          "images": 5
+        },
+        {
+          "page": 2,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 453,
+          "images": 3
+        },
+        {
+          "page": 3,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 381,
+          "images": 4
+        },
+        {
+          "page": 4,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 426,
+          "images": 8
+        },
+        {
+          "page": 5,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 363,
+          "images": 6
+        },
+        {
+          "page": 6,
+          "title": "Aerodinamikai erő (nyomáseloszlásból és súrlódásból)",
+          "chars": 493,
+          "images": 2
+        },
+        {
+          "page": 7,
+          "title": "11. AERODINAMIKA",
+          "chars": 330,
+          "images": 4
+        },
+        {
+          "page": 8,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 510,
+          "images": 2
+        },
+        {
+          "page": 9,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 511,
+          "images": 3
+        },
+        {
+          "page": 10,
+          "title": "11. AERODINAMIKA",
+          "chars": 63,
+          "images": 3
+        },
+        {
+          "page": 11,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 300,
+          "images": 5
+        },
+        {
+          "page": 12,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 163,
+          "images": 5
+        },
+        {
+          "page": 13,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 201,
+          "images": 4
+        },
+        {
+          "page": 14,
+          "title": "11. AERODINAMIKA",
+          "chars": 80,
+          "images": 3
+        },
+        {
+          "page": 15,
+          "title": "11. AERODINAMIKA",
+          "chars": 275,
+          "images": 4
+        },
+        {
+          "page": 16,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 364,
+          "images": 7
+        },
+        {
+          "page": 17,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 111,
+          "images": 5
+        },
+        {
+          "page": 18,
+          "title": "11. AERODINAMIKA",
+          "chars": 91,
+          "images": 5
+        },
+        {
+          "page": 19,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 95,
+          "images": 5
+        },
+        {
+          "page": 20,
+          "title": "11. AERODINAMIKA",
+          "chars": 140,
+          "images": 12
+        },
+        {
+          "page": 21,
+          "title": "11. AERODINAMIKA",
+          "chars": 126,
+          "images": 5
+        },
+        {
+          "page": 22,
+          "title": "11. AERODINAMIKA",
+          "chars": 610,
+          "images": 2
+        },
+        {
+          "page": 23,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 537,
+          "images": 4
+        },
+        {
+          "page": 24,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 432,
+          "images": 8
+        },
+        {
+          "page": 25,
+          "title": "11. AERODINAMIKA",
+          "chars": 478,
+          "images": 6
+        },
+        {
+          "page": 26,
+          "title": "11. AERODINAMIKA",
+          "chars": 165,
+          "images": 4
+        },
+        {
+          "page": 27,
+          "title": "Dr. Suda Jenő Miklós",
+          "chars": 226,
+          "images": 3
+        },
+        {
+          "page": 28,
+          "title": "11. AERODINAMIKA",
+          "chars": 82,
+          "images": 6
+        },
+        {
+          "page": 29,
+          "title": "11. AERODINAMIKA",
+          "chars": 82,
+          "images": 4
+        },
+        {
+          "page": 30,
+          "title": "11. AERODINAMIKA",
+          "chars": 285,
+          "images": 7
+        },
+        {
+          "page": 31,
+          "title": "11. AERODINAMIKA",
+          "chars": 213,
+          "images": 5
+        },
+        {
+          "page": 32,
+          "title": "11. AERODINAMIKA",
+          "chars": 116,
+          "images": 3
+        },
+        {
+          "page": 33,
+          "title": "11. AERODINAMIKA",
+          "chars": 122,
+          "images": 4
+        },
+        {
+          "page": 34,
+          "title": "Vehicle and Sport Aerodynamics (MSc)",
+          "chars": 175,
+          "images": 10
+        },
+        {
+          "page": 35,
+          "title": "11. AERODINAMIKA",
+          "chars": 101,
+          "images": 3
+        },
+        {
+          "page": 36,
+          "title": "11. AERODINAMIKA",
+          "chars": 96,
+          "images": 4
+        },
+        {
+          "page": 37,
+          "title": "11. AERODINAMIKA",
+          "chars": 135,
+          "images": 3
+        },
+        {
+          "page": 38,
+          "title": "11. AERODINAMIKA",
+          "chars": 135,
+          "images": 3
+        },
+        {
+          "page": 39,
+          "title": "11. AERODINAMIKA",
+          "chars": 55,
+          "images": 3
+        },
+        {
+          "page": 40,
+          "title": "11. Áramlásba helyezett",
+          "chars": 288,
+          "images": 4
+        },
+        {
+          "page": 41,
+          "title": "ÖSSZEFOGLALÁS",
+          "chars": 241,
+          "images": 2
+        },
+        {
+          "page": 42,
+          "title": "FÉLÉVES TANANYAG: ÖSSZEFOGLALÓ",
+          "chars": 513,
+          "images": 2
+        }
+      ]
+    }
+  ],
+  "practice_sheets": [
+    {
+      "file": "03_Gyakorlat/Gyakorlati_peldak/ARAMLASTAN_01gyak_2026o_peldak.md",
+      "pages": 12,
+      "total_images": 28,
+      "pages_info": [
+        {
+          "page": 1,
+          "title": "1.GYAKORLAT (1. oktatási hét) ÁRAMLÁSTAN BSc",
+          "chars": 1161,
+          "images": 5
+        },
+        {
+          "page": 2,
+          "title": "PÉLDA (közegjellemzők)",
+          "chars": 1081,
+          "images": 4
+        },
+        {
+          "page": 3,
+          "title": "PÉLDA (közegjellemzők)",
+          "chars": 1541,
+          "images": 1
+        },
+        {
+          "page": 4,
+          "title": "PÉLDA (közegjellemzők)",
+          "chars": 2667,
+          "images": 2
+        },
+        {
+          "page": 5,
+          "title": "PÉLDA (közegjellemzők)",
+          "chars": 2794,
+          "images": 2
+        },
+        {
+          "page": 6,
+          "title": "Cseppfolyós és légnemű közegek összehasonlítása",
+          "chars": 347,
+          "images": 1
+        },
+        {
+          "page": 7,
+          "title": "Folyadék reológiai görbék, viszkozitás hőmérséklet-függése",
+          "chars": 103,
+          "images": 3
+        },
+        {
+          "page": 8,
+          "title": "Matematikai bevezető",
+          "chars": 121,
+          "images": 2
+        },
+        {
+          "page": 9,
+          "title": "",
+          "chars": 0,
+          "images": 2
+        },
+        {
+          "page": 10,
+          "title": "Matematikai bevezető",
+          "chars": 104,
+          "images": 2
+        },
+        {
+          "page": 11,
+          "title": "",
+          "chars": 0,
+          "images": 2
+        },
+        {
+          "page": 12,
+          "title": "Matematikai bevezető",
+          "chars": 86,
+          "images": 2
+        }
+      ]
+    },
+    {
+      "file": "03_Gyakorlat/Gyakorlati_peldak/ARAMLASTAN_02gyak_2026o_peldak.md",
+      "pages": 8,
+      "total_images": 56,
+      "pages_info": [
+        {
+          "page": 1,
+          "title": "2.GYAKORLAT (2. oktatási hét) ÁRAMLÁSTAN BSc",
+          "chars": 117,
+          "images": 5
+        },
+        {
+          "page": 2,
+          "title": "PÉLDA (Newton-féle viszkozitási törvény)",
+          "chars": 1802,
+          "images": 2
+        },
+        {
+          "page": 3,
+          "title": "PÉLDA (Newton-féle viszkozitási törvény)",
+          "chars": 1443,
+          "images": 4
+        },
+        {
+          "page": 4,
+          "title": "PÉLDA (Newton-féle viszkozitási törvény)",
+          "chars": 1915,
+          "images": 6
+        },
+        {
+          "page": 5,
+          "title": "PÉLDA",
+          "chars": 2928,
+          "images": 4
+        },
+        {
+          "page": 6,
+          "title": "PÉLDA (Newton-féle viszkozitási törvény)",
+          "chars": 2726,
+          "images": 13
+        },
+        {
+          "page": 7,
+          "title": "PÉLDA (Newton-féle viszkozitási törvény)",
+          "chars": 1453,
+          "images": 10
+        },
+        {
+          "page": 8,
+          "title": "PÉLDA (Newton-féle viszkozitási törvény)",
+          "chars": 1858,
+          "images": 12
+        }
+      ]
+    },
+    {
+      "file": "03_Gyakorlat/Gyakorlati_peldak/ARAMLASTAN_03gyak_2026o_peldak.md",
+      "pages": 10,
+      "total_images": 71,
+      "pages_info": [
+        {
+          "page": 1,
+          "title": "3.GYAKORLAT (3. oktatási hét) ÁRAMLÁSTAN BSc",
+          "chars": 2437,
+          "images": 0
+        },
+        {
+          "page": 2,
+          "title": "A folytonosság tételének stacioner áramlásra felírt alakját kell használnunk. A kompresszor szívócső",
+          "chars": 2318,
+          "images": 0
+        },
+        {
+          "page": 3,
+          "title": "PÉLDA (folytonosság tétele)",
+          "chars": 1780,
+          "images": 5
+        },
+        {
+          "page": 4,
+          "title": "PÉLDA (folytonosság tétele)",
+          "chars": 1511,
+          "images": 7
+        },
+        {
+          "page": 5,
+          "title": "PÉLDA (folytonosság tétele)",
+          "chars": 1376,
+          "images": 9
+        },
+        {
+          "page": 6,
+          "title": "PÉLDA  (folytonosság tétele)",
+          "chars": 2510,
+          "images": 5
+        },
+        {
+          "page": 7,
+          "title": "PÉLDA (folytonosság tétele)",
+          "chars": 1638,
+          "images": 6
+        },
+        {
+          "page": 8,
+          "title": "FELADAT (folytonosság tétele)",
+          "chars": 2798,
+          "images": 12
+        },
+        {
+          "page": 9,
+          "title": "PÉLDA (folytonosság tétele)",
+          "chars": 2468,
+          "images": 21
+        },
+        {
+          "page": 10,
+          "title": "PÉLDA (folytonosság tétele)",
+          "chars": 1728,
+          "images": 6
+        }
+      ]
+    },
+    {
+      "file": "03_Gyakorlat/Gyakorlati_peldak/ARAMLASTAN_04gyak_2026o_peldak.md",
+      "pages": 11,
+      "total_images": 87,
+      "pages_info": [
+        {
+          "page": 1,
+          "title": "4.GYAKORLAT (4. oktatási hét) ÁRAMLÁSTAN BSc",
+          "chars": 2429,
+          "images": 15
+        },
+        {
+          "page": 2,
+          "title": "HOSSZÚ MEGOLDÁS:",
+          "chars": 3169,
+          "images": 0
+        },
+        {
+          "page": 3,
+          "title": "PÉLDA (hidrosztatika, csak nehézségi erőtér: gg)",
+          "chars": 2409,
+          "images": 16
+        },
+        {
+          "page": 4,
+          "title": "PÉLDA (hidrosztatika, csak nehézségi erőtér: gg)",
+          "chars": 2388,
+          "images": 12
+        },
+        {
+          "page": 5,
+          "title": "PÉLDA (hidrosztatika, nehézségi és tehetetlenségi erőtér együtt)",
+          "chars": 2744,
+          "images": 12
+        },
+        {
+          "page": 6,
+          "title": "PÉLDA (hidrosztatika, nehézségi és tehetetlenségi erőtér együtt)",
+          "chars": 985,
+          "images": 12
+        },
+        {
+          "page": 7,
+          "title": "PÉLDA (hidrosztatika: nehézségi és forgó erőtér együtt)",
+          "chars": 2318,
+          "images": 5
+        },
+        {
+          "page": 8,
+          "title": "𝜌+ 𝑈)",
+          "chars": 1108,
+          "images": 0
+        },
+        {
+          "page": 9,
+          "title": "PÉLDA (hidrosztatika: nehézségi és forgó erőtér együtt)",
+          "chars": 2789,
+          "images": 8
+        },
+        {
+          "page": 10,
+          "title": "közben a baloldali függőleges szárat pgőz=2000Pa nyomású telített gőz tölti ki, míg a",
+          "chars": 3037,
+          "images": 0
+        },
+        {
+          "page": 11,
+          "title": "PÉLDA (hidrosztatika: csak forgó erőtér, izoterm de lev≠áll.)",
+          "chars": 1839,
+          "images": 7
+        }
+      ]
+    },
+    {
+      "file": "03_Gyakorlat/Gyakorlati_peldak/ARAMLASTAN_05gyak_2026o_peldak.md",
+      "pages": 7,
+      "total_images": 34,
+      "pages_info": [
+        {
+          "page": 1,
+          "title": "5.GYAKORLAT (5. oktatási hét) ÁRAMLÁSTAN BSc",
+          "chars": 2541,
+          "images": 5
+        },
+        {
+          "page": 2,
+          "title": "PÉLDA (Bernoulli-egyenlet, ideális közeg stacioner áramlása,",
+          "chars": 1347,
+          "images": 6
+        },
+        {
+          "page": 3,
+          "title": "PÉLDA (Bernoulli-egyenlet, folytonosság tétele, ideális közeg",
+          "chars": 2465,
+          "images": 10
+        },
+        {
+          "page": 4,
+          "title": "PÉLDA (Bernoulli-egyenlet, ideális közeg stacioner áramlása)",
+          "chars": 2449,
+          "images": 2
+        },
+        {
+          "page": 5,
+          "title": "PÉLDA (Bernoulli-egyenlet alkalmazása stacioner áramlásra)",
+          "chars": 2240,
+          "images": 6
+        },
+        {
+          "page": 6,
+          "title": "PÉLDA (Bernoulli-egyenlet alkalmazása stacioner áramlásra)",
+          "chars": 2656,
+          "images": 5
+        },
+        {
+          "page": 7,
+          "title": "PÉLDA (térfogatáram számítás pontonkénti sebességméréssel)",
+          "chars": 1970,
+          "images": 0
+        }
+      ]
+    },
+    {
+      "file": "03_Gyakorlat/Gyakorlati_peldak/ARAMLASTAN_06gyak_2026o_peldak.md",
+      "pages": 9,
+      "total_images": 72,
+      "pages_info": [
+        {
+          "page": 1,
+          "title": "6.GYAKORLAT (6. oktatási hét) ÁRAMLÁSTAN BSc",
+          "chars": 2380,
+          "images": 10
+        },
+        {
+          "page": 2,
+          "title": "PÉLDA (Bernoulli-egyenlet relatív áramvonalon)",
+          "chars": 2130,
+          "images": 5
+        },
+        {
+          "page": 3,
+          "title": "PÉLDA (Bernoulli-egyenlet alkalmazása instacioner áramlásra)",
+          "chars": 2702,
+          "images": 6
+        },
+        {
+          "page": 4,
+          "title": "PÉLDA (Bernoulli-egyenlet alkalmazása instacioner áramlásra)",
+          "chars": 2096,
+          "images": 1
+        },
+        {
+          "page": 5,
+          "title": "PÉLDA (Bernoulli-egyenlet alkalmazása instacioner áramlásra)",
+          "chars": 3062,
+          "images": 1
+        },
+        {
+          "page": 6,
+          "title": "PÉLDA (Bernoulli-egyenlet alkalmazása instacioner áramlásra)",
+          "chars": 1594,
+          "images": 16
+        },
+        {
+          "page": 7,
+          "title": "PÉLDA (Bernoulli-egyenlet alkalmazása stacioner áramlásra)",
+          "chars": 2040,
+          "images": 16
+        },
+        {
+          "page": 8,
+          "title": "PÉLDA (Bernoulli-egyenlet alkalmazása instacioner áramlásra)",
+          "chars": 2351,
+          "images": 9
+        },
+        {
+          "page": 9,
+          "title": "PÉLDA (Bernoulli-egyenlet alkalmazása instacioner áramlásra)",
+          "chars": 2209,
+          "images": 8
+        }
+      ]
+    },
+    {
+      "file": "03_Gyakorlat/Gyakorlati_peldak/ARAMLASTAN_07gyak_2026o_peldak.md",
+      "pages": 13,
+      "total_images": 42,
+      "pages_info": [
+        {
+          "page": 1,
+          "title": "7.GYAKORLAT (7. oktatási hét) ÁRAMLÁSTAN BSc",
+          "chars": 2628,
+          "images": 7
+        },
+        {
+          "page": 2,
+          "title": "PÉLDA (Euler-egyenlet természetes koordinátarendszerben)",
+          "chars": 2054,
+          "images": 10
+        },
+        {
+          "page": 3,
+          "title": "PÉLDA (Euler-egyenlet természetes koordinátarendszerben)",
+          "chars": 1358,
+          "images": 11
+        },
+        {
+          "page": 4,
+          "title": "PÉLDA (áramlástani mérések: mennyiség (térfogatáram) mérése)",
+          "chars": 1970,
+          "images": 0
+        },
+        {
+          "page": 5,
+          "title": "A1) Nem kör keresztmetszet",
+          "chars": 2240,
+          "images": 0
+        },
+        {
+          "page": 6,
+          "title": "Célszerű lehet azon részeken sűríteni, ahol a sebesség nagymértékben változik (pl. falközeli áramlási",
+          "chars": 568,
+          "images": 2
+        },
+        {
+          "page": 7,
+          "title": "GYAKORLATI ALKALMAZÁSOK",
+          "chars": 26,
+          "images": 1
+        },
+        {
+          "page": 8,
+          "title": "A2) Kör keresztmetszeten (6-pont és 10-pont módszerek)",
+          "chars": 1990,
+          "images": 2
+        },
+        {
+          "page": 9,
+          "title": "6-pont módszer: Az elv azonos: itt egy adott átmérő mentén a 6db mérési pont felvétele úgy történik,",
+          "chars": 767,
+          "images": 1
+        },
+        {
+          "page": 10,
+          "title": "B)Szűkítőelemes térfogatáram mérési módszer",
+          "chars": 1495,
+          "images": 3
+        },
+        {
+          "page": 11,
+          "title": "B2) Átfolyó mérőperem",
+          "chars": 882,
+          "images": 2
+        },
+        {
+          "page": 12,
+          "title": "B3) Beszívó mérőperem",
+          "chars": 1507,
+          "images": 3
+        },
+        {
+          "page": 13,
+          "title": "ELŐNYÖK („+”) és HÁTRÁNYOK („-”)",
+          "chars": 788,
+          "images": 0
+        }
+      ]
+    },
+    {
+      "file": "03_Gyakorlat/Gyakorlati_peldak/ARAMLASTAN_08gyak_2026o_peldak.md",
+      "pages": 7,
+      "total_images": 34,
+      "pages_info": [
+        {
+          "page": 1,
+          "title": "8.GYAKORLAT (8. oktatási hét) ÁRAMLÁSTAN BSc",
+          "chars": 1901,
+          "images": 8
+        },
+        {
+          "page": 2,
+          "title": "PÉLDA (izoterm atmoszféra) g=9,81N/kg",
+          "chars": 2196,
+          "images": 8
+        },
+        {
+          "page": 3,
+          "title": "PÉLDA(izoterm atmoszféra) g=9,81N/kg",
+          "chars": 2855,
+          "images": 7
+        },
+        {
+          "page": 4,
+          "title": "PÉLDA (izoterm atmoszféra) g=9,81N/kg",
+          "chars": 2563,
+          "images": 2
+        },
+        {
+          "page": 5,
+          "title": "PÉLDA (izoterm atmoszféra) g=9,81N/kg",
+          "chars": 2326,
+          "images": 0
+        },
+        {
+          "page": 6,
+          "title": "PÉLDA (izoterm atmoszféra) g=9,81N/kg",
+          "chars": 2350,
+          "images": 4
+        },
+        {
+          "page": 7,
+          "title": "PÉLDA (izoterm atmoszféra) g=9,81N/kg",
+          "chars": 3463,
+          "images": 5
+        }
+      ]
+    },
+    {
+      "file": "03_Gyakorlat/Gyakorlati_peldak/ARAMLASTAN_09-10gyak_2026o_peldak.md",
+      "pages": 15,
+      "total_images": 135,
+      "pages_info": [
+        {
+          "page": 1,
+          "title": "9.+10. GYAKORLAT (9.+10. hét) ÁRAMLÁSTAN BSc",
+          "chars": 3055,
+          "images": 9
+        },
+        {
+          "page": 2,
+          "title": "PÉLDA (impulzustétel)",
+          "chars": 2208,
+          "images": 19
+        },
+        {
+          "page": 3,
+          "title": "PÉLDA (impulzustétel)",
+          "chars": 1563,
+          "images": 11
+        },
+        {
+          "page": 4,
+          "title": "PÉLDA (impulzustétel)",
+          "chars": 2495,
+          "images": 18
+        },
+        {
+          "page": 5,
+          "title": "PÉLDA (impulzustétel)",
+          "chars": 261,
+          "images": 1
+        },
+        {
+          "page": 6,
+          "title": "PÉLDA (impulzustétel)",
+          "chars": 2194,
+          "images": 11
+        },
+        {
+          "page": 7,
+          "title": "PÉLDA (impulzustétel)",
+          "chars": 2001,
+          "images": 5
+        },
+        {
+          "page": 8,
+          "title": "PÉLDA (impulzustétel)",
+          "chars": 1592,
+          "images": 5
+        },
+        {
+          "page": 9,
+          "title": "PÉLDA (impulzustétel, további gyakorlásként)",
+          "chars": 2341,
+          "images": 13
+        },
+        {
+          "page": 10,
+          "title": "PÉLDA (impulzustétel, további gyakorlásként)",
+          "chars": 1074,
+          "images": 4
+        },
+        {
+          "page": 11,
+          "title": "PÉLDA (impulzustétel)",
+          "chars": 2880,
+          "images": 6
+        },
+        {
+          "page": 12,
+          "title": "PÉLDA (impulzustétel ≠állandó áramlás esetén p kiszámítására)",
+          "chars": 2397,
+          "images": 4
+        },
+        {
+          "page": 13,
+          "title": "PÉLDA (impulzustétel)",
+          "chars": 2470,
+          "images": 21
+        },
+        {
+          "page": 14,
+          "title": "PÉLDA (impulzustétel",
+          "chars": 2085,
+          "images": 8
+        },
+        {
+          "page": 15,
+          "title": "PÉLDA (Impulzustétel",
+          "chars": 896,
+          "images": 0
+        }
+      ]
+    },
+    {
+      "file": "03_Gyakorlat/Gyakorlati_peldak/ARAMLASTAN_12-13gyak_2026o_peldak.md",
+      "pages": 14,
+      "total_images": 33,
+      "pages_info": [
+        {
+          "page": 1,
+          "title": "12.+13. GYAKORLAT (12.+13. oktatási hetek)",
+          "chars": 2731,
+          "images": 0
+        },
+        {
+          "page": 2,
+          "title": "A csősúrlódási tényező",
+          "chars": 395,
+          "images": 1
+        },
+        {
+          "page": 3,
+          "title": "1.PÉLDA (HIDRAULIKA)",
+          "chars": 3034,
+          "images": 7
+        },
+        {
+          "page": 4,
+          "title": "2.PÉLDA (HIDRAULIKA)",
+          "chars": 2837,
+          "images": 1
+        },
+        {
+          "page": 5,
+          "title": "3.PÉLDA (HIDRAULIKA)",
+          "chars": 1912,
+          "images": 7
+        },
+        {
+          "page": 6,
+          "title": "4.PÉLDA (HIDRAULIKA)",
+          "chars": 1554,
+          "images": 0
+        },
+        {
+          "page": 7,
+          "title": "5.PÉLDA (HIDRAULIKA)",
+          "chars": 2083,
+          "images": 6
+        },
+        {
+          "page": 8,
+          "title": "6.PÉLDA (HIDRAULIKA)",
+          "chars": 1871,
+          "images": 1
+        },
+        {
+          "page": 9,
+          "title": "7.PÉLDA (HIDRAULIKA)",
+          "chars": 1463,
+          "images": 1
+        },
+        {
+          "page": 10,
+          "title": "HIDRAULIKA – az iteráció menete",
+          "chars": 2686,
+          "images": 1
+        },
+        {
+          "page": 11,
+          "title": "v𝑐𝑠ő = √",
+          "chars": 1181,
+          "images": 0
+        },
+        {
+          "page": 12,
+          "title": "9.PÉLDA (HIDRAULIKA -nem kör keresztmetszetű vezeték)",
+          "chars": 1853,
+          "images": 0
+        },
+        {
+          "page": 13,
+          "title": "A B) csoport esetén a Moody-diagramból leolvasással kapott csősúrlódási tényezője: 𝜆𝑡𝑢𝑟𝑏≈0,015,",
+          "chars": 589,
+          "images": 1
+        },
+        {
+          "page": 14,
+          "title": "10.PÉLDA (HIDRAULIKA) -nem kör keresztmetszetű vezeték",
+          "chars": 1893,
+          "images": 7
+        }
+      ]
+    },
+    {
+      "file": "03_Gyakorlat/Gyakorlati_peldak/ARAMLASTAN_14gyak_2026o_peldak.md",
+      "pages": 10,
+      "total_images": 23,
+      "pages_info": [
+        {
+          "page": 1,
+          "title": "14. GYAKORLAT (14. hét) ÁRAMLÁSTAN BSc",
+          "chars": 2006,
+          "images": 1
+        },
+        {
+          "page": 2,
+          "title": "2.PÉLDA (ÁRAMLÁSOK HASONLÓSÁGA + AERODINAMIKA)",
+          "chars": 1963,
+          "images": 1
+        },
+        {
+          "page": 3,
+          "title": "3.PÉLDA (AERODINAMIKA)",
+          "chars": 1965,
+          "images": 2
+        },
+        {
+          "page": 4,
+          "title": "4.PÉLDA (AERODINAMIKA)",
+          "chars": 1736,
+          "images": 2
+        },
+        {
+          "page": 5,
+          "title": "5.PÉLDA (AERODINAMIKA)",
+          "chars": 1869,
+          "images": 4
+        },
+        {
+          "page": 6,
+          "title": "6.PÉLDA (AERODINAMIKA)",
+          "chars": 1232,
+          "images": 1
+        },
+        {
+          "page": 7,
+          "title": "7.PÉLDA (AERODINAMIKA - SÍKLAP)",
+          "chars": 2495,
+          "images": 2
+        },
+        {
+          "page": 8,
+          "title": "Tájékoztatásul ábrázoltuk a jelen példa adataival a lamináris ill. turbulens határréteg",
+          "chars": 273,
+          "images": 3
+        },
+        {
+          "page": 9,
+          "title": "+PÉLDA (AERODINAMIKA, otthoni gyakorláshoz)",
+          "chars": 3516,
+          "images": 5
+        },
+        {
+          "page": 10,
+          "title": "+PÉLDA (AERODINAMIKA, otthoni gyakorláshoz)",
+          "chars": 3103,
+          "images": 2
+        }
+      ]
+    }
+  ]
+}

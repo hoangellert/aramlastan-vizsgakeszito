@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="hu" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Áramlástan (BMEGEÁTBM21) – Vizsgafelkészítő</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Mobil top bar -->
+  <div class="mobile-topbar">
+    <button class="btn btn-secondary small" id="mobileMenuBtn">☰ Menü</button>
+    <div style="font-weight:700; font-size:0.95rem;">Áramlástan Vizsgafelkészítő</div>
+  </div>
+
+  <div class="app-shell" id="appShell">
+    <aside class="sidebar" id="sidebar">
+      <div class="brand">
+        <div class="brand-icon" aria-hidden="true">≈</div>
+        <div>
+          <div class="brand-title">Áramlástan</div>
+          <div class="brand-sub">BMEGEÁTBM21 · 2026-27-I</div>
+        </div>
+      </div>
+
+      <nav class="nav" aria-label="Főmenü">
+        <button class="nav-btn active" data-view="dashboard">
+          <span class="nav-icon">◈</span> Áttekintés
+        </button>
+        <button class="nav-btn" data-view="topics">
+          <span class="nav-icon">☰</span> 17 Szóbeli tétel
+        </button>
+        <button class="nav-btn" data-view="flashcards">
+          <span class="nav-icon">◫</span> Villámkártyák
+        </button>
+        <button class="nav-btn" data-view="quiz">
+          <span class="nav-icon">?</span> Gyors kvíz
+        </button>
+        <button class="nav-btn" data-view="exams">
+          <span class="nav-icon">▤</span> Vizsgaelemzés &amp; sorok
+        </button>
+        <button class="nav-btn" data-view="pareto">
+          <span class="nav-icon">★</span> 80/20 Tréning
+        </button>
+      </nav>
+
+      <div class="pomodoro-widget" id="pomodoroWidget">
+        <div class="pomodoro-header">
+          <span>Pomodoro Fókusz</span>
+          <span id="pomodoroTime" class="mono">25:00</span>
+        </div>
+        <div class="pomodoro-controls">
+          <button class="btn btn-ghost small" id="pomodoroStartBtn">Start</button>
+          <button class="btn btn-ghost small" id="pomodoroResetBtn">Reset</button>
+          <span class="muted small" id="pomodoroStreak">Napi: 0</span>
+        </div>
+      </div>
+
+      <div class="sidebar-progress">
+        <div class="progress-label">
+          <span>Felkészültség</span>
+          <strong id="sidebarProgressPct">0%</strong>
+        </div>
+        <div class="progress-track">
+          <div class="progress-fill" id="sidebarProgressBar" style="width:0%"></div>
+        </div>
+        <div class="progress-meta" id="sidebarProgressMeta">0 / 17 tétel elsajátítva</div>
+      </div>
+
+      <div class="sidebar-footer">
+        <button class="theme-toggle" id="themeToggle" type="button">
+          <span id="themeIcon">☀</span> <span id="themeLabel">Világos téma</span>
+        </button>
+        <button class="btn btn-secondary small" id="helpModalBtn" style="margin-top:8px; width:100%;">? Súgó &amp; Útmutató</button>
+      </div>
+    </aside>
+
+    <!-- HELP MODAL -->
+    <div id="helpModal" aria-hidden="true" style="display:none; align-items:center; justify-content:center; position:fixed; inset:0; z-index:999; background:rgba(0,0,0,0.6);">
+      <div class="card" style="max-width:650px; width:90%; max-height:85vh; overflow-y:auto; position:relative;">
+        <div class="card-head">
+          <h2>Kontextusfüggő Súgó (UserHelp)</h2>
+          <button class="btn btn-ghost small" id="helpModalClose">✕ Bezárás</button>
+        </div>
+        <div class="chip-group" id="helpTabs" style="margin-bottom:14px; gap:6px;">
+          <button class="chip active" data-helptab="dashboard">Áttekintés</button>
+          <button class="chip" data-helptab="topics">Tételek</button>
+          <button class="chip" data-helptab="flashcards">Villámkártyák</button>
+          <button class="chip" data-helptab="quiz">Kvíz</button>
+          <button class="chip" data-helptab="exams">Vizsgák</button>
+          <button class="chip" data-helptab="pareto">80/20</button>
+        </div>
+        <div id="helpContentBody"></div>
+      </div>
+    </div>
+
+    <main class="main">
+      <!-- DASHBOARD -->
+      <section class="view active" id="view-dashboard">
+        <header class="page-header">
+          <div>
+            <h1>Vizsgafelkészítő Központ</h1>
+            <p class="muted">17 hivatalos szóbeli tétel, 6 kötelező levezetés, 31 korábbi vizsgasor és 25 fakZH alapján előszűrt tudásbázis.</p>
+          </div>
+        </header>
+
+        <div class="stats-grid" id="dashboardStats"></div>
+
+        <div class="two-col">
+          <div class="card">
+            <div class="card-head">
+              <h2>Kötelező levezetések</h2>
+              <span class="badge badge-danger">Hiánya = &lt;40%</span>
+            </div>
+            <p class="muted small">A hivatalos pontszámítás szerint az alábbi tételekben a levezetés hiánya automatikusan sikertelen szóbeli vizsgát eredményez.</p>
+            <div class="list-stack" id="derivationList"></div>
+          </div>
+
+          <div class="card">
+            <div class="card-head">
+              <h2>Vizsgaszabályok dióhéjban</h2>
+              <span class="badge">2026 ősz</span>
+            </div>
+            <ul class="rules-list">
+              <li><strong>Írásbeli:</strong> min. 28 / max. 70 pont (min. 40%).</li>
+              <li><strong>Szóbeli:</strong> min. 4 / max. 10 pont (min. 40%, kötelező, 1 tétel, max. 15 perc felkészülés).</li>
+              <li><strong>Mérés (labor):</strong> min. 8 / max. 20 pont.</li>
+              <li><strong>Pluszpontok (sikeres vizsga után):</strong> fakZH max. +15p, gyakorlati plusz max. +10p.</li>
+              <li><strong>Ponthatárok:</strong> 40–54 (2), 55–69 (3), 70–84 (4), 85+ (5).</li>
+              <li><strong>Megajánlott jegy:</strong> 70–84 jó (4), 85+ jeles (5) félévközi összpontból.</li>
+            </ul>
+            <div class="card-actions">
+              <button class="btn btn-primary" data-goto="topics">Tételek átnézése</button>
+              <button class="btn btn-secondary" data-goto="flashcards">Villámkártyák indítása</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-head">
+            <h2>Leggyakrabban előforduló témák</h2>
+            <button class="btn btn-ghost small" data-goto="exams">Teljes elemzés →</button>
+          </div>
+          <div id="dashboardTopTopics" class="bar-chart"></div>
+        </div>
+      </section>
+
+      <!-- TOPICS -->
+      <section class="view" id="view-topics">
+        <header class="page-header">
+          <div>
+            <h1>17 Szóbeli Vizsgatétel</h1>
+            <p class="muted">Válassz egy tételt a bal oldali listából. A tudásszintet a böngésződ automatikusan elmenti.</p>
+          </div>
+        </header>
+
+        <div class="toolbar">
+          <input type="search" id="topicSearch" class="search-input" placeholder="Keresés tételcímben, fogalomban, képletben..." />
+          <div class="chip-group" id="topicFilters">
+            <button class="chip active" data-filter="all">Mind (17)</button>
+            <button class="chip" data-filter="derivation">Kötelező levezetés (6)</button>
+            <button class="chip" data-filter="high">Gyakori vizsgatéma</button>
+            <button class="chip" data-filter="review">Ismétlendő</button>
+            <button class="chip" data-filter="mastered">Tudom</button>
+          </div>
+          <button class="btn btn-secondary small" id="topicOrderRoadmapBtn" title="Javasolt tanulási sorrend">Útiterv rendezés</button>
+        </div>
+
+        <div class="topics-layout">
+          <div class="topics-list" id="topicsList"></div>
+          <article class="topic-detail card" id="topicDetail"></article>
+        </div>
+      </section>
+
+      <!-- FLASHCARDS -->
+      <section class="view" id="view-flashcards">
+        <header class="page-header">
+          <div>
+            <h1>Villámkártyák</h1>
+            <p class="muted">Kattints a kártyára (vagy nyomj <kbd>Space</kbd>-t) a válasz megfordításához. Használd a <kbd>←</kbd> / <kbd>→</kbd> nyilakat a lapozáshoz.</p>
+          </div>
+        </header>
+
+        <div class="toolbar">
+          <select id="fcTopicSelect" class="select-input">
+            <option value="all">Összes tétel kártyái</option>
+            <option value="derivation">Csak kötelező levezetések</option>
+            <option value="review">Ismétlendő tételek</option>
+            <option value="due">Ma esedékes (Spaced Repetition)</option>
+          </select>
+          <button class="btn btn-secondary" id="fcShuffleBtn">Keverés</button>
+          <span class="muted small" id="fcCounter">0 / 0</span>
+        </div>
+
+        <div class="flashcard-stage">
+          <div class="flashcard" id="flashcard" tabindex="0" role="button" aria-label="Villámkártya megfordítása">
+            <div class="flashcard-inner">
+              <div class="flashcard-face flashcard-front">
+                <span class="fc-tag" id="fcFrontTag">Kérdés</span>
+                <div class="fc-text" id="fcFrontText"></div>
+                <span class="fc-hint">Kattints a válaszhoz</span>
+              </div>
+              <div class="flashcard-face flashcard-back">
+                <span class="fc-tag">Válasz</span>
+                <div class="fc-text" id="fcBackText"></div>
+                <span class="fc-hint" id="fcBackMeta"></span>
+              </div>
+            </div>
+          </div>
+
+          <div class="fc-sr-actions" id="fcSrActions" style="display:none; margin-top: 12px; gap: 8px; justify-content: center;">
+            <button class="btn btn-outline-warn" id="fcSrAgainBtn">Nem ment (1 nap)</button>
+            <button class="btn btn-primary" id="fcSrGoodBtn">Tudtam (3 nap)</button>
+          </div>
+
+          <div class="fc-controls">
+            <button class="btn btn-secondary" id="fcPrevBtn">← Előző</button>
+            <button class="btn btn-outline-warn" id="fcMarkReviewBtn">Ismétlésre jelöl</button>
+            <button class="btn btn-primary" id="fcNextBtn">Következő →</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- QUIZ -->
+      <section class="view" id="view-quiz">
+        <header class="page-header">
+          <div>
+            <h1>Gyors kvíz &amp; Önellenőrzés</h1>
+            <p class="muted">Teszteld a definíciók, feltételek és tételek felismerését 10 véletlenszerű kérdéssel.</p>
+          </div>
+        </header>
+
+        <div class="quiz-box card" id="quizBox"></div>
+      </section>
+
+      <!-- EXAMS -->
+      <section class="view" id="view-exams">
+        <header class="page-header">
+          <div>
+            <h1>Vizsgaelemzés &amp; Korábbi sorok</h1>
+            <p class="muted">31 korábbi minta vizsgasor és 25 fakZH automatikus témakör-térképezése. Kattints bármelyik sorra a helyi PDF megnyitásához.</p>
+          </div>
+        </header>
+
+        <div class="card">
+          <div class="toolbar" id="examTimerToolbar" style="background:var(--bg-soft); padding: 12px; border-radius: 10px; margin-bottom: 16px; display: flex; align-items: center; gap: 14px; flex-wrap: wrap;">
+            <div style="font-weight:700;">Vizsgaszimuláció időzítő:</div>
+            <button class="btn btn-secondary small" id="timerOralBtn">Szóbeli (15p)</button>
+            <button class="btn btn-secondary small" id="timerWrittenBtn">Írásbeli (90p)</button>
+            <span class="mono" id="examTimerDisplay" style="font-size: 1.2rem; font-weight:700; margin-left:auto;">00:00</span>
+            <button class="btn btn-primary small" id="examTimerStartBtn">Indítás</button>
+            <button class="btn btn-ghost small" id="examTimerResetBtn">Nullázás</button>
+          </div>
+          <div class="card-head">
+            <h2>Témakörök előfordulási gyakorisága</h2>
+            <span class="muted small">Kék: vizsgasor (/31) · Türkiz: fakZH (/25)</span>
+          </div>
+          <div id="examsBarChart" class="bar-chart"></div>
+        </div>
+
+        <div class="card">
+          <div class="toolbar">
+            <select id="examKindFilter" class="select-input">
+              <option value="all">Mind (vizsgasor + fakZH)</option>
+              <option value="vizsga">Csak minta vizsgasorok</option>
+              <option value="fakzh">Csak fakZH-k</option>
+            </select>
+            <select id="examYearFilter" class="select-input">
+              <option value="all">Minden év</option>
+            </select>
+            <select id="examTopicFilter" class="select-input">
+              <option value="all">Minden témakör</option>
+            </select>
+            <span class="muted small" id="examCountLabel"></span>
+          </div>
+          <div class="table-wrap">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th>Típus</th>
+                  <th>Év</th>
+                  <th>Dokumentum</th>
+                  <th>Oldal</th>
+                  <th>Témakörök</th>
+                  <th>Megnyitás</th>
+                </tr>
+              </thead>
+              <tbody id="examsTableBody"></tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- 80/20 PARETO TRÉNING -->
+      <section class="view" id="view-pareto">
+        <div class="view-header">
+          <h1>80/20 Pareto Vizsgatréning</h1>
+          <p class="subtitle">Interaktív, feladattípus-alapú felkészülés a maximális pont/idő arányért</p>
+        </div>
+        <div id="paretoContent"></div>
+      </section>
+    </main>
+  </div>
+
+  <!-- Lightbox modal ábrákhoz -->
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button class="lightbox-close" id="lightboxClose" aria-label="Bezárás">×</button>
+    <img id="lightboxImg" src="" alt="" />
+    <div class="lightbox-caption" id="lightboxCaption"></div>
+  </div>
+
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
+  <script src="data/kb_bundle.js"></script>
+  <script src="data/pareto_data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

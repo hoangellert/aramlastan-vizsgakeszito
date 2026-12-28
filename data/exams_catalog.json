@@ -1,0 +1,1208 @@
+{
+  "summary": {
+    "past_exams_count": 31,
+    "fakzh_count": 25,
+    "boilerplate_lines_removed": 40
+  },
+  "topic_ranking": [
+    {
+      "id": 5,
+      "title": "Hidrosztatika alapegyenlete és erőterek",
+      "requires_derivation": false,
+      "exam_docs": 31,
+      "fakzh_docs": 25,
+      "total": 56
+    },
+    {
+      "id": 16,
+      "title": "Csősúrlódási tényező, Moody-diagram, egyenértékű átmérő",
+      "requires_derivation": false,
+      "exam_docs": 31,
+      "fakzh_docs": 25,
+      "total": 56
+    },
+    {
+      "id": 3,
+      "title": "Folytonosság (kontinuitás) tétele",
+      "requires_derivation": true,
+      "exam_docs": 31,
+      "fakzh_docs": 24,
+      "total": 55
+    },
+    {
+      "id": 2,
+      "title": "Lagrange- és Euler-leírás, gyorsulás, áramlástani fogalmak",
+      "requires_derivation": false,
+      "exam_docs": 29,
+      "fakzh_docs": 25,
+      "total": 54
+    },
+    {
+      "id": 17,
+      "title": "Aerodinamikai erők, erőtényezők, siklószám",
+      "requires_derivation": false,
+      "exam_docs": 31,
+      "fakzh_docs": 23,
+      "total": 54
+    },
+    {
+      "id": 7,
+      "title": "Bernoulli-egyenlet (stacioner és instacioner)",
+      "requires_derivation": true,
+      "exam_docs": 27,
+      "fakzh_docs": 25,
+      "total": 52
+    },
+    {
+      "id": 11,
+      "title": "Borda-Carnot hirtelen keresztmetszet-növekedés",
+      "requires_derivation": true,
+      "exam_docs": 25,
+      "fakzh_docs": 21,
+      "total": 46
+    },
+    {
+      "id": 9,
+      "title": "Impulzustétel általános integrál alakja",
+      "requires_derivation": false,
+      "exam_docs": 31,
+      "fakzh_docs": 14,
+      "total": 45
+    },
+    {
+      "id": 15,
+      "title": "Veszteséges (kibővített) Bernoulli-egyenlet és veszteségtényező",
+      "requires_derivation": false,
+      "exam_docs": 29,
+      "fakzh_docs": 15,
+      "total": 44
+    },
+    {
+      "id": 1,
+      "title": "Ideális és valós folyadékok, Newton viszkozitási törvénye",
+      "requires_derivation": false,
+      "exam_docs": 9,
+      "fakzh_docs": 17,
+      "total": 26
+    },
+    {
+      "id": 14,
+      "title": "Határréteg-áramlás és határréteg leválás",
+      "requires_derivation": false,
+      "exam_docs": 9,
+      "fakzh_docs": 15,
+      "total": 24
+    },
+    {
+      "id": 4,
+      "title": "Euler-egyenlet és természetes koordináta-rendszer",
+      "requires_derivation": true,
+      "exam_docs": 1,
+      "fakzh_docs": 17,
+      "total": 18
+    },
+    {
+      "id": 6,
+      "title": "Légköri nyomás magasság szerinti változása",
+      "requires_derivation": true,
+      "exam_docs": 4,
+      "fakzh_docs": 13,
+      "total": 17
+    },
+    {
+      "id": 13,
+      "title": "Navier-Stokes dimenziótlanítása és hasonlóság",
+      "requires_derivation": false,
+      "exam_docs": 7,
+      "fakzh_docs": 6,
+      "total": 13
+    },
+    {
+      "id": 12,
+      "title": "Valós közeg mozgásegyenlete és Navier-Stokes egyenlet",
+      "requires_derivation": false,
+      "exam_docs": 1,
+      "fakzh_docs": 10,
+      "total": 11
+    },
+    {
+      "id": 8,
+      "title": "Örvénytételek (Thomson/Kelvin, Helmholtz I. és II.)",
+      "requires_derivation": false,
+      "exam_docs": 0,
+      "fakzh_docs": 8,
+      "total": 8
+    },
+    {
+      "id": 10,
+      "title": "Légcsavar sugárelmélete és szélturbina (Betz)",
+      "requires_derivation": true,
+      "exam_docs": 1,
+      "fakzh_docs": 5,
+      "total": 6
+    }
+  ],
+  "items": [
+    {
+      "kind": "vizsga",
+      "title": "vzh BMEGEÁTARAM 20261217",
+      "year": "2026",
+      "pages": 8,
+      "images": 13,
+      "pdf_path": "tananyagok/05_Vizsga/Korabbi_minta_vizsgasorok/2026/vzh_BMEGEÁTARAM_20261217.pdf",
+      "md_path": "extracted/05_Vizsga/Korabbi_minta_vizsgasorok/2026/vzh_BMEGEÁTARAM_20261217.md",
+      "topic_ids": [
+        17,
+        16,
+        5,
+        15,
+        3,
+        2,
+        11,
+        1
+      ]
+    },
+    {
+      "kind": "vizsga",
+      "title": "vzh BMEGEÁTARAM 20260625",
+      "year": "2026",
+      "pages": 6,
+      "images": 55,
+      "pdf_path": "tananyagok/05_Vizsga/Korabbi_minta_vizsgasorok/2026/vzh_BMEGEÁTARAM_20260625.pdf",
+      "md_path": "extracted/05_Vizsga/Korabbi_minta_vizsgasorok/2026/vzh_BMEGEÁTARAM_20260625.md",
+      "topic_ids": [
+        17,
+        16,
+        15,
+        7,
+        2,
+        3,
+        5,
+        11
+      ]
+    },
+    {
+      "kind": "vizsga",
+      "title": "vzh BMEGEÁTARAM 20260618",
+      "year": "2026",
+      "pages": 6,
+      "images": 51,
+      "pdf_path": "tananyagok/05_Vizsga/Korabbi_minta_vizsgasorok/2026/vzh_BMEGEÁTARAM_20260618.pdf",
+      "md_path": "extracted/05_Vizsga/Korabbi_minta_vizsgasorok/2026/vzh_BMEGEÁTARAM_20260618.md",
+      "topic_ids": [
+        17,
+        16,
+        9,
+        15,
+        2,
+        3,
+        5,
+        11
+      ]
+    },
+    {
+      "kind": "vizsga",
+      "title": "vzh BMEGEÁTARAM 20260611",
+      "year": "2026",
+      "pages": 6,
+      "images": 53,
+      "pdf_path": "tananyagok/05_Vizsga/Korabbi_minta_vizsgasorok/2026/vzh_BMEGEÁTARAM_20260611.pdf",
+      "md_path": "extracted/05_Vizsga/Korabbi_minta_vizsgasorok/2026/vzh_BMEGEÁTARAM_20260611.md",
+      "topic_ids": [
+        17,
+        15,
+        5,
+        16,
+        2,
+        3,
+        7,
+        11
+      ]
+    },
+    {
+      "kind": "vizsga",
+      "title": "vzh BMEGEÁTARAM 20260604",
+      "year": "2026",
+      "pages": 6,
+      "images": 44,
+      "pdf_path": "tananyagok/05_Vizsga/Korabbi_minta_vizsgasorok/2026/vzh_BMEGEÁTARAM_20260604.pdf",
+      "md_path": "extracted/05_Vizsga/Korabbi_minta_vizsgasorok/2026/vzh_BMEGEÁTARAM_20260604.md",
+      "topic_ids": [
+        17,
+        15,
+        7,
+        5,
+        3,
+        16,
+        2,
+        11
+      ]
+    },
+    {
+      "kind": "vizsga",
+      "title": "vzh BMEGEÁTARAM 20260129",
+      "year": "2026",
+      "pages": 6,
+      "images": 39,
+      "pdf_path": "tananyagok/05_Vizsga/Korabbi_minta_vizsgasorok/2026/vzh_BMEGEÁTARAM_20260129.pdf",
+      "md_path": "extracted/05_Vizsga/Korabbi_minta_vizsgasorok/2026/vzh_BMEGEÁTARAM_20260129.md",
+      "topic_ids": [
+        17,
+        15,
+        5,
+        16,
+        7,
+        2,
+        3,
+        11
+      ]
+    },
+    {
+      "kind": "vizsga",
+      "title": "vzh BMEGEÁTARAM 20260122",
+      "year": "2026",
+      "pages": 6,
+      "images": 41,
+      "pdf_path": "tananyagok/05_Vizsga/Korabbi_minta_vizsgasorok/2026/vzh_BMEGEÁTARAM_20260122.pdf",
+      "md_path": "extracted/05_Vizsga/Korabbi_minta_vizsgasorok/2026/vzh_BMEGEÁTARAM_20260122.md",
+      "topic_ids": [
+        17,
+        7,
+        15,
+        16,
+        3,
+        5,
+        2,
+        11
+      ]
+    },
+    {
+      "kind": "vizsga",
+      "title": "vzh BMEGEÁTARAM 20260115",
+      "year": "2026",
+      "pages": 6,
+      "images": 42,
+      "pdf_path": "tananyagok/05_Vizsga/Korabbi_minta_vizsgasorok/2026/vzh_BMEGEÁTARAM_20260115.pdf",
+      "md_path": "extracted/05_Vizsga/Korabbi_minta_vizsgasorok/2026/vzh_BMEGEÁTARAM_20260115.md",
+      "topic_ids": [
+        17,
+        15,
+        16,
+        7,
+        9,
+        2,
+        3,
+        5
+      ]
+    },
+    {
+      "kind": "vizsga",
+      "title": "vzh BMEGEÁTARAM 20260108",
+      "year": "2026",
+      "pages": 6,
+      "images": 58,
+      "pdf_path": "tananyagok/05_Vizsga/Korabbi_minta_vizsgasorok/2026/vzh_BMEGEÁTARAM_20260108.pdf",
+      "md_path": "extracted/05_Vizsga/Korabbi_minta_vizsgasorok/2026/vzh_BMEGEÁTARAM_20260108.md",
+      "topic_ids": [
+        17,
+        15,
+        16,
+        13,
+        3,
+        7,
+        2,
+        5
+      ]
+    },
+    {
+      "kind": "fakzh",
+      "title": "BMEGEATARAM 2fakZH-M 20261214",
+      "year": "2026",
+      "pages": 5,
+      "images": 30,
+      "pdf_path": "tananyagok/06_Fakultativ_ZH/2026-2027-I/BMEGEATARAM_2fakZH-M_20261214.pdf",
+      "md_path": "extracted/06_Fakultativ_ZH/2026-2027-I/BMEGEATARAM_2fakZH-M_20261214.md",
+      "topic_ids": [
+        17,
+        9,
+        16,
+        15,
+        4,
+        11,
+        13,
+        2
+      ]
+    },
+    {
+      "kind": "fakzh",
+      "title": "BMEGEATARAM 1fakZH-M 20261030",
+      "year": "2026",
+      "pages": 6,
+      "images": 47,
+      "pdf_path": "tananyagok/06_Fakultativ_ZH/2026-2027-I/BMEGEATARAM_1fakZH-M_20261030.pdf",
+      "md_path": "extracted/06_Fakultativ_ZH/2026-2027-I/BMEGEATARAM_1fakZH-M_20261030.md",
+      "topic_ids": [
+        2,
+        5,
+        3,
+        1,
+        7,
+        17,
+        15,
+        16
+      ]
+    },
+    {
+      "kind": "vizsga",
+      "title": "vzh BMEGEÁTARAM 20251218",
+      "year": "2025",
+      "pages": 6,
+      "images": 47,
+      "pdf_path": "tananyagok/05_Vizsga/Korabbi_minta_vizsgasorok/2025/vzh_BMEGEÁTARAM_20251218.pdf",
+      "md_path": "extracted/05_Vizsga/Korabbi_minta_vizsgasorok/2025/vzh_BMEGEÁTARAM_20251218.md",
+      "topic_ids": [
+        17,
+        11,
+        15,
+        16,
+        7,
+        5,
+        13,
+        3
+      ]
+    },
+    {
+      "kind": "fakzh",
+      "title": "BMEGEATARAM 2fakZH 20251211",
+      "year": "2025",
+      "pages": 5,
+      "images": 25,
+      "pdf_path": "tananyagok/06_Fakultativ_ZH/Korabbiak/2025/BMEGEATARAM_2fakZH_20251211.pdf",
+      "md_path": "extracted/06_Fakultativ_ZH/Korabbiak/2025/BMEGEATARAM_2fakZH_20251211.md",
+      "topic_ids": [
+        17,
+        9,
+        11,
+        7,
+        16,
+        3,
+        10,
+        2
+      ]
+    },
+    {
+      "kind": "fakzh",
+      "title": "BMEGEATARAM 1fakZH 20251030",
+      "year": "2025",
+      "pages": 5,
+      "images": 34,
+      "pdf_path": "tananyagok/06_Fakultativ_ZH/Korabbiak/2025/BMEGEATARAM_1fakZH_20251030.pdf",
+      "md_path": "extracted/06_Fakultativ_ZH/Korabbiak/2025/BMEGEATARAM_1fakZH_20251030.md",
+      "topic_ids": [
+        1,
+        2,
+        5,
+        15,
+        7,
+        4,
+        17,
+        16
+      ]
+    },
+    {
+      "kind": "fakzh",
+      "title": "BMEGEATARAM 1fakZH 20250403 B",
+      "year": "2025",
+      "pages": 5,
+      "images": 39,
+      "pdf_path": "tananyagok/06_Fakultativ_ZH/Korabbiak/2025/BMEGEATARAM_1fakZH_20250403_B.pdf",
+      "md_path": "extracted/06_Fakultativ_ZH/Korabbiak/2025/BMEGEATARAM_1fakZH_20250403_B.md",
+      "topic_ids": [
+        7,
+        1,
+        3,
+        5,
+        4,
+        2,
+        16,
+        17
+      ]
+    },
+    {
+      "kind": "fakzh",
+      "title": "BMEGEATARAM 1fakZH 20250403 A",
+      "year": "2025",
+      "pages": 5,
+      "images": 38,
+      "pdf_path": "tananyagok/06_Fakultativ_ZH/Korabbiak/2025/BMEGEATARAM_1fakZH_20250403_A.pdf",
+      "md_path": "extracted/06_Fakultativ_ZH/Korabbiak/2025/BMEGEATARAM_1fakZH_20250403_A.md",
+      "topic_ids": [
+        7,
+        1,
+        3,
+        5,
+        4,
+        2,
+        16,
+        17
+      ]
+    },
+    {
+      "kind": "fakzh",
+      "title": "BMEGEATARAM 2fakZH 20240523",
+      "year": "2024",
+      "pages": 5,
+      "images": 24,
+      "pdf_path": "tananyagok/06_Fakultativ_ZH/Korabbiak/2024/BMEGEATARAM_2fakZH_20240523.pdf",
+      "md_path": "extracted/06_Fakultativ_ZH/Korabbiak/2024/BMEGEATARAM_2fakZH_20240523.md",
+      "topic_ids": [
+        17,
+        9,
+        13,
+        7,
+        15,
+        2,
+        3,
+        5
+      ]
+    },
+    {
+      "kind": "fakzh",
+      "title": "BMEGEATARAM 1fakZH 20240411",
+      "year": "2024",
+      "pages": 6,
+      "images": 0,
+      "pdf_path": "tananyagok/06_Fakultativ_ZH/Korabbiak/2024/BMEGEATARAM_1fakZH_20240411.pdf",
+      "md_path": "extracted/06_Fakultativ_ZH/Korabbiak/2024/BMEGEATARAM_1fakZH_20240411.md",
+      "topic_ids": [
+        5,
+        7,
+        1,
+        3,
+        2,
+        4,
+        6,
+        16
+      ]
+    },
+    {
+      "kind": "vizsga",
+      "title": "vzh BMEGEÁTARAM 20230126",
+      "year": "2023",
+      "pages": 6,
+      "images": 23,
+      "pdf_path": "tananyagok/05_Vizsga/Korabbi_minta_vizsgasorok/2023/vzh_BMEGEÁTARAM_20230126.pdf",
+      "md_path": "extracted/05_Vizsga/Korabbi_minta_vizsgasorok/2023/vzh_BMEGEÁTARAM_20230126.md",
+      "topic_ids": [
+        17,
+        15,
+        3,
+        16,
+        6,
+        5,
+        9,
+        14
+      ]
+    },
+    {
+      "kind": "vizsga",
+      "title": "vzh BMEGEÁTARAM 20230119",
+      "year": "2023",
+      "pages": 6,
+      "images": 23,
+      "pdf_path": "tananyagok/05_Vizsga/Korabbi_minta_vizsgasorok/2023/vzh_BMEGEÁTARAM_20230119.pdf",
+      "md_path": "extracted/05_Vizsga/Korabbi_minta_vizsgasorok/2023/vzh_BMEGEÁTARAM_20230119.md",
+      "topic_ids": [
+        17,
+        16,
+        3,
+        5,
+        15,
+        2,
+        14,
+        11
+      ]
+    },
+    {
+      "kind": "vizsga",
+      "title": "vzh BMEGEÁTARAM 20230112",
+      "year": "2023",
+      "pages": 6,
+      "images": 25,
+      "pdf_path": "tananyagok/05_Vizsga/Korabbi_minta_vizsgasorok/2023/vzh_BMEGEÁTARAM_20230112.pdf",
+      "md_path": "extracted/05_Vizsga/Korabbi_minta_vizsgasorok/2023/vzh_BMEGEÁTARAM_20230112.md",
+      "topic_ids": [
+        17,
+        16,
+        5,
+        15,
+        3,
+        7,
+        9,
+        2
+      ]
+    },
+    {
+      "kind": "fakzh",
+      "title": "BMEGEATARAM 2fakZH 20230602",
+      "year": "2023",
+      "pages": 5,
+      "images": 27,
+      "pdf_path": "tananyagok/06_Fakultativ_ZH/Korabbiak/2023/BMEGEATARAM_2fakZH_20230602.pdf",
+      "md_path": "extracted/06_Fakultativ_ZH/Korabbiak/2023/BMEGEATARAM_2fakZH_20230602.md",
+      "topic_ids": [
+        9,
+        2,
+        11,
+        3,
+        7,
+        6,
+        15,
+        8
+      ]
+    },
+    {
+      "kind": "fakzh",
+      "title": "BMEGEATARAM 2fakZH 20230601",
+      "year": "2023",
+      "pages": 5,
+      "images": 2,
+      "pdf_path": "tananyagok/06_Fakultativ_ZH/Korabbiak/2023/BMEGEATARAM_2fakZH_20230601.pdf",
+      "md_path": "extracted/06_Fakultativ_ZH/Korabbiak/2023/BMEGEATARAM_2fakZH_20230601.md",
+      "topic_ids": [
+        9,
+        11,
+        2,
+        7,
+        3,
+        6,
+        8,
+        5
+      ]
+    },
+    {
+      "kind": "fakzh",
+      "title": "BMEGEATARAM 1fakZH 20230414 C",
+      "year": "2023",
+      "pages": 4,
+      "images": 32,
+      "pdf_path": "tananyagok/06_Fakultativ_ZH/Korabbiak/2023/BMEGEATARAM_1fakZH_20230414_C.pdf",
+      "md_path": "extracted/06_Fakultativ_ZH/Korabbiak/2023/BMEGEATARAM_1fakZH_20230414_C.md",
+      "topic_ids": [
+        5,
+        1,
+        3,
+        12,
+        4,
+        2,
+        17,
+        7
+      ]
+    },
+    {
+      "kind": "fakzh",
+      "title": "BMEGEATARAM 1fakZH 20230413 B",
+      "year": "2023",
+      "pages": 4,
+      "images": 32,
+      "pdf_path": "tananyagok/06_Fakultativ_ZH/Korabbiak/2023/BMEGEATARAM_1fakZH_20230413_B.pdf",
+      "md_path": "extracted/06_Fakultativ_ZH/Korabbiak/2023/BMEGEATARAM_1fakZH_20230413_B.md",
+      "topic_ids": [
+        5,
+        1,
+        3,
+        12,
+        4,
+        2,
+        17,
+        7
+      ]
+    },
+    {
+      "kind": "fakzh",
+      "title": "BMEGEATARAM 1fakZH 20230413 A",
+      "year": "2023",
+      "pages": 4,
+      "images": 33,
+      "pdf_path": "tananyagok/06_Fakultativ_ZH/Korabbiak/2023/BMEGEATARAM_1fakZH_20230413_A.pdf",
+      "md_path": "extracted/06_Fakultativ_ZH/Korabbiak/2023/BMEGEATARAM_1fakZH_20230413_A.md",
+      "topic_ids": [
+        5,
+        1,
+        3,
+        12,
+        4,
+        2,
+        17,
+        7
+      ]
+    },
+    {
+      "kind": "vizsga",
+      "title": "vzh BMEGEÁTARAM 20221220",
+      "year": "2022",
+      "pages": 6,
+      "images": 23,
+      "pdf_path": "tananyagok/05_Vizsga/Korabbi_minta_vizsgasorok/2022/vzh_BMEGEÁTARAM_20221220.pdf",
+      "md_path": "extracted/05_Vizsga/Korabbi_minta_vizsgasorok/2022/vzh_BMEGEÁTARAM_20221220.md",
+      "topic_ids": [
+        17,
+        16,
+        3,
+        5,
+        15,
+        2,
+        11,
+        7
+      ]
+    },
+    {
+      "kind": "vizsga",
+      "title": "vzh BMEGEÁTARAM 20221215",
+      "year": "2022",
+      "pages": 6,
+      "images": 25,
+      "pdf_path": "tananyagok/05_Vizsga/Korabbi_minta_vizsgasorok/2022/vzh_BMEGEÁTARAM_20221215.pdf",
+      "md_path": "extracted/05_Vizsga/Korabbi_minta_vizsgasorok/2022/vzh_BMEGEÁTARAM_20221215.md",
+      "topic_ids": [
+        17,
+        16,
+        5,
+        15,
+        3,
+        7,
+        9,
+        2
+      ]
+    },
+    {
+      "kind": "vizsga",
+      "title": "vzh BMEGEÁTARAM 20220623",
+      "year": "2022",
+      "pages": 6,
+      "images": 40,
+      "pdf_path": "tananyagok/05_Vizsga/Korabbi_minta_vizsgasorok/2022/vzh_BMEGEÁTARAM_20220623.pdf",
+      "md_path": "extracted/05_Vizsga/Korabbi_minta_vizsgasorok/2022/vzh_BMEGEÁTARAM_20220623.md",
+      "topic_ids": [
+        17,
+        16,
+        3,
+        5,
+        15,
+        9,
+        2,
+        7
+      ]
+    },
+    {
+      "kind": "vizsga",
+      "title": "vzh BMEGEÁTARAM 20220616",
+      "year": "2022",
+      "pages": 6,
+      "images": 25,
+      "pdf_path": "tananyagok/05_Vizsga/Korabbi_minta_vizsgasorok/2022/vzh_BMEGEÁTARAM_20220616.pdf",
+      "md_path": "extracted/05_Vizsga/Korabbi_minta_vizsgasorok/2022/vzh_BMEGEÁTARAM_20220616.md",
+      "topic_ids": [
+        17,
+        16,
+        15,
+        7,
+        3,
+        9,
+        4,
+        5
+      ]
+    },
+    {
+      "kind": "vizsga",
+      "title": "vzh BMEGEÁTARAM 20220609",
+      "year": "2022",
+      "pages": 6,
+      "images": 30,
+      "pdf_path": "tananyagok/05_Vizsga/Korabbi_minta_vizsgasorok/2022/vzh_BMEGEÁTARAM_20220609.pdf",
+      "md_path": "extracted/05_Vizsga/Korabbi_minta_vizsgasorok/2022/vzh_BMEGEÁTARAM_20220609.md",
+      "topic_ids": [
+        16,
+        17,
+        9,
+        15,
+        3,
+        5,
+        2,
+        7
+      ]
+    },
+    {
+      "kind": "vizsga",
+      "title": "vzh BMEGEÁTARAM 20220602",
+      "year": "2022",
+      "pages": 6,
+      "images": 30,
+      "pdf_path": "tananyagok/05_Vizsga/Korabbi_minta_vizsgasorok/2022/vzh_BMEGEÁTARAM_20220602.pdf",
+      "md_path": "extracted/05_Vizsga/Korabbi_minta_vizsgasorok/2022/vzh_BMEGEÁTARAM_20220602.md",
+      "topic_ids": [
+        17,
+        5,
+        16,
+        3,
+        9,
+        15
+      ]
+    },
+    {
+      "kind": "vizsga",
+      "title": "vzh BMEGEÁTARAM 20220120",
+      "year": "2022",
+      "pages": 6,
+      "images": 18,
+      "pdf_path": "tananyagok/05_Vizsga/Korabbi_minta_vizsgasorok/2022/vzh_BMEGEÁTARAM_20220120.pdf",
+      "md_path": "extracted/05_Vizsga/Korabbi_minta_vizsgasorok/2022/vzh_BMEGEÁTARAM_20220120.md",
+      "topic_ids": [
+        17,
+        16,
+        3,
+        5,
+        7,
+        15,
+        11,
+        1
+      ]
+    },
+    {
+      "kind": "vizsga",
+      "title": "vzh BMEGEÁTARAM 20220113",
+      "year": "2022",
+      "pages": 6,
+      "images": 37,
+      "pdf_path": "tananyagok/05_Vizsga/Korabbi_minta_vizsgasorok/2022/vzh_BMEGEÁTARAM_20220113.pdf",
+      "md_path": "extracted/05_Vizsga/Korabbi_minta_vizsgasorok/2022/vzh_BMEGEÁTARAM_20220113.md",
+      "topic_ids": [
+        16,
+        13,
+        17,
+        5,
+        15,
+        3,
+        1,
+        9
+      ]
+    },
+    {
+      "kind": "vizsga",
+      "title": "vzh BMEGEÁTARAM 20220106",
+      "year": "2022",
+      "pages": 6,
+      "images": 26,
+      "pdf_path": "tananyagok/05_Vizsga/Korabbi_minta_vizsgasorok/2022/vzh_BMEGEÁTARAM_20220106.pdf",
+      "md_path": "extracted/05_Vizsga/Korabbi_minta_vizsgasorok/2022/vzh_BMEGEÁTARAM_20220106.md",
+      "topic_ids": [
+        17,
+        16,
+        11,
+        6,
+        3,
+        5,
+        2,
+        7
+      ]
+    },
+    {
+      "kind": "fakzh",
+      "title": "BMEGEATARAM 2fakZH 20221208",
+      "year": "2022",
+      "pages": 4,
+      "images": 7,
+      "pdf_path": "tananyagok/06_Fakultativ_ZH/Korabbiak/2022/BMEGEATARAM_2fakZH_20221208.pdf",
+      "md_path": "extracted/06_Fakultativ_ZH/Korabbiak/2022/BMEGEATARAM_2fakZH_20221208.md",
+      "topic_ids": [
+        17,
+        9,
+        16,
+        2,
+        15,
+        11,
+        7,
+        3
+      ]
+    },
+    {
+      "kind": "fakzh",
+      "title": "BMEGEATARAM 2fakZH 20220519",
+      "year": "2022",
+      "pages": 5,
+      "images": 26,
+      "pdf_path": "tananyagok/06_Fakultativ_ZH/Korabbiak/2022/BMEGEATARAM_2fakZH_20220519.pdf",
+      "md_path": "extracted/06_Fakultativ_ZH/Korabbiak/2022/BMEGEATARAM_2fakZH_20220519.md",
+      "topic_ids": [
+        9,
+        16,
+        3,
+        15,
+        2,
+        11,
+        7,
+        1
+      ]
+    },
+    {
+      "kind": "fakzh",
+      "title": "BMEGEATARAM 1fakZH 20221027",
+      "year": "2022",
+      "pages": 5,
+      "images": 21,
+      "pdf_path": "tananyagok/06_Fakultativ_ZH/Korabbiak/2022/BMEGEATARAM_1fakZH_20221027.pdf",
+      "md_path": "extracted/06_Fakultativ_ZH/Korabbiak/2022/BMEGEATARAM_1fakZH_20221027.md",
+      "topic_ids": [
+        7,
+        1,
+        5,
+        2,
+        16,
+        17,
+        3,
+        11
+      ]
+    },
+    {
+      "kind": "fakzh",
+      "title": "BMEGEATARAM 1fakZH 20220412",
+      "year": "2022",
+      "pages": 5,
+      "images": 22,
+      "pdf_path": "tananyagok/06_Fakultativ_ZH/Korabbiak/2022/BMEGEATARAM_1fakZH_20220412.pdf",
+      "md_path": "extracted/06_Fakultativ_ZH/Korabbiak/2022/BMEGEATARAM_1fakZH_20220412.md",
+      "topic_ids": [
+        1,
+        7,
+        5,
+        2,
+        17,
+        3,
+        4,
+        14
+      ]
+    },
+    {
+      "kind": "fakzh",
+      "title": "BMEGEATARAM 2fakZH 20211209",
+      "year": "2021",
+      "pages": 6,
+      "images": 24,
+      "pdf_path": "tananyagok/06_Fakultativ_ZH/Korabbiak/2021/BMEGEATARAM_2fakZH_20211209.pdf",
+      "md_path": "extracted/06_Fakultativ_ZH/Korabbiak/2021/BMEGEATARAM_2fakZH_20211209.md",
+      "topic_ids": [
+        11,
+        17,
+        16,
+        9,
+        5,
+        6,
+        15,
+        3
+      ]
+    },
+    {
+      "kind": "fakzh",
+      "title": "BMEGEATARAM 1fakZH 20210329",
+      "year": "2021",
+      "pages": 5,
+      "images": 11,
+      "pdf_path": "tananyagok/06_Fakultativ_ZH/Korabbiak/2021/BMEGEATARAM_1fakZH_20210329.pdf",
+      "md_path": "extracted/06_Fakultativ_ZH/Korabbiak/2021/BMEGEATARAM_1fakZH_20210329.md",
+      "topic_ids": [
+        7,
+        6,
+        1,
+        2,
+        16,
+        17,
+        5,
+        11
+      ]
+    },
+    {
+      "kind": "vizsga",
+      "title": "vzh BMEGEÁTARAM 20200123",
+      "year": "2020",
+      "pages": 6,
+      "images": 28,
+      "pdf_path": "tananyagok/05_Vizsga/Korabbi_minta_vizsgasorok/2020/vzh_BMEGEÁTARAM_20200123.pdf",
+      "md_path": "extracted/05_Vizsga/Korabbi_minta_vizsgasorok/2020/vzh_BMEGEÁTARAM_20200123.md",
+      "topic_ids": [
+        17,
+        16,
+        3,
+        5,
+        6,
+        15,
+        2,
+        7
+      ]
+    },
+    {
+      "kind": "vizsga",
+      "title": "vzh BMEGEÁTARAM 20200116",
+      "year": "2020",
+      "pages": 6,
+      "images": 32,
+      "pdf_path": "tananyagok/05_Vizsga/Korabbi_minta_vizsgasorok/2020/vzh_BMEGEÁTARAM_20200116.pdf",
+      "md_path": "extracted/05_Vizsga/Korabbi_minta_vizsgasorok/2020/vzh_BMEGEÁTARAM_20200116.md",
+      "topic_ids": [
+        17,
+        5,
+        3,
+        16,
+        1,
+        15,
+        11,
+        2
+      ]
+    },
+    {
+      "kind": "vizsga",
+      "title": "vzh BMEGEÁTARAM 20200109",
+      "year": "2020",
+      "pages": 6,
+      "images": 41,
+      "pdf_path": "tananyagok/05_Vizsga/Korabbi_minta_vizsgasorok/2020/vzh_BMEGEÁTARAM_20200109.pdf",
+      "md_path": "extracted/05_Vizsga/Korabbi_minta_vizsgasorok/2020/vzh_BMEGEÁTARAM_20200109.md",
+      "topic_ids": [
+        17,
+        16,
+        3,
+        5,
+        7,
+        9,
+        15,
+        2
+      ]
+    },
+    {
+      "kind": "fakzh",
+      "title": "BMEGEATARAM 2fakZH 20200525",
+      "year": "2020",
+      "pages": 5,
+      "images": 5,
+      "pdf_path": "tananyagok/06_Fakultativ_ZH/Korabbiak/2020/BMEGEATARAM_2fakZH_20200525.pdf",
+      "md_path": "extracted/06_Fakultativ_ZH/Korabbiak/2020/BMEGEATARAM_2fakZH_20200525.md",
+      "topic_ids": [
+        17,
+        11,
+        9,
+        7,
+        15,
+        16,
+        12,
+        8
+      ]
+    },
+    {
+      "kind": "fakzh",
+      "title": "BMEGEATARAM 1fakZH 20200421",
+      "year": "2020",
+      "pages": 8,
+      "images": 5,
+      "pdf_path": "tananyagok/06_Fakultativ_ZH/Korabbiak/2020/BMEGEATARAM_1fakZH_20200421.pdf",
+      "md_path": "extracted/06_Fakultativ_ZH/Korabbiak/2020/BMEGEATARAM_1fakZH_20200421.md",
+      "topic_ids": [
+        2,
+        1,
+        5,
+        3,
+        16,
+        6,
+        17,
+        7
+      ]
+    },
+    {
+      "kind": "vizsga",
+      "title": "vzh BMEGEÁTARAM 20191219",
+      "year": "2019",
+      "pages": 5,
+      "images": 20,
+      "pdf_path": "tananyagok/05_Vizsga/Korabbi_minta_vizsgasorok/2019/vzh_BMEGEÁTARAM_20191219.pdf",
+      "md_path": "extracted/05_Vizsga/Korabbi_minta_vizsgasorok/2019/vzh_BMEGEÁTARAM_20191219.md",
+      "topic_ids": [
+        13,
+        16,
+        17,
+        7,
+        3,
+        5,
+        9,
+        15
+      ]
+    },
+    {
+      "kind": "vizsga",
+      "title": "vzh BMEGEÁTARAM 20190620",
+      "year": "2019",
+      "pages": 6,
+      "images": 26,
+      "pdf_path": "tananyagok/05_Vizsga/Korabbi_minta_vizsgasorok/2019/vzh_BMEGEÁTARAM_20190620.pdf",
+      "md_path": "extracted/05_Vizsga/Korabbi_minta_vizsgasorok/2019/vzh_BMEGEÁTARAM_20190620.md",
+      "topic_ids": [
+        17,
+        3,
+        7,
+        5,
+        16,
+        9,
+        2
+      ]
+    },
+    {
+      "kind": "vizsga",
+      "title": "vzh BMEGEÁTARAM 20190613",
+      "year": "2019",
+      "pages": 6,
+      "images": 25,
+      "pdf_path": "tananyagok/05_Vizsga/Korabbi_minta_vizsgasorok/2019/vzh_BMEGEÁTARAM_20190613.pdf",
+      "md_path": "extracted/05_Vizsga/Korabbi_minta_vizsgasorok/2019/vzh_BMEGEÁTARAM_20190613.md",
+      "topic_ids": [
+        3,
+        7,
+        9,
+        16,
+        17,
+        5,
+        2,
+        15
+      ]
+    },
+    {
+      "kind": "vizsga",
+      "title": "vzh BMEGEÁTARAM 20190606",
+      "year": "2019",
+      "pages": 6,
+      "images": 33,
+      "pdf_path": "tananyagok/05_Vizsga/Korabbi_minta_vizsgasorok/2019/vzh_BMEGEÁTARAM_20190606.pdf",
+      "md_path": "extracted/05_Vizsga/Korabbi_minta_vizsgasorok/2019/vzh_BMEGEÁTARAM_20190606.md",
+      "topic_ids": [
+        17,
+        16,
+        3,
+        7,
+        15,
+        5,
+        9,
+        2
+      ]
+    },
+    {
+      "kind": "vizsga",
+      "title": "vzh BMEGEÁTARAM 20190530",
+      "year": "2019",
+      "pages": 6,
+      "images": 26,
+      "pdf_path": "tananyagok/05_Vizsga/Korabbi_minta_vizsgasorok/2019/vzh_BMEGEÁTARAM_20190530.pdf",
+      "md_path": "extracted/05_Vizsga/Korabbi_minta_vizsgasorok/2019/vzh_BMEGEÁTARAM_20190530.md",
+      "topic_ids": [
+        17,
+        15,
+        5,
+        3,
+        9,
+        16,
+        1,
+        2
+      ]
+    },
+    {
+      "kind": "vizsga",
+      "title": "vzh BMEGEÁTARAM 20190523",
+      "year": "2019",
+      "pages": 6,
+      "images": 27,
+      "pdf_path": "tananyagok/05_Vizsga/Korabbi_minta_vizsgasorok/2019/vzh_BMEGEÁTARAM_20190523.pdf",
+      "md_path": "extracted/05_Vizsga/Korabbi_minta_vizsgasorok/2019/vzh_BMEGEÁTARAM_20190523.md",
+      "topic_ids": [
+        17,
+        15,
+        5,
+        9,
+        3,
+        16,
+        1,
+        2
+      ]
+    },
+    {
+      "kind": "fakzh",
+      "title": "BMEGEATARAM 2fakZH 20191212",
+      "year": "2019",
+      "pages": 6,
+      "images": 2,
+      "pdf_path": "tananyagok/06_Fakultativ_ZH/Korabbiak/2019/BMEGEATARAM_2fakZH_20191212.pdf",
+      "md_path": "extracted/06_Fakultativ_ZH/Korabbiak/2019/BMEGEATARAM_2fakZH_20191212.md",
+      "topic_ids": [
+        17,
+        4,
+        16,
+        9,
+        13,
+        15,
+        12,
+        3
+      ]
+    },
+    {
+      "kind": "fakzh",
+      "title": "BMEGEATARAM 2fakZH 20190520",
+      "year": "2019",
+      "pages": 8,
+      "images": 17,
+      "pdf_path": "tananyagok/06_Fakultativ_ZH/Korabbiak/2019/BMEGEATARAM_2fakZH_20190520.pdf",
+      "md_path": "extracted/06_Fakultativ_ZH/Korabbiak/2019/BMEGEATARAM_2fakZH_20190520.md",
+      "topic_ids": [
+        17,
+        4,
+        9,
+        13,
+        16,
+        5,
+        11,
+        15
+      ]
+    },
+    {
+      "kind": "fakzh",
+      "title": "BMEGEATARAM 1fakZH 20191107",
+      "year": "2019",
+      "pages": 6,
+      "images": 2,
+      "pdf_path": "tananyagok/06_Fakultativ_ZH/Korabbiak/2019/BMEGEATARAM_1fakZH_20191107.pdf",
+      "md_path": "extracted/06_Fakultativ_ZH/Korabbiak/2019/BMEGEATARAM_1fakZH_20191107.md",
+      "topic_ids": [
+        2,
+        1,
+        4,
+        7,
+        6,
+        3,
+        17,
+        8
+      ]
+    },
+    {
+      "kind": "fakzh",
+      "title": "BMEGEATARAM 1fakZH 20190402",
+      "year": "2019",
+      "pages": 7,
+      "images": 25,
+      "pdf_path": "tananyagok/06_Fakultativ_ZH/Korabbiak/2019/BMEGEATARAM_1fakZH_20190402.pdf",
+      "md_path": "extracted/06_Fakultativ_ZH/Korabbiak/2019/BMEGEATARAM_1fakZH_20190402.md",
+      "topic_ids": [
+        2,
+        7,
+        4,
+        1,
+        5,
+        3,
+        17,
+        6
+      ]
+    }
+  ]
+}
