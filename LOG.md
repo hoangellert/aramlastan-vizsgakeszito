@@ -1,5 +1,11 @@
 # Project Log
 
+## [2026-12-30] GitHub Pages Aktíválás és Publikus Repó Beállítás
+- **Done:** A repó nyilvánossá (`public`) lett téve, és a GitHub Pages aktiválva lett a `main` ág gyökeréből (`/`). Az oldal elérhető a `https://hoangellert.github.io/aramlastan-vizsgakeszito/` címen.
+- **Files:** `LOG.md`, `project_work_log.md`.
+- **Verification:** GitHub REST API sikeres válasz (`status: building`, URL aktív).
+- **Open / Next:** Weboldal online működésének ellenőrzése.
+
 ## [2026-12-30] UI/UX Frissítések, Pomodoro Widget, 120 perces Vizsgaszimulátor és GitHub Pages Frissítés
 - **Done:** Áthelyezésre került a Pomodoro widget a jobb felső sarokba okos lenyíló beállításokkal; az írásbeli vizsgaszimulátor időzítője 120 percesre frissült; a Pareto tréning kapott valószínűségeket és közvetlen PDF minta vizsga hivatkozásokat; újragenerálva az offline SPA (`aramlastan_vizsgakeszito.html`).
 - **Files:** `index.html`, `app.js`, `styles.css`, `data/pareto_data.js`, `aramlastan_vizsgakeszito.html`, `project_work_log.md`, `LOG.md`.
