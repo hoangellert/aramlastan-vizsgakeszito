@@ -312,15 +312,7 @@
     "figures": [
       {
         "path": "public/figures/02_Elmelet_Eloadasok_BMEGEATARAM_S2026E060_eloadas/page_018_img_01.png",
-        "caption": "Folytonosság tételének és Bernoulli-egyenletnek együttes alkalmazása mérőperemhez / szűkülethez (S2026E060 p.18)"
-      },
-      {
-        "path": "public/figures/03_Gyakorlat_Gyakorlati_peldak_ARAMLASTAN_03gyak_2026o_peldak/page_003_img_01.png",
-        "caption": "Folytonosság tétele változó sűrűségű (melegített) áramcsőben (ARAMLASTAN_03gyak p.3)"
-      },
-      {
-        "path": "public/figures/02_Elmelet_Eloadasok_BMEGEATARAM_S2026E080_eloadas/page_037_img_01.png",
-        "caption": "Ellenőrző felületek kijelölése áramlási térben (S2026E080 p.37)"
+        "caption": "Térfogatárammérés Venturi-csővel – a folytonosság és a Bernoulli-egyenlet együttes alkalmazása (S2026E060 p.18)"
       }
     ],
     "sources": [
@@ -451,10 +443,6 @@
       {
         "path": "public/figures/02_Elmelet_Eloadasok_BMEGEATARAM_S2026E052_eloadas/page_060_img_01.png",
         "caption": "Statikus nyomás helyes mérése Prandtl-csővel és párhuzamos áramvonalak mentén (S2026E052 p.60)"
-      },
-      {
-        "path": "public/figures/03_Gyakorlat_Gyakorlati_peldak_ARAMLASTAN_07gyak_2026o_peldak/page_001_img_01.png",
-        "caption": "90°-os könyökidom belső és külső nyomásmegcsapolásai (ARAMLASTAN_07gyak p.1)"
       }
     ],
     "sources": [

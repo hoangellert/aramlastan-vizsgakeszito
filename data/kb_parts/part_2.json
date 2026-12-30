@@ -87,14 +87,6 @@
       {
         "path": "public/figures/02_Elmelet_Eloadasok_BMEGEATARAM_S2026E020_eloadas/page_030_img_01.png",
         "caption": "Nehézségi, tehetetlenségi és centrifugális erőterek térerősségvektorai."
-      },
-      {
-        "path": "public/figures/03_Gyakorlat_Gyakorlati_peldak_ARAMLASTAN_04gyak_2026o_peldak/page_005_img_01.png",
-        "caption": "Gyorsuló tartálykocsi ferde folyadékfelszíne és az eredő térerősségvektor."
-      },
-      {
-        "path": "public/figures/03_Gyakorlat_Gyakorlati_peldak_ARAMLASTAN_04gyak_2026o_peldak/page_007_img_01.png",
-        "caption": "Forgó hengeres tartály másodfokú forgásparaboloid folyadékfelszíne."
       }
     ],
     "sources": [
@@ -218,14 +210,6 @@
       {
         "path": "public/figures/02_Elmelet_Eloadasok_BMEGEATARAM_S2026E060_eloadas/page_027_img_01.png",
         "caption": "A levegő sűrűségének és a légköri nyomásnak a változása a magasság függvényében (összenyomhatatlan és izotermikus görbék)."
-      },
-      {
-        "path": "public/figures/02_Elmelet_Eloadasok_BMEGEATARAM_S2026E060_eloadas/page_019_img_01.png",
-        "caption": "Izotermikus atmoszféra fejezetnyitó ábrája."
-      },
-      {
-        "path": "public/figures/03_Gyakorlat_Gyakorlati_peldak_ARAMLASTAN_08gyak_2026o_peldak/page_001_img_01.png",
-        "caption": "A p = f(z) diagram összehasonlítása az A (H*, 0 Pa) és B (H*, 37275 Pa) pontokkal."
       }
     ],
     "sources": [
@@ -345,20 +329,7 @@
       "Az össznyomás (p + ρ/2·v²) összekeverése a teljes nyomásállandóval (p + ρ/2·v² + ρ·g·z) olyan feladatban, ahol jelentős a magasságkülönbség (Δz ≠ 0).",
       "Az instacioner tag előjelének eltévesztése: a 1→2 integrál a bal oldalon (az '1' pont oldalán) szerepel pozitív előjellel (+ ρ ∫_1^2 ∂v/∂t ds); ha az áramlás gyorsul (∂v/∂t > 0), akkor a hajtó nyomáskülönbség (p_1 - p_2) egy része a folyadékoszlop gyorsítására fordítódik."
     ],
-    "figures": [
-      {
-        "path": "public/figures/02_Elmelet_Eloadasok_BMEGEATARAM_S2026E052_eloadas/page_001_img_01.png",
-        "caption": "Az Euler- és Bernoulli-egyenlet fejezet áttekintése (Suda Jenő Miklós előadás)."
-      },
-      {
-        "path": "public/figures/03_Gyakorlat_Gyakorlati_peldak_ARAMLASTAN_05gyak_2026o_peldak/page_001_img_01.png",
-        "caption": "Stacioner Bernoulli-egyenlet alkalmazása vízszintes könyökidomban."
-      },
-      {
-        "path": "public/figures/03_Gyakorlat_Gyakorlati_peldak_ARAMLASTAN_05gyak_2026o_peldak/page_006_img_01.png",
-        "caption": "Tartályból történő kiáramlás és csővezetékbeli nyomás számítása Bernoulli-egyenlettel."
-      }
-    ],
+    "figures": [],
     "sources": [
       "S2026E051 p.10",
       "S2026E052 p.1",
@@ -466,16 +437,12 @@
     ],
     "figures": [
       {
-        "path": "public/figures/02_Elmelet_Eloadasok_BMEGEATARAM_S2026E070_eloadas/page_002_img_01.png",
-        "caption": "Örvénycső és az örvénycső megnyúlása."
-      },
-      {
         "path": "public/figures/02_Elmelet_Eloadasok_BMEGEATARAM_S2026E070_eloadas/page_002_img_02.png",
-        "caption": "Szárnyvégi indukált örvények szemléltetése."
+        "caption": "Zárt örvénygyűrűk ütközése (vortex ring szemléltetés)"
       },
       {
         "path": "public/figures/02_Elmelet_Eloadasok_BMEGEATARAM_S2026E070_eloadas/page_002_img_03.png",
-        "caption": "Zárt örvénygyűrű (vortex ring / örvényágyú)."
+        "caption": "Szárnyvégi indukált örvények szemléltetése füstben"
       }
     ],
     "sources": [

@@ -75,16 +75,8 @@
     ],
     "figures": [
       {
-        "path": "public/figures/02_Elmelet_Eloadasok_BMEGEATARAM_S2026E120_eloadas/page_005_img_01.png",
-        "caption": "Lamináris, átmeneti és turbulens határréteg fejlődése síklap mentén, a viszkózus alapréteg és a fali súrlódási tényező alakulása."
-      },
-      {
-        "path": "public/figures/02_Elmelet_Eloadasok_BMEGEATARAM_S2026E120_eloadas/page_005_img_02.png",
-        "caption": "A határréteg ux(y) sebességprofilja és rétegszerkezete az átmeneti tartomány környezetében."
-      },
-      {
         "path": "public/figures/02_Elmelet_Eloadasok_BMEGEATARAM_S2026E120_eloadas/page_010_img_01.png",
-        "caption": "A határréteg-leválás elkerülésének és megszüntetésének módszerei (fal mozgatása, osztott diffúzor, elszívás, botlódrót)."
+        "caption": "Határréteg-leválás csökkentése botlódrótos gömbön (kisebb leválási buborék)."
       }
     ],
     "sources": [
@@ -195,11 +187,7 @@
       },
       {
         "path": "public/figures/02_Elmelet_Eloadasok_BMEGEATARAM_S2026E130_eloadas/page_018_img_01.png",
-        "caption": "Szelep/tolózár veszteségtényezőjének változása a zárás mértéke és a térfogatáram függvényében."
-      },
-      {
-        "path": "public/figures/03_Gyakorlat_Gyakorlati_peldak_ARAMLASTAN_12-13gyak_2026o_peldak/page_003_img_01.png",
-        "caption": "Borda-Carnot-idom (hirtelen keresztmetszet-bővülés) statikus nyomásméréssel."
+        "caption": "Fojtószelep szerkezeti vázlata (A1 és A2 keresztmetszetekkel)."
       }
     ],
     "sources": [

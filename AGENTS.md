@@ -18,7 +18,7 @@ A projekt karbantartása Python szkriptekkel történik:
 - PDF kinyerés: `python extract_pdfs.py`
 - Tudásbázis építés: `python bundle_kb.py` (ez generálja a `data/` mappában lévő JSON fájlokat).
 - Webes csomagolás: `python bundle_single_html.py`
-- Szerver indítása: `./start_server.sh`
+- Szerver indítása: `./start_server.sh` (vagy `python3 -m http.server 8000`)
 
 ## Agent Protokoll és Kötelező Eljárás (Session Instructions)
 Minden AI agent (ügynök) számára **kötelező** az alábbi protokoll betartása minden session / feladat indításakor és lezárásakor:

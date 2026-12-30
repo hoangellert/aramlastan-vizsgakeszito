@@ -77,16 +77,8 @@
     ],
     "figures": [
       {
-        "path": "public/figures/02_Elmelet_Eloadasok_BMEGEATARAM_S2026E080_eloadas/page_037_img_01.png",
-        "caption": "Külső és belső ellenőrző felület szilárd testtel (Borda-Carnot átmenet előadásvázlat)"
-      },
-      {
-        "path": "public/figures/02_Elmelet_Eloadasok_BMEGEATARAM_S2026E080_eloadas/page_037_img_02.png",
-        "caption": "Ellenőrző felület és felületi erők elrendezése csőidomon"
-      },
-      {
         "path": "public/figures/02_Elmelet_Eloadasok_BMEGEATARAM_S2026E080_eloadas/page_014_img_02.png",
-        "caption": "Mozgó íves lapátra ható szabadsugár elemzése relatív rendszerben felvett ellenőrző felülettel"
+        "caption": "Mozgó sík lapra ható szabadsugár elemzése relatív rendszerben"
       }
     ],
     "sources": [
@@ -204,20 +196,7 @@
       "A $v_1^3$ köbös sebességfüggés figyelmen kívül hagyása: ha a szélsebesség a felére csökken, a kinyerhető teljesítmény a $1/8$-ára esik vissza (lásd gyakorlati példák).",
       "Elfelejtett $p_0$ nyomásviszonyok az áramcső palástján: az $A_{\\text{e.f.,külső}}$ mentén a zárt paláston és a végkeresztmetszeteken végig $p_0$ uralkodik, csak ezért esik ki a nyomásintegrál."
     ],
-    "figures": [
-      {
-        "path": "public/figures/02_Elmelet_Eloadasok_BMEGEATARAM_S2026E080_eloadas/page_026_img_01.png",
-        "caption": "Légcsavar sugárelméletének áramcsöve, sebesség- és nyomáseloszlása"
-      },
-      {
-        "path": "public/figures/02_Elmelet_Eloadasok_BMEGEATARAM_S2026E080_eloadas/page_031_img_02.png",
-        "caption": "Szélturbina és a Betz-limit elméleti határgörbéje"
-      },
-      {
-        "path": "public/figures/03_Gyakorlat_Gyakorlati_peldak_ARAMLASTAN_09-10gyak_2026o_peldak/page_014_img_01.png",
-        "caption": "Szélturbina áramcsöve és axiális nyomásdiagramja a gyakorlati példából"
-      }
-    ],
+    "figures": [],
     "sources": [
       "S2026E080 p.26, p.32–33",
       "Lajos T. 7.4.2–7.4.3",
@@ -439,10 +418,6 @@
       {
         "path": "public/figures/02_Elmelet_Eloadasok_BMEGEATARAM_S2026E100_eloadas/page_008_img_02.png",
         "caption": "A Navier-Stokes egyenlet x, y, z irányú komponensegyenleteinek vázlata"
-      },
-      {
-        "path": "public/figures/02_Elmelet_Eloadasok_BMEGEATARAM_S2026E100_eloadas/page_008_img_03.png",
-        "caption": "A súrlódás hatását kifejező viszkózus tagok megjelenítése"
       }
     ],
     "sources": [
@@ -550,14 +525,6 @@
       "Azonos közegű ($\\nu_M = \\nu_V$) kicsinyített modellnél ($1:10$) azt gondolni, hogy $v_M$ is $1/10$-e $v_V$-nek: éppen ellenkezőleg, a $Re$-azonossághoz $v_M = 10 \\cdot v_V$ szükséges; csak nagyított modellnél ($10:1$, pl. golflabda) lesz $v_M = v_V / 10$!"
     ],
     "figures": [
-      {
-        "path": "public/figures/02_Elmelet_Eloadasok_BMEGEATARAM_S2026E100_eloadas/page_038_img_01.png",
-        "caption": "Áramlások hasonlósága: modellezési elvek és hasonlósági számok"
-      },
-      {
-        "path": "public/figures/02_Elmelet_Eloadasok_BMEGEATARAM_S2026E100_eloadas/page_038_img_02.png",
-        "caption": "További hasonlósági számok (pl. Stokes-szám, Prandtl-szám) az előadáson"
-      },
       {
         "path": "public/figures/03_Gyakorlat_Gyakorlati_peldak_ARAMLASTAN_14gyak_2026o_peldak/page_002_img_01.png",
         "caption": "10:1 méretarányban felnagyított golflabda modellmérése Reynolds-szám azonossággal"

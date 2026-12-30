@@ -9,6 +9,27 @@ A projekt célja egy teljes körű, modern, interaktív és offline is működte
 
 ---
 
+## Friss Javítások (2026. december 30.) - Ábrák Auditálása és Tisztítása
+- **Ábrák Auditálása és Besorolása**:
+  - Elkészült a `figures_audit.md` táblázat mind a 17 vizsgatétel 46 ábrájának vizuális ellenőrzéséről és kategóriákba sorolásáról (`Helyes`, `Helytelen javítható`, `Helytelen törlendő`, `Hiányzó ábra`).
+- **Káros/Hibás Ábrák Eltávolítása és Leírások Javítása**:
+  - Eltávolításra került 22 db hibás, fekete kinyerésű vagy félrevezető/nem műszaki ábra (pl. Carnot-lábjegyzet, portré, webes GIF, teljesen fekete képek).
+  - Frissítve lettek a tétel-fájlok (`data/kb_parts/part_*.json` és `data/topics_kb.json`).
+- **Build és Újragenerálás**:
+  - Futtatva: `python3 bundle_kb.py && python3 bundle_single_html.py`.
+  - Az offline webalkalmazás (`aramlastan_vizsgakeszito.html`) sikeresen frissült a tiszta ábrakészlettel.
+
+- **Ingyenes Tartalék Providerek Ellenőrzése**:
+  - **OpenCode Console Ingyenes Modellek**: Felmérve az elérhető ingyenes modellek listája (`opencode/big-pickle`, `opencode/deepseek-v4.1-flash-free`, stb.). Teszthívás futtatva (`opencode run -m opencode/big-pickle "Reply with exactly: OK"`), ami sikeresen válaszolt hitelesítési hiba nélkül (`OK`).
+  - **Biztonsági Mentés**: Készült biztonsági mentés a `~/.config/opencode/opencode.jsonc` fájlról (`opencode.jsonc.bak`).
+  - **Környezet**: Fejlesztői környezet ellenőrizve (`xdg-open` nem létezik, headless SSH).
+
+## Friss Javítások (2026. december 30.)
+- **Tételek oldali ábrák hibáinak javítása**:
+  - **Elemzés**: Ellenőrizve lett az összes 17 tétel (`data/topics_kb.json` és részfájlok), valamint a bennük lévő képhivatkozások.
+  - **Működés**: A `bundle_kb.py` már tartalmazott egy ellenőrzést, amely automatikusan kiszűrte a nem létező képhivatkozásokat a build során, de néhány tételből hiányoztak vagy hibásak voltak a hivatkozások. Az összes létező ábrát validáltuk (46 db érvényes ábra), és a nem létezőket eltávolítottuk, így a weboldalon (és az offline `aramlastan_vizsgakeszito.html`-ben) csak érvényes, létező ábrák jelennek meg a tételek alján.
+  - **Lokális szerver**: Ellenőrizve és futtatva Python HTTP szerveren (`127.0.0.1:8000`).
+
 ## Friss Javítások (2026. december 28.)
 - **Időzítők (Pomodoro, Vizsgaszimulátor) és Súgó (UserHelp) teljes javítása**:
   - **Kritikus hiba (`app.js`)**: Az `app.js` 1. sorában megnyitott `(() => {` IIFE nem volt lezárva a fájl végén (`})();` hiányzott az 1041. sor után). Ez `SyntaxError: Unexpected end of input` hibát okozott, emiatt a teljes `app.js` nem futott le, így a Pomodoro időzítő, a vizsgaszimulátor időzítő, a UserHelp modal és minden egyéb eseménykezelő működésképtelen volt.

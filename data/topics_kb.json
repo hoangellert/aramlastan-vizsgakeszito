@@ -312,15 +312,7 @@
     "figures": [
       {
         "path": "public/figures/02_Elmelet_Eloadasok_BMEGEATARAM_S2026E060_eloadas/page_018_img_01.png",
-        "caption": "Folytonosság tételének és Bernoulli-egyenletnek együttes alkalmazása mérőperemhez / szűkülethez (S2026E060 p.18)"
-      },
-      {
-        "path": "public/figures/03_Gyakorlat_Gyakorlati_peldak_ARAMLASTAN_03gyak_2026o_peldak/page_003_img_01.png",
-        "caption": "Folytonosság tétele változó sűrűségű (melegített) áramcsőben (ARAMLASTAN_03gyak p.3)"
-      },
-      {
-        "path": "public/figures/02_Elmelet_Eloadasok_BMEGEATARAM_S2026E080_eloadas/page_037_img_01.png",
-        "caption": "Ellenőrző felületek kijelölése áramlási térben (S2026E080 p.37)"
+        "caption": "Térfogatárammérés Venturi-csővel – a folytonosság és a Bernoulli-egyenlet együttes alkalmazása (S2026E060 p.18)"
       }
     ],
     "sources": [
@@ -451,10 +443,6 @@
       {
         "path": "public/figures/02_Elmelet_Eloadasok_BMEGEATARAM_S2026E052_eloadas/page_060_img_01.png",
         "caption": "Statikus nyomás helyes mérése Prandtl-csővel és párhuzamos áramvonalak mentén (S2026E052 p.60)"
-      },
-      {
-        "path": "public/figures/03_Gyakorlat_Gyakorlati_peldak_ARAMLASTAN_07gyak_2026o_peldak/page_001_img_01.png",
-        "caption": "90°-os könyökidom belső és külső nyomásmegcsapolásai (ARAMLASTAN_07gyak p.1)"
       }
     ],
     "sources": [
@@ -569,14 +557,6 @@
       {
         "path": "public/figures/02_Elmelet_Eloadasok_BMEGEATARAM_S2026E020_eloadas/page_030_img_01.png",
         "caption": "Nehézségi, tehetetlenségi és centrifugális erőterek térerősségvektorai."
-      },
-      {
-        "path": "public/figures/03_Gyakorlat_Gyakorlati_peldak_ARAMLASTAN_04gyak_2026o_peldak/page_005_img_01.png",
-        "caption": "Gyorsuló tartálykocsi ferde folyadékfelszíne és az eredő térerősségvektor."
-      },
-      {
-        "path": "public/figures/03_Gyakorlat_Gyakorlati_peldak_ARAMLASTAN_04gyak_2026o_peldak/page_007_img_01.png",
-        "caption": "Forgó hengeres tartály másodfokú forgásparaboloid folyadékfelszíne."
       }
     ],
     "sources": [
@@ -700,14 +680,6 @@
       {
         "path": "public/figures/02_Elmelet_Eloadasok_BMEGEATARAM_S2026E060_eloadas/page_027_img_01.png",
         "caption": "A levegő sűrűségének és a légköri nyomásnak a változása a magasság függvényében (összenyomhatatlan és izotermikus görbék)."
-      },
-      {
-        "path": "public/figures/02_Elmelet_Eloadasok_BMEGEATARAM_S2026E060_eloadas/page_019_img_01.png",
-        "caption": "Izotermikus atmoszféra fejezetnyitó ábrája."
-      },
-      {
-        "path": "public/figures/03_Gyakorlat_Gyakorlati_peldak_ARAMLASTAN_08gyak_2026o_peldak/page_001_img_01.png",
-        "caption": "A p = f(z) diagram összehasonlítása az A (H*, 0 Pa) és B (H*, 37275 Pa) pontokkal."
       }
     ],
     "sources": [
@@ -827,20 +799,7 @@
       "Az össznyomás (p + ρ/2·v²) összekeverése a teljes nyomásállandóval (p + ρ/2·v² + ρ·g·z) olyan feladatban, ahol jelentős a magasságkülönbség (Δz ≠ 0).",
       "Az instacioner tag előjelének eltévesztése: a 1→2 integrál a bal oldalon (az '1' pont oldalán) szerepel pozitív előjellel (+ ρ ∫_1^2 ∂v/∂t ds); ha az áramlás gyorsul (∂v/∂t > 0), akkor a hajtó nyomáskülönbség (p_1 - p_2) egy része a folyadékoszlop gyorsítására fordítódik."
     ],
-    "figures": [
-      {
-        "path": "public/figures/02_Elmelet_Eloadasok_BMEGEATARAM_S2026E052_eloadas/page_001_img_01.png",
-        "caption": "Az Euler- és Bernoulli-egyenlet fejezet áttekintése (Suda Jenő Miklós előadás)."
-      },
-      {
-        "path": "public/figures/03_Gyakorlat_Gyakorlati_peldak_ARAMLASTAN_05gyak_2026o_peldak/page_001_img_01.png",
-        "caption": "Stacioner Bernoulli-egyenlet alkalmazása vízszintes könyökidomban."
-      },
-      {
-        "path": "public/figures/03_Gyakorlat_Gyakorlati_peldak_ARAMLASTAN_05gyak_2026o_peldak/page_006_img_01.png",
-        "caption": "Tartályból történő kiáramlás és csővezetékbeli nyomás számítása Bernoulli-egyenlettel."
-      }
-    ],
+    "figures": [],
     "sources": [
       "S2026E051 p.10",
       "S2026E052 p.1",
@@ -948,16 +907,12 @@
     ],
     "figures": [
       {
-        "path": "public/figures/02_Elmelet_Eloadasok_BMEGEATARAM_S2026E070_eloadas/page_002_img_01.png",
-        "caption": "Örvénycső és az örvénycső megnyúlása."
-      },
-      {
         "path": "public/figures/02_Elmelet_Eloadasok_BMEGEATARAM_S2026E070_eloadas/page_002_img_02.png",
-        "caption": "Szárnyvégi indukált örvények szemléltetése."
+        "caption": "Zárt örvénygyűrűk ütközése (vortex ring szemléltetés)"
       },
       {
         "path": "public/figures/02_Elmelet_Eloadasok_BMEGEATARAM_S2026E070_eloadas/page_002_img_03.png",
-        "caption": "Zárt örvénygyűrű (vortex ring / örvényágyú)."
+        "caption": "Szárnyvégi indukált örvények szemléltetése füstben"
       }
     ],
     "sources": [
@@ -1065,16 +1020,8 @@
     ],
     "figures": [
       {
-        "path": "public/figures/02_Elmelet_Eloadasok_BMEGEATARAM_S2026E080_eloadas/page_037_img_01.png",
-        "caption": "Külső és belső ellenőrző felület szilárd testtel (Borda-Carnot átmenet előadásvázlat)"
-      },
-      {
-        "path": "public/figures/02_Elmelet_Eloadasok_BMEGEATARAM_S2026E080_eloadas/page_037_img_02.png",
-        "caption": "Ellenőrző felület és felületi erők elrendezése csőidomon"
-      },
-      {
         "path": "public/figures/02_Elmelet_Eloadasok_BMEGEATARAM_S2026E080_eloadas/page_014_img_02.png",
-        "caption": "Mozgó íves lapátra ható szabadsugár elemzése relatív rendszerben felvett ellenőrző felülettel"
+        "caption": "Mozgó sík lapra ható szabadsugár elemzése relatív rendszerben"
       }
     ],
     "sources": [
@@ -1192,20 +1139,7 @@
       "A $v_1^3$ köbös sebességfüggés figyelmen kívül hagyása: ha a szélsebesség a felére csökken, a kinyerhető teljesítmény a $1/8$-ára esik vissza (lásd gyakorlati példák).",
       "Elfelejtett $p_0$ nyomásviszonyok az áramcső palástján: az $A_{\\text{e.f.,külső}}$ mentén a zárt paláston és a végkeresztmetszeteken végig $p_0$ uralkodik, csak ezért esik ki a nyomásintegrál."
     ],
-    "figures": [
-      {
-        "path": "public/figures/02_Elmelet_Eloadasok_BMEGEATARAM_S2026E080_eloadas/page_026_img_01.png",
-        "caption": "Légcsavar sugárelméletének áramcsöve, sebesség- és nyomáseloszlása"
-      },
-      {
-        "path": "public/figures/02_Elmelet_Eloadasok_BMEGEATARAM_S2026E080_eloadas/page_031_img_02.png",
-        "caption": "Szélturbina és a Betz-limit elméleti határgörbéje"
-      },
-      {
-        "path": "public/figures/03_Gyakorlat_Gyakorlati_peldak_ARAMLASTAN_09-10gyak_2026o_peldak/page_014_img_01.png",
-        "caption": "Szélturbina áramcsöve és axiális nyomásdiagramja a gyakorlati példából"
-      }
-    ],
+    "figures": [],
     "sources": [
       "S2026E080 p.26, p.32–33",
       "Lajos T. 7.4.2–7.4.3",
@@ -1427,10 +1361,6 @@
       {
         "path": "public/figures/02_Elmelet_Eloadasok_BMEGEATARAM_S2026E100_eloadas/page_008_img_02.png",
         "caption": "A Navier-Stokes egyenlet x, y, z irányú komponensegyenleteinek vázlata"
-      },
-      {
-        "path": "public/figures/02_Elmelet_Eloadasok_BMEGEATARAM_S2026E100_eloadas/page_008_img_03.png",
-        "caption": "A súrlódás hatását kifejező viszkózus tagok megjelenítése"
       }
     ],
     "sources": [
@@ -1539,14 +1469,6 @@
     ],
     "figures": [
       {
-        "path": "public/figures/02_Elmelet_Eloadasok_BMEGEATARAM_S2026E100_eloadas/page_038_img_01.png",
-        "caption": "Áramlások hasonlósága: modellezési elvek és hasonlósági számok"
-      },
-      {
-        "path": "public/figures/02_Elmelet_Eloadasok_BMEGEATARAM_S2026E100_eloadas/page_038_img_02.png",
-        "caption": "További hasonlósági számok (pl. Stokes-szám, Prandtl-szám) az előadáson"
-      },
-      {
         "path": "public/figures/03_Gyakorlat_Gyakorlati_peldak_ARAMLASTAN_14gyak_2026o_peldak/page_002_img_01.png",
         "caption": "10:1 méretarányban felnagyított golflabda modellmérése Reynolds-szám azonossággal"
       }
@@ -1652,16 +1574,8 @@
     ],
     "figures": [
       {
-        "path": "public/figures/02_Elmelet_Eloadasok_BMEGEATARAM_S2026E120_eloadas/page_005_img_01.png",
-        "caption": "Lamináris, átmeneti és turbulens határréteg fejlődése síklap mentén, a viszkózus alapréteg és a fali súrlódási tényező alakulása."
-      },
-      {
-        "path": "public/figures/02_Elmelet_Eloadasok_BMEGEATARAM_S2026E120_eloadas/page_005_img_02.png",
-        "caption": "A határréteg ux(y) sebességprofilja és rétegszerkezete az átmeneti tartomány környezetében."
-      },
-      {
         "path": "public/figures/02_Elmelet_Eloadasok_BMEGEATARAM_S2026E120_eloadas/page_010_img_01.png",
-        "caption": "A határréteg-leválás elkerülésének és megszüntetésének módszerei (fal mozgatása, osztott diffúzor, elszívás, botlódrót)."
+        "caption": "Határréteg-leválás csökkentése botlódrótos gömbön (kisebb leválási buborék)."
       }
     ],
     "sources": [
@@ -1772,11 +1686,7 @@
       },
       {
         "path": "public/figures/02_Elmelet_Eloadasok_BMEGEATARAM_S2026E130_eloadas/page_018_img_01.png",
-        "caption": "Szelep/tolózár veszteségtényezőjének változása a zárás mértéke és a térfogatáram függvényében."
-      },
-      {
-        "path": "public/figures/03_Gyakorlat_Gyakorlati_peldak_ARAMLASTAN_12-13gyak_2026o_peldak/page_003_img_01.png",
-        "caption": "Borda-Carnot-idom (hirtelen keresztmetszet-bővülés) statikus nyomásméréssel."
+        "caption": "Fojtószelep szerkezeti vázlata (A1 és A2 keresztmetszetekkel)."
       }
     ],
     "sources": [
