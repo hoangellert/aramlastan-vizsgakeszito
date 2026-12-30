@@ -11,6 +11,35 @@
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
+  <!-- Floating Top-Right Pomodoro Widget -->
+  <div class="pomodoro-float" id="pomodoroFloat">
+    <div class="pomodoro-compact-bar" id="pomodoroBar">
+      <span id="pomodoroModeIcon" title="Fázis: Tanulás">🧠</span>
+      <span id="pomodoroTime" class="mono pomodoro-time">25:00</span>
+      <div class="pomodoro-compact-btns">
+        <button class="btn btn-primary small" id="pomodoroStartBtn">Start</button>
+        <button class="btn btn-ghost small" id="pomodoroResetBtn" title="Reset">↺</button>
+        <button class="btn btn-secondary small" id="pomodoroNextBtn" title="Következő fázis">➔</button>
+        <button class="btn btn-ghost small" id="pomodoroSettingsToggle" title="Beállítások">⚙</button>
+      </div>
+    </div>
+    <div class="pomodoro-popup" id="pomodoroPopup" style="display:none;">
+      <div class="pomodoro-popup-head">
+        <span id="pomodoroModeLabel">🍅 Pomodoro Fókusz</span>
+        <button class="btn btn-ghost small" id="pomodoroPopupClose">✕</button>
+      </div>
+      <div class="pomodoro-settings-row">
+        <label>Tanulás (p): <input type="number" id="pomodoroStudyInput" value="25" min="1" max="120" /></label>
+      </div>
+      <div class="pomodoro-settings-row">
+        <label>Pihenő (p): <input type="number" id="pomodoroBreakInput" value="5" min="1" max="60" /></label>
+      </div>
+      <div class="pomodoro-footer-info" style="margin-top:6px; text-align:center;">
+        <span class="muted small" id="pomodoroStreak">Napi: 0 (Lánc: 0 nap)</span>
+      </div>
+    </div>
+  </div>
+
   <!-- Mobil top bar -->
   <div class="mobile-topbar">
     <button class="btn btn-secondary small" id="mobileMenuBtn">☰ Menü</button>
@@ -47,18 +76,6 @@
           <span class="nav-icon">★</span> 80/20 Tréning
         </button>
       </nav>
-
-      <div class="pomodoro-widget" id="pomodoroWidget">
-        <div class="pomodoro-header">
-          <span>Pomodoro Fókusz</span>
-          <span id="pomodoroTime" class="mono">25:00</span>
-        </div>
-        <div class="pomodoro-controls">
-          <button class="btn btn-ghost small" id="pomodoroStartBtn">Start</button>
-          <button class="btn btn-ghost small" id="pomodoroResetBtn">Reset</button>
-          <span class="muted small" id="pomodoroStreak">Napi: 0</span>
-        </div>
-      </div>
 
       <div class="sidebar-progress">
         <div class="progress-label">
@@ -250,7 +267,7 @@
           <div class="toolbar" id="examTimerToolbar" style="background:var(--bg-soft); padding: 12px; border-radius: 10px; margin-bottom: 16px; display: flex; align-items: center; gap: 14px; flex-wrap: wrap;">
             <div style="font-weight:700;">Vizsgaszimuláció időzítő:</div>
             <button class="btn btn-secondary small" id="timerOralBtn">Szóbeli (15p)</button>
-            <button class="btn btn-secondary small" id="timerWrittenBtn">Írásbeli (90p)</button>
+            <button class="btn btn-secondary small" id="timerWrittenBtn">Írásbeli (120p)</button>
             <span class="mono" id="examTimerDisplay" style="font-size: 1.2rem; font-weight:700; margin-left:auto;">00:00</span>
             <button class="btn btn-primary small" id="examTimerStartBtn">Indítás</button>
             <button class="btn btn-ghost small" id="examTimerResetBtn">Nullázás</button>

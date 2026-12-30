@@ -4,6 +4,30 @@ Ez a dokumentum részletesen összefoglalja a BME Áramlástan vizsgafelkészít
 
 ---
 
+## Friss Fejlesztések és UI/UX Javítások (2026. december 30.) - Pomodoro Widget Áthelyezés & Kompakt Interakció
+- **Pomodoro Widget Jobb Felső Sarokba Áthelyezés**:
+  - Eltávolítva az oldalsó sávból (sidebar), helyette egy elegáns, fixen a **jobb felső sarokban** lebegő kompakt widget lett kialakítva (`.pomodoro-float`).
+  - Alapállapotban csak a fázis ikon (`🧠` / `☕`), a futó idő (`25:00`), és 3 gomb (**Start/Szünet**, **Reset**, **Következő**) látható.
+- **Okos Lenyíló Beállítások Menü**:
+  - Az időzítőre, fázis ikonra vagy a fogaskerék `⚙` ikonra kattintva nyitható meg a kis felugró menü, ahol a tanulási és pihenőidők hossza finomhangolható, és látható a napi lánc / streak statisztika.
+- **Írásbeli Vizsgaidőzítő Frissítése (120 perc)**:
+  - A legfrissebb vizsgaleírásnak megfelelően az írásbeli vizsgaszimuláció időzítője 90 percről **120 percre** (`120 * 60` mp) lett módosítva (`app.js` és `index.html` gombfelirat / súgó).
+- **80/20 Pareto Vizsgatréning Továbbfejlesztés**:
+  - Hozzáadva minden témakörhöz a pontos **előfordulási valószínűség** százalékban (pl. 100%, 93.5%, 80.6%).
+  - Beépítve tételenként **minimum 3 közvetlen hivatkozás** korábbi minta vizsgasorok PDF fájljaira (`examLinks`).
+  - Részletes **vizsgai csavarok / variációk** (`twists`) gyűjtemény a tipikus nehezítésekhez és trükkökhöz.
+- **Build**:
+  - Újragenerálva az offline egylapos `aramlastan_vizsgakeszito.html` a `python3 bundle_single_html.py` futtatásával.
+
+---
+
+## Friss Javítások (2026. december 30.) - Lokális Szerver Indítása
+- **Lokális Szerver**:
+  - Elindítva a Python HTTP szerver a `127.0.0.1:8000` címen (`python3 -m http.server 8000 --bind 127.0.0.1`).
+  - PID rögzítve a `server.pid` fájlban (PID: 11313), kimenet logolva a `server.log` fájlba.
+
+---
+
 ## 1. Projekt Áttekintés és Célok
 A projekt célja egy teljes körű, modern, interaktív és offline is működtethető webes felkészítő platform létrehozása a BME Áramlástan tárgy hallgatói számára. A platform integrálja a hivatalos előadásokat, gyakorlati példákat, feladatgyűjteményeket, korábbi vizsgasorokat, valamint egy intelligens 80/20 Pareto tanulási modult a hatékony vizsgára való felkészülés érdekében.
 

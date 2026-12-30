@@ -17,14 +17,15 @@ window.ARAMLASTAN_PARETO = {
         {
           id: "hydro-force",
           title: "Hidrosztatikus erő és támadópont sík felületre",
-          freq: "31/31 vizsgasor, 25/25 fakZH",
+          freq: "100% előfordulás (31/31 vizsgasor, 25/25 fakZH)",
           topicId: 5,
           formulasMemory: [
             "Hidrosztatikus nyomáseloszlás: $p(h) = p_0 + \\rho g h$",
             "Folyadék által kifejtett erő sík felületre: $F = p_S \\cdot A = (p_0 + \\rho g h_S) A$"
           ],
           formulasSheet: [
-            "Támadópont távolsága a felszín és a sík metszésvonalától: $y_D = y_S + \\frac{I_{xS}}{y_S \\cdot A}$"
+            "Támadópont távolsága a felszín és a sík metszésvonalától: $y_D = y_S + \\frac{I_{xS}}{y_S \\cdot A}$",
+            "Másodrendű nyomatékok ($I_{xS}$): téglalap $\\frac{b H^3}{12}$, kör $\\frac{d^4 \\pi}{64}$"
           ],
           recipe: [
             "Válaszd ki a koordináta-rendszert: $y$ tengely a sík felület mentén, origó a szabad felszín (vagy annak meghosszabbítása) szintjén.",
@@ -36,6 +37,17 @@ window.ARAMLASTAN_PARETO = {
             "Előjel- és origóhiba: $y_S$-t a sík mentén kell mérni a felszínig, nem függőlegesen ($h_S = y_S \\sin\\alpha$).",
             "Légköri nyomás ($p_0$): ha a túloldalon is levegő van, csak a túlnyomással ($\\rho g h_S$) számolj.",
             "Támadópont vs. súlypont: a támadópont mindig mélyebben van, mint a súlypont ($y_D > y_S$)."
+          ],
+          examLinks: [
+            { title: "2026.01.08 Minta vizsgasor (1. feladat)", path: "tananyagok/05_Vizsga/Korabbi_minta_vizsgasorok/2026/vzh_BMEGEÁTARAM_20260108.pdf" },
+            { title: "2025.12.18 Minta vizsgasor (1. feladat)", path: "tananyagok/05_Vizsga/Korabbi_minta_vizsgasorok/2025/vzh_BMEGEÁTARAM_20251218.pdf" },
+            { title: "2023.01.19 Minta vizsgasor (1. feladat)", path: "tananyagok/05_Vizsga/Korabbi_minta_vizsgasorok/2023/vzh_BMEGEÁTARAM_20230119.pdf" },
+            { title: "2022.06.16 Minta vizsgasor (1. feladat)", path: "tananyagok/05_Vizsga/Korabbi_minta_vizsgasorok/2022/vzh_BMEGEÁTARAM_20220616.pdf" }
+          ],
+          twists: [
+            "<strong>Ferde fal + kétoldalas nyomáskülönbség:</strong> A fal egyik oldalán víz, a másikon olaj vagy eltérő magasságú folyadék van, így $p_0$ nem esik ki teljesen.",
+            "<strong>Háromszög vagy trapéz alakú zsilip:</strong> A súlypont és a másodrendű nyomaték ($I_{xS}$) eltér a téglalaptól (pl. háromszögnél $I_{xS} = b H^3 / 36$).",
+            "<strong>Forgástengelyes / nyomatéki egyensúly:</strong> Nemcsak a támadópontot kérik, hanem a zsilipajtó nyitásához szükséges forgatónyomatékot is egy csuklóra nézve."
           ],
           example: {
             prompt: "Egy $b = 2\\,\\text{m}$ széles, $H = 3\\,\\text{m}$ magas függőleges téglalap alakú zsilipajtót víz ($\\rho = 1000\\,\\text{kg/m}^3$) támaszt egyik oldalról, a túloldalon légköri nyomás van. Számítsd ki a víznyomásból származó erőt és annak mélységét ($g = 9{,}81\\,\\text{m/s}^2$)!",
@@ -68,7 +80,7 @@ window.ARAMLASTAN_PARETO = {
         {
           id: "continuity",
           title: "Kontinuitás (térfogat- és tömegáram) alapfeladatok",
-          freq: "31/31 vizsgasor, 24/25 fakZH",
+          freq: "100% előfordulás (31/31 vizsgasor, 24/25 fakZH)",
           topicId: 3,
           formulasMemory: [
             "Térfogatáram: $Q = v \\cdot A$ ($\\text{m}^3/\\text{s}$)",
@@ -87,6 +99,17 @@ window.ARAMLASTAN_PARETO = {
           pitfalls: [
             "Átmérő vs. sugár összekeverése a területképletben ($d^2\\pi/4$ vs. $r^2\\pi$).",
             "Mértékegységek: $d$ gyakran $\\text{mm}$-ben, $Q$ pedig $\\text{l/s}$-ben vagy $\\text{m}^3/\\text{h}$-ban van megadva."
+          ],
+          examLinks: [
+            { title: "2026.06.04 Minta vizsgasor (2. feladat)", path: "tananyagok/05_Vizsga/Korabbi_minta_vizsgasorok/2026/vzh_BMEGEÁTARAM_20260604.pdf" },
+            { title: "2025.12.18 Minta vizsgasor (2. feladat)", path: "tananyagok/05_Vizsga/Korabbi_minta_vizsgasorok/2025/vzh_BMEGEÁTARAM_20251218.pdf" },
+            { title: "2023.01.12 Minta vizsgasor (2. feladat)", path: "tananyagok/05_Vizsga/Korabbi_minta_vizsgasorok/2023/vzh_BMEGEÁTARAM_20230112.pdf" },
+            { title: "2022.01.06 Minta vizsgasor (2. feladat)", path: "tananyagok/05_Vizsga/Korabbi_minta_vizsgasorok/2022/vzh_BMEGEÁTARAM_20220106.pdf" }
+          ],
+          twists: [
+            "<strong>Elágazó csőrendszer:</strong> Egy főcső ágakra bomlik ($Q_{\\text{be}} = Q_1 + Q_2 + Q_3$), ahol a tömeg- vagy térfogatáramokat össze kell összegezni.",
+            "<strong>Összenyomható gázáramlás:</strong> Nagy sebességnél vagy gázoknál a sűrűségváltozást is figyelembe kell venni: $\\rho_1 v_1 A_1 = \\rho_2 v_2 A_2$.",
+            "<strong>Körkeresztmetszettől eltérő alakzat:</strong> Gyűrűkeresztmetszet (cső a csőben) vagy téglalap alakú csatorna területének számítása."
           ],
           example: {
             prompt: "Egy $d_1 = 100\\,\\text{mm}$ átmérőjű cső $d_2 = 50\\,\\text{mm}$-re szűkül. Ha $v_1 = 1{,}5\\,\\text{m/s}$, mekkora a $v_2$ sebesség és a $Q$ térfogatáram?",
@@ -116,7 +139,7 @@ window.ARAMLASTAN_PARETO = {
         {
           id: "bernoulli-loss",
           title: "Kibővített (veszteséges) Bernoulli-egyenlet csőhálózatban",
-          freq: "29/31 vizsgasor, 15/25 fakZH",
+          freq: "93.5% előfordulás (29/31 vizsgasor, 15/25 fakZH)",
           topicId: 15,
           formulasMemory: [
             "Veszteséges Bernoulli: $p_1 + \\frac{\\rho}{2}v_1^2 + \\rho g z_1 = p_2 + \\frac{\\rho}{2}v_2^2 + \\rho g z_2 + \\Delta p_{v}$",
@@ -136,6 +159,17 @@ window.ARAMLASTAN_PARETO = {
           pitfalls: [
             "A $\\Delta p_v$ veszteséget mindig a **kisebb energiájú (2-es) oldalhoz** kell hozzáadni (vagy az 1-esből kivonni).",
             "Nagy tartályfelszínen a sebesség elhanyagolható ($v_1 \\approx 0$), de a kilépő sugár sebessége ($v_2$) nem!"
+          ],
+          examLinks: [
+            { title: "2026.01.15 Minta vizsgasor (3. feladat)", path: "tananyagok/05_Vizsga/Korabbi_minta_vizsgasorok/2026/vzh_BMEGEÁTARAM_20260115.pdf" },
+            { title: "2026.06.18 Minta vizsgasor (3. feladat)", path: "tananyagok/05_Vizsga/Korabbi_minta_vizsgasorok/2026/vzh_BMEGEÁTARAM_20260618.pdf" },
+            { title: "2023.01.26 Minta vizsgasor (3. feladat)", path: "tananyagok/05_Vizsga/Korabbi_minta_vizsgasorok/2023/vzh_BMEGEÁTARAM_20230126.pdf" },
+            { title: "2022.01.20 Minta vizsgasor (3. feladat)", path: "tananyagok/05_Vizsga/Korabbi_minta_vizsgasorok/2022/vzh_BMEGEÁTARAM_20220120.pdf" }
+          ],
+          twists: [
+            "<strong>Szivattyú jelleggörbe metszete:</strong> A csőhálózat ellenállás-görbéje ($\\Delta p_{\\text{rendszer}} = k \\cdot Q^2$) és a szivattyú jelleggörbéjének metszéspontjából kell meghatározni az üzemi pontot ($Q$ és $H$).",
+            "<strong>Manométeres nyomásmérés:</strong> A csőben lévő nyomást higanyos vagy vízzel töltött U-csöves manométerrel adják meg, amit először át kell számítani Pascálra.",
+            "<strong>Többágas / párhuzamos csőszakasz:</strong> A főág elágazik két párhuzamos csőre, ahol a nyomásesések egyenlők ($\\Delta p_{v1} = \\Delta p_{v2}$). "
           ],
           example: {
             prompt: "Egy tartályból $H = 10\\,\\text{m}$ szintkülönbséggel folyik ki víz egy $L = 20\\,\\text{m}$ hosszú, $d = 0{,}1\\,\\text{m}$ átmérőjű csövön ($\\lambda = 0{,}02$, $\\zeta_{\\text{össz}} = 2$). Mekkora a kilépő sebesség?",
@@ -166,7 +200,7 @@ window.ARAMLASTAN_PARETO = {
         {
           id: "borda-carnot",
           title: "Borda-Carnot hirtelen keresztmetszet-növekedés",
-          freq: "25/31 vizsgasor, 21/25 fakZH (kötelező levezetés!)",
+          freq: "80.6% előfordulás (25/31 vizsgasor, 21/25 fakZH - kötelező levezetés!)",
           topicId: 11,
           formulasMemory: [
             "Veszteség: $\\Delta p_{\\text{BC}} = \\frac{\\rho}{2} (v_1 - v_2)^2 = \\left(1 - \\frac{A_1}{A_2}\\right)^2 \\frac{\\rho}{2} v_1^2$"
@@ -181,6 +215,15 @@ window.ARAMLASTAN_PARETO = {
           ],
           pitfalls: [
             "Mindig $(v_1 - v_2)^2$ a veszteség, NEM $v_1^2 - v_2^2$!"
+          ],
+          examLinks: [
+            { title: "2026.01.22 Minta vizsgasor (4. feladat)", path: "tananyagok/05_Vizsga/Korabbi_minta_vizsgasorok/2026/vzh_BMEGEÁTARAM_20260122.pdf" },
+            { title: "2025.12.18 Minta vizsgasor (4. feladat)", path: "tananyagok/05_Vizsga/Korabbi_minta_vizsgasorok/2025/vzh_BMEGEÁTARAM_20251218.pdf" },
+            { title: "2022.06.02 Minta vizsgasor (4. feladat)", path: "tananyagok/05_Vizsga/Korabbi_minta_vizsgasorok/2022/vzh_BMEGEÁTARAM_20220602.pdf" }
+          ],
+          twists: [
+            "<strong>Hirtelen keresztmetszet-csökkenés (Borda-Carnot helyett beszűkülés):</strong> Beszűkülésnél a keresztmetszet-csökkenést nem Borda-Carnot-val, hanem befűződéssel (vena contracta) és helyi veszteségtényezővel ($\\zeta$) számolják.",
+            "<strong>Diffúzor (fokozatos bővülés):</strong> Ha a bővülés nem hirtelen, hanem kúpos diffúzorban történik, a veszteség lényegesen kisebb, amit a diffúzor hatásfokával vagy csökkentett $\\zeta$-val vesznek figyelembe."
           ],
           example: {
             prompt: "Egy cső átmérője hirtelen $d_1$-ről $2d_1$-re nő. Mekkora a $\\zeta_{\\text{BC}}$ tényező a $v_1$-re vonatkoztatva?",
@@ -208,7 +251,7 @@ window.ARAMLASTAN_PARETO = {
         {
           id: "aerodynamics",
           title: "Aerodinamikai erők, erőtényezők, siklószám",
-          freq: "31/31 vizsgasor, 23/25 fakZH",
+          freq: "100% előfordulás (31/31 vizsgasor, 23/25 fakZH)",
           topicId: 17,
           formulasMemory: [
             "Felhajtóerő: $F_y = c_y \\frac{\\rho}{2} v_\\infty^2 A$",
@@ -225,6 +268,15 @@ window.ARAMLASTAN_PARETO = {
           ],
           pitfalls: [
             "Szárnynál $A$ a felülnézeti szárnyfelület, nem a homlokfelület."
+          ],
+          examLinks: [
+            { title: "2026.01.29 Minta vizsgasor (5. feladat)", path: "tananyagok/05_Vizsga/Korabbi_minta_vizsgasorok/2026/vzh_BMEGEÁTARAM_20260129.pdf" },
+            { title: "2026.06.11 Minta vizsgasor (5. feladat)", path: "tananyagok/05_Vizsga/Korabbi_minta_vizsgasorok/2026/vzh_BMEGEÁTARAM_20260611.pdf" },
+            { title: "2022.12.15 Minta vizsgasor (5. feladat)", path: "tananyagok/05_Vizsga/Korabbi_minta_vizsgasorok/2022/vzh_BMEGEÁTARAM_20221215.pdf" }
+          ],
+          twists: [
+            "<strong>Véges szárny indukált ellenállása:</strong> Az össz-ellenállás nemcsak az alaktényezőből áll, hanem hozzáadódik az indukált ellenállás is ($c_x = c_{x0} + c_y^2 / (\\pi \\Lambda)$).",
+            "<strong>Áramlási szög / állásszög változás:</strong> A felhajtóerő-tényező ($c_y$) az állásszög lineáris függvényeként van megadva ($c_y = m \\cdot (\\alpha - \\alpha_0)$)."
           ],
           example: {
             prompt: "Ha $c_y = 0{,}8$, $c_x = 0{,}04$, mekkora a siklószám?",
@@ -251,7 +303,7 @@ window.ARAMLASTAN_PARETO = {
         {
           id: "boundary-layer-note",
           title: "Határréteg, örvénytételek, hasonlóság",
-          freq: "Alacsonyabb vizsgagyakoriság",
+          freq: "Alacsonyabb vizsgagyakoriság (~35%)",
           topicId: 14,
           formulasMemory: [
             "Reynolds-szám: $\\text{Re} = \\frac{v L}{\\nu}$"
@@ -265,6 +317,14 @@ window.ARAMLASTAN_PARETO = {
           ],
           pitfalls: [
             "Ne kezdd ezzel a felkészülést, ha szorít az idő."
+          ],
+          examLinks: [
+            { title: "2026.06.25 Minta vizsgasor (Elmélet / Határréteg)", path: "tananyagok/05_Vizsga/Korabbi_minta_vizsgasorok/2026/vzh_BMEGEÁTARAM_20260625.pdf" },
+            { title: "2026.12.17 Minta vizsgasor (Elmélet)", path: "tananyagok/05_Vizsga/Korabbi_minta_vizsgasorok/2026/vzh_BMEGEÁTARAM_20261217.pdf" },
+            { title: "2020.01.09 Minta vizsgasor (Hasonlóság)", path: "tananyagok/05_Vizsga/Korabbi_minta_vizsgasorok/2020/vzh_BMEGEÁTARAM_20200109.pdf" }
+          ],
+          twists: [
+            "<strong>Modell- és prototípus átszámítás (Hasonlóságelmélet):</strong> Geometriai, dinamikus és kinematikai hasonlóság feltételeivel ($\\text{Re}_{\\text{modell}} = \\text{Re}_{\\text{prototípus}}$) kell kihozni a modellsebességet vagy erőt."
           ],
           example: {
             prompt: "Ebben a szintben főként rövid elméleti / fogalmi kérdések szerepelnek.",

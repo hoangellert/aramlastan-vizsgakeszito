@@ -1,5 +1,11 @@
 # Project Log
 
+## [2026-12-30] UI/UX Frissítések, Pomodoro Widget, 120 perces Vizsgaszimulátor és GitHub Pages Frissítés
+- **Done:** Áthelyezésre került a Pomodoro widget a jobb felső sarokba okos lenyíló beállításokkal; az írásbeli vizsgaszimulátor időzítője 120 percesre frissült; a Pareto tréning kapott valószínűségeket és közvetlen PDF minta vizsga hivatkozásokat; újragenerálva az offline SPA (`aramlastan_vizsgakeszito.html`).
+- **Files:** `index.html`, `app.js`, `styles.css`, `data/pareto_data.js`, `aramlastan_vizsgakeszito.html`, `project_work_log.md`, `LOG.md`.
+- **Verification:** `python3 bundle_single_html.py` sikeres build.
+- **Open / Next:** GitHub Pages frissítés szinkronizálása.
+
 ## [2026-12-30] Ábrák Auditálása és Tisztítása
 - **Done:** Minden vizsgatétel (17 tétel, 46 ábra) vizuálisan ellenőrizve és auditálva lett. 22 db hibás, fekete vagy nem szakmai ábra (pl. Carnot-lábjegyzet, webes GIF, hibás PDF-kinyerések) eltávolítva a tudásbázisból (`data/kb_parts/part_*.json`, `data/topics_kb.json`). Újragenerálva az offline SPA (`aramlastan_vizsgakeszito.html`). Szerver leállítva.
 - **Files:** `data/kb_parts/part_*.json`, `data/topics_kb.json`, `data/kb_bundle.js`, `aramlastan_vizsgakeszito.html`, `project_work_log.md`.

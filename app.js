@@ -11,7 +11,7 @@
     topicRoadmapOrdered: false,
     mastery: loadJson(STORAGE_KEY, {}),
     srData: loadJson("aramlastan_sr_v1", {}),
-    pomodoro: loadJson("aramlastan_pomodoro_v1", { count: 0, streak: 0, lastDate: "", seconds: 1500 }),
+    pomodoro: loadJson("aramlastan_pomodoro_v1", { count: 0, streak: 0, lastDate: "", seconds: 1500, mode: "study", studyMins: 25, breakMins: 5 }),
     fcCards: [],
     fcIndex: 0,
     quiz: null,
@@ -320,14 +320,31 @@
     const conceptsHtml = (t.key_concepts || []).length
       ? `<div class="section-block">
           <h3>Kulcsfogalmak &amp; definíciók</h3>
-          <div class="concepts-grid">
+          <div class="concepts-accordion-list">
             ${t.key_concepts
               .map(
                 (c) => `
-              <div class="concept-card">
-                <div class="concept-term">${esc(c.term)}</div>
-                <div class="concept-def">${esc(c.definition)}</div>
-              </div>`
+              <details class="concept-accordion-card">
+                <summary class="concept-term-sum">${esc(c.term)}</summary>
+                <div class="concept-def-content">${esc(c.definition)}</div>
+              </details>`
+              )
+              .join("")}
+          </div>
+        </div>`
+      : "";
+
+    const questionsHtml = (t.flashcards || []).length
+      ? `<div class="section-block">
+          <h3>Ellenőrző kérdések &amp; tétel lebontás</h3>
+          <div class="topic-questions-list">
+            ${t.flashcards
+              .map(
+                (fc, idx) => `
+              <details class="topic-q-card">
+                <summary class="topic-q-head">${idx + 1}. kérdés: ${esc(fc.q)}</summary>
+                <div class="topic-q-body"><strong>Válasz:</strong> ${esc(fc.a)}</div>
+              </details>`
               )
               .join("")}
           </div>
@@ -399,6 +416,7 @@
       ${conceptsHtml}
       ${figHtml}
       ${pitfallHtml}
+      ${questionsHtml}
       ${srcHtml}
     `;
 
@@ -602,6 +620,14 @@
           <ol>${(t.recipe || []).map((s) => `<li>${s}</li>`).join("")}</ol>
           <h4>3. Tipikus buktatók</h4>
           <ul>${(t.pitfalls || []).map((p) => `<li>${p}</li>`).join("")}</ul>
+          ${t.twists && t.twists.length ? `
+            <h4>Vizsgai csavarok és variációk</h4>
+            <ul>${t.twists.map(tw => `<li>${tw}</li>`).join("")}</ul>
+          ` : ""}
+          ${t.examLinks && t.examLinks.length ? `
+            <h4>Kapcsolódó vizsgasor feladatok (forrás PDF-ek):</h4>
+            <ul>${t.examLinks.map(l => `<li><a href="${encodeURI(l.path)}" target="_blank" rel="noopener">${esc(l.title)} ↗</a></li>`).join("")}</ul>
+          ` : ""}
           <h4>4. Mintamegoldás</h4>
           <p><strong>Feladat:</strong> ${t.example?.prompt || ""}</p>
           <ol>${(t.example?.steps || []).map((s) => `<li>${s}</li>`).join("")}</ol>
@@ -810,14 +836,64 @@
 
   // Pomodoro timer logic
   let pomodoroInterval = null;
+
+  function playBeep() {
+    try {
+      const AudioCtx = window.AudioContext || window.webkitAudioContext;
+      if (!AudioCtx) return;
+      const ctx = new AudioCtx();
+      const osc = ctx.createOscillator();
+      const gain = ctx.createGain();
+      osc.type = "sine";
+      osc.frequency.setValueAtTime(880, ctx.currentTime);
+      gain.gain.setValueAtTime(0.3, ctx.currentTime);
+      gain.gain.exponentialRampToValueAtTime(0.0001, ctx.currentTime + 1.5);
+      osc.connect(gain);
+      gain.connect(ctx.destination);
+      osc.start();
+      osc.stop(ctx.currentTime + 1.5);
+    } catch {}
+  }
+
   function updatePomodoroUI() {
     const min = Math.floor(state.pomodoro.seconds / 60);
     const sec = state.pomodoro.seconds % 60;
     const timeStr = `${String(min).padStart(2, "0")}:${String(sec).padStart(2, "0")}`;
     const disp = document.getElementById("pomodoroTime");
     if (disp) disp.textContent = timeStr;
+
+    const modeIcon = document.getElementById("pomodoroModeIcon");
+    const modeLabel = document.getElementById("pomodoroModeLabel");
+    if (state.pomodoro.mode === "break") {
+      if (modeIcon) { modeIcon.textContent = "☕"; modeIcon.title = "Fázis: Pihenő"; }
+      if (modeLabel) modeLabel.textContent = "☕ Pihenő fázis";
+    } else {
+      if (modeIcon) { modeIcon.textContent = "🧠"; modeIcon.title = "Fázis: Tanulás"; }
+      if (modeLabel) modeLabel.textContent = "🧠 Tanulás fázis";
+    }
+
+    const startBtn = document.getElementById("pomodoroStartBtn");
+    if (startBtn) {
+      startBtn.textContent = pomodoroInterval ? "Szünet" : "Start";
+    }
+
+    const studyInput = document.getElementById("pomodoroStudyInput");
+    if (studyInput && document.activeElement !== studyInput) {
+      studyInput.value = state.pomodoro.studyMins || 25;
+    }
+    const breakInput = document.getElementById("pomodoroBreakInput");
+    if (breakInput && document.activeElement !== breakInput) {
+      breakInput.value = state.pomodoro.breakMins || 5;
+    }
+
     const str = document.getElementById("pomodoroStreak");
     if (str) str.textContent = `Napi: ${state.pomodoro.count || 0} (Lánc: ${state.pomodoro.streak || 0} nap)`;
+  }
+
+  function savePomodoroState() {
+    try {
+      localStorage.setItem("aramlastan_pomodoro_v1", JSON.stringify(state.pomodoro));
+    } catch {}
   }
 
   // Check streak date on boot
@@ -834,57 +910,132 @@
     }
   })();
 
+  const popup = document.getElementById("pomodoroPopup");
+  document.getElementById("pomodoroSettingsToggle")?.addEventListener("click", (e) => {
+    e.stopPropagation();
+    if (popup) popup.style.display = popup.style.display === "none" ? "flex" : "none";
+  });
+  document.getElementById("pomodoroTime")?.addEventListener("click", (e) => {
+    e.stopPropagation();
+    if (popup) popup.style.display = popup.style.display === "none" ? "flex" : "none";
+  });
+  document.getElementById("pomodoroModeIcon")?.addEventListener("click", (e) => {
+    e.stopPropagation();
+    if (popup) popup.style.display = popup.style.display === "none" ? "flex" : "none";
+  });
+  document.getElementById("pomodoroPopupClose")?.addEventListener("click", () => {
+    if (popup) popup.style.display = "none";
+  });
+  document.addEventListener("click", (e) => {
+    const floatWidget = document.getElementById("pomodoroFloat");
+    if (floatWidget && !floatWidget.contains(e.target)) {
+      if (popup) popup.style.display = "none";
+    }
+  });
+
+  document.getElementById("pomodoroStudyInput")?.addEventListener("change", (e) => {
+    const val = parseInt(e.target.value, 10);
+    if (val > 0 && val <= 120) {
+      state.pomodoro.studyMins = val;
+      if (state.pomodoro.mode === "study" && !pomodoroInterval) {
+        state.pomodoro.seconds = val * 60;
+      }
+      savePomodoroState();
+      updatePomodoroUI();
+    }
+  });
+
+  document.getElementById("pomodoroBreakInput")?.addEventListener("change", (e) => {
+    const val = parseInt(e.target.value, 10);
+    if (val > 0 && val <= 60) {
+      state.pomodoro.breakMins = val;
+      if (state.pomodoro.mode === "break" && !pomodoroInterval) {
+        state.pomodoro.seconds = val * 60;
+      }
+      savePomodoroState();
+      updatePomodoroUI();
+    }
+  });
+
   document.getElementById("pomodoroStartBtn")?.addEventListener("click", () => {
     if (pomodoroInterval) {
       clearInterval(pomodoroInterval);
       pomodoroInterval = null;
-      document.getElementById("pomodoroStartBtn").textContent = "Start";
+      updatePomodoroUI();
       return;
     }
-    document.getElementById("pomodoroStartBtn").textContent = "Pause";
     pomodoroInterval = setInterval(() => {
       if (state.pomodoro.seconds > 0) {
         state.pomodoro.seconds--;
       } else {
         clearInterval(pomodoroInterval);
         pomodoroInterval = null;
-        
-        const today = new Date().toISOString().slice(0, 10);
-        if (state.pomodoro.lastDate !== today) {
-          if (state.pomodoro.lastDate) {
-            const lastD = new Date(state.pomodoro.lastDate);
-            const curD = new Date(today);
-            const diffDays = Math.round((curD - lastD) / (1000 * 60 * 60 * 24));
-            if (diffDays === 1) {
-              state.pomodoro.streak = (state.pomodoro.streak || 0) + 1;
-            } else if (diffDays > 1) {
+        playBeep();
+
+        if (state.pomodoro.mode === "study") {
+          const today = new Date().toISOString().slice(0, 10);
+          if (state.pomodoro.lastDate !== today) {
+            if (state.pomodoro.lastDate) {
+              const lastD = new Date(state.pomodoro.lastDate);
+              const curD = new Date(today);
+              const diffDays = Math.round((curD - lastD) / (1000 * 60 * 60 * 24));
+              if (diffDays === 1) {
+                state.pomodoro.streak = (state.pomodoro.streak || 0) + 1;
+              } else if (diffDays > 1) {
+                state.pomodoro.streak = 1;
+              }
+            } else {
               state.pomodoro.streak = 1;
             }
+            state.pomodoro.lastDate = today;
+            state.pomodoro.count = 1;
           } else {
-            state.pomodoro.streak = 1;
+            state.pomodoro.count = (state.pomodoro.count || 0) + 1;
           }
-          state.pomodoro.lastDate = today;
-          state.pomodoro.count = 1;
-        } else {
-          state.pomodoro.count = (state.pomodoro.count || 0) + 1;
-        }
 
-        state.pomodoro.seconds = 1500;
-        document.getElementById("pomodoroStartBtn").textContent = "Start";
-        alert("Gratulálunk! Teljesítettél egy 25 perces Pomodoro fókuszblokkot.");
+          alert("Gratulálunk! Teljesítettél egy tanulási blokkot. Ideje pihenni!");
+          state.pomodoro.mode = "break";
+          state.pomodoro.seconds = (state.pomodoro.breakMins || 5) * 60;
+        } else {
+          alert("A pihenőidő lejárt! Vissza a tanuláshoz.");
+          state.pomodoro.mode = "study";
+          state.pomodoro.seconds = (state.pomodoro.studyMins || 25) * 60;
+        }
       }
-      try { localStorage.setItem("aramlastan_pomodoro_v1", JSON.stringify(state.pomodoro)); } catch {}
+      savePomodoroState();
       updatePomodoroUI();
     }, 1000);
+    updatePomodoroUI();
   });
 
   document.getElementById("pomodoroResetBtn")?.addEventListener("click", () => {
-    if (pomodoroInterval) { clearInterval(pomodoroInterval); pomodoroInterval = null; }
-    state.pomodoro.seconds = 1500;
-    document.getElementById("pomodoroStartBtn").textContent = "Start";
-    try { localStorage.setItem("aramlastan_pomodoro_v1", JSON.stringify(state.pomodoro)); } catch {}
+    if (pomodoroInterval) {
+      clearInterval(pomodoroInterval);
+      pomodoroInterval = null;
+    }
+    state.pomodoro.seconds = state.pomodoro.mode === "study"
+      ? (state.pomodoro.studyMins || 25) * 60
+      : (state.pomodoro.breakMins || 5) * 60;
+    savePomodoroState();
     updatePomodoroUI();
   });
+
+  document.getElementById("pomodoroNextBtn")?.addEventListener("click", () => {
+    if (pomodoroInterval) {
+      clearInterval(pomodoroInterval);
+      pomodoroInterval = null;
+    }
+    if (state.pomodoro.mode === "study") {
+      state.pomodoro.mode = "break";
+      state.pomodoro.seconds = (state.pomodoro.breakMins || 5) * 60;
+    } else {
+      state.pomodoro.mode = "study";
+      state.pomodoro.seconds = (state.pomodoro.studyMins || 25) * 60;
+    }
+    savePomodoroState();
+    updatePomodoroUI();
+  });
+
   updatePomodoroUI();
 
   // Exam timer logic
@@ -912,13 +1063,13 @@
       clearInterval(examTimerInterval);
       examTimerInterval = null;
     }
-    examSecondsLeft = 90 * 60;
+    examSecondsLeft = 120 * 60;
     const startBtn = document.getElementById("examTimerStartBtn");
     if (startBtn) startBtn.textContent = "Indítás";
     updateExamTimerDisplay();
   });
   document.getElementById("examTimerStartBtn")?.addEventListener("click", () => {
-    if (examSecondsLeft <= 0) examSecondsLeft = 90 * 60;
+    if (examSecondsLeft <= 0) examSecondsLeft = 120 * 60;
     if (examTimerInterval) {
       clearInterval(examTimerInterval);
       examTimerInterval = null;
@@ -1001,7 +1152,7 @@
       <h3>Vizsgaelemzés & Vizsgaszimuláció</h3>
       <p>31 korábbi minta vizsgasor és 25 fakultatív ZH teljes témakör-térképezése.</p>
       <ul>
-        <li><strong>Vizsgaszimuláció időzítő:</strong> Választhatsz Szóbeli (15 perc) vagy Írásbeli (90 perc) módot a vizsgakörülmények gyakorlásához.</li>
+        <li><strong>Vizsgaszimuláció időzítő:</strong> Választhatsz Szóbeli (15 perc) vagy Írásbeli (120 perc) módot a vizsgakörülmények gyakorlásához.</li>
         <li><strong>PDF dokumentumok:</strong> Bármelyik vizsgasorra kattintva megnyithatod a hivatalos PDF-et.</li>
       </ul>
     `,
