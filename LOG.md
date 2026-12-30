@@ -1,5 +1,11 @@
 # Project Log
 
+## [2026-12-30] .nojekyll hozzáadása a GitHub Pages build hibájának javítására
+- **Done:** Létrehozásra került a `.nojekyll` fájl a gyökérben, hogy a GitHub Pages statikus oldalként (Jekyll feldolgozás nélkül) szolgálja ki a repót. Újraindult az építés.
+- **Files:** `.nojekyll`, `LOG.md`.
+- **Verification:** GitHub Pages build újrakezdődött (`building`).
+- **Open / Next:** Build sikeres lefutásának ellenőrzése.
+
 ## [2026-12-30] GitHub Pages Aktíválás és Publikus Repó Beállítás
 - **Done:** A repó nyilvánossá (`public`) lett téve, és a GitHub Pages aktiválva lett a `main` ág gyökeréből (`/`). Az oldal elérhető a `https://hoangellert.github.io/aramlastan-vizsgakeszito/` címen.
 - **Files:** `LOG.md`, `project_work_log.md`.
